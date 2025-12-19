@@ -1,0 +1,11 @@
+{
+  "summary": {
+    "total_samples": 0,
+    "sample_accuracy": 0,
+    "prediction_accuracy": 0,
+    "total_predictions": 0,
+    "correct_predictions": 0
+  },
+  "task_type_metrics": {},
+  "detailed_results": []
+}

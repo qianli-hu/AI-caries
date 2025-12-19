@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "model": "models/gemini-3-pro-preview",
+    "dataset": "val_teeth_only4",
+    "data_size": 5,
+    "overall_precision": 1.0,
+    "overall_recall": 0.4318181818181818,
+    "total_tp": 19,
+    "total_fp": 0,
+    "total_tn": 6,
+    "total_fn": 25,
+    "total_input_tokens": 6025,
+    "total_output_tokens": 0,
+    "estimated_cost": 0.00045187499999999997
+  },
+  "per_tooth_metrics": {
+    "teeth_one": {
+      "TP": 2,
+      "FP": 0,
+      "TN": 0,
+      "FN": 3,
+      "precision": 1.0,
+      "recall": 0.4
+    },
+    "teeth_two": {
+      "TP": 3,
+      "FP": 0,
+      "TN": 0,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.6
+    },
+    "teeth_three": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 2,
+      "FN": 3,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "teeth_four": {
+      "TP": 2,
+      "FP": 0,
+      "TN": 1,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    "teeth_five": {
+      "TP": 3,
+      "FP": 0,
+      "TN": 0,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.6
+    },
+    "teeth_six": {
+      "TP": 3,
+      "FP": 0,
+      "TN": 0,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.6
+    },
+    "teeth_seven": {
+      "TP": 2,
+      "FP": 0,
+      "TN": 1,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.5
+    },
+    "teeth_eight": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 2,
+      "FN": 3,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "teeth_nine": {
+      "TP": 3,
+      "FP": 0,
+      "TN": 0,
+      "FN": 2,
+      "precision": 1.0,
+      "recall": 0.6
+    },
+    "teeth_ten": {
+      "TP": 1,
+      "FP": 0,
+      "TN": 0,
+      "FN": 4,
+      "precision": 1.0,
+      "recall": 0.2
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "Based on the visual examination of the image from left to right (patient's right to patient's left):\n\n1.  **teeth_one** (Upper Right Second Primary Molar): Shows dark staining/decay in the occlusal fissures. Not healthy.\n2.  **teeth_two** (Upper Right First Primary Molar): Shows a distinct dark carious pit on the occlusal surface. Not healthy.\n3.  **teeth_three** (Upper Right Canine): The tooth surface appears smooth, intact, and free of visible decay or discoloration. **Healthy**.\n4.  **teeth_four** (Upper Right Lateral Incisor): Shows significant decay on the mesial interproximal surface. Not healthy.\n5.  **teeth_five** (Upper Right Central Incisor): Shows severe decay on both mesial and distal surfaces. Not healthy.\n6.  **teeth_six** (Upper Left Central Incisor): Shows severe decay on both mesial and distal surfaces. Not healthy.\n7.  **teeth_seven** (Upper Left Lateral Incisor): Shows visible decay on the mesial interproximal surface. Not healthy.\n8.  **teeth_eight** (Upper Left Canine): The tooth surface appears smooth, white, and intact. **Healthy**.\n9.  **teeth_nine** (Upper Left First Primary Molar): Shows a distinct carious pit on the occlusal surface. Not healthy.\n10. **teeth_ten** (Upper Left Second Primary Molar): Shows dark carious lesions in the occlusal fissures. Not healthy.\n\n```python\n[\"teeth_three\", \"teeth_eight\"]\n```"
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "Based on the examination of the provided lower jaw image (which is an intraoral photograph, not an X-ray, but treated as the visual input), here is the assessment of the teeth from left to right:\n\n1.  **teeth_one** (Leftmost posterior molar): Shows some staining in the fissures but appears structurally intact without obvious cavitation. (Label: **Healthy**)\n2.  **teeth_two** (Left molar/premolar): Exhibits a large, dark, open cavity or broken restoration on the occlusal surface. (Label: **Unhealthy**)\n3.  **teeth_three** (Left Canine): Appears clean, white, and intact. (Label: **Healthy**)\n4.  **teeth_four** (Left Lateral Incisor): Appears clean and intact. (Label: **Healthy**)\n5.  **teeth_five** (Left Central Incisor): Appears clean and intact. (Label: **Healthy**)\n6.  **teeth_six** (Right Central Incisor): Appears clean and intact. (Label: **Healthy**)\n7.  **teeth_seven** (Right Lateral Incisor): Appears clean and intact. (Label: **Healthy**)\n8.  **teeth_eight** (Right Canine): Appears clean and intact. (Label: **Healthy**)\n9.  **teeth_nine** (Right molar/premolar): Shows a distinct dark carious lesion/crack on the distal marginal ridge. (Label: **Unhealthy**)\n10. **teeth_ten** (Rightmost posterior molar): Shows staining in the fissures similar to `teeth_one`, but lacks the obvious structural breakdown seen in teeth 2 and 9. Following the instruction \"When in doubt, label as healthy\". (Label: **Healthy**)\n\n```python\n[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_ten\"]\n```"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "Based on the visual examination of the lower jaw image, scanning from the viewer's left to right:\n\n1.  **teeth_one** (Far left molar): Shows signs of significant decay and/or a failing restoration with dark discoloration. **Unhealthy.**\n2.  **teeth_two** (Second tooth from left, molar): Shows a distinct dark cavity on the distal surface (side facing the first tooth). **Unhealthy.**\n3.  **teeth_three** (Premolar): appears intact and free of visible decay. **Healthy.**\n4.  **teeth_four** (Premolar): appears intact and free of visible decay. **Healthy.**\n5.  **teeth_five** (Canine): appears intact. **Healthy.**\n6.  **teeth_six** (Incisor): appears intact. **Healthy.**\n7.  **teeth_seven** (Incisor): appears intact. **Healthy.**\n8.  **teeth_eight** (Incisor): appears intact. **Healthy.**\n9.  **teeth_nine** (Incisor/Canine): appears intact. **Healthy.**\n10. **teeth_ten** (Canine): appears intact. **Healthy.**\n\n```python\n[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]\n```"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "Based on the examination of the image from left to right:\n\n1.  **teeth_one** (Far Left Molar): Appears intact with normal morphology. **Healthy.**\n2.  **teeth_two** (Left Molar): Appears white and intact. **Healthy.**\n3.  **teeth_three** (Left Canine): Appears white, smooth, and intact. **Healthy.**\n4.  **teeth_four** (Left Lateral Incisor): Shows signs of brown decay/discoloration. **Unhealthy.**\n5.  **teeth_five** (Left Central Incisor): Significantly broken down and decayed. **Unhealthy.**\n6.  **teeth_six** (Right Central Incisor): Severely decayed, appears to be a root stump with gingival inflammation. **Unhealthy.**\n7.  **teeth_seven** (Right Lateral Incisor): Visible brown decay. **Unhealthy.**\n8.  **teeth_eight** (Right Canine): Appears white and intact. **Healthy.**\n9.  **teeth_nine** (Right First Molar): Shows a distinct dark brown carious lesion on the mesial-buccal aspect. **Unhealthy.**\n10. **teeth_ten** (Right Second Molar): Shows some dark staining in the fissures, but the overall tooth structure is intact. Applying the rule \"when in doubt, label as healthy,\" this is labeled as **Healthy**.\n\n[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_eight\", \"teeth_ten\"]"
+    }
+  ]
+}

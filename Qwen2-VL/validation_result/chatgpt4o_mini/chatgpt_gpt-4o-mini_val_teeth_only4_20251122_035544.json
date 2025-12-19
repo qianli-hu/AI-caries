@@ -1,0 +1,240 @@
+{
+  "summary": {
+    "model": "gpt-4o-mini",
+    "dataset": "val_teeth_only4",
+    "data_size": 5,
+    "overall_precision": 0.8666666666666667,
+    "overall_recall": 0.29545454545454547,
+    "total_tp": 13,
+    "total_fp": 2,
+    "total_tn": 4,
+    "total_fn": 31,
+    "estimated_cost_usd": 0.18085500000000002,
+    "total_input_tokens": 71442,
+    "total_output_tokens": 225
+  },
+  "per_tooth_metrics": {
+    "teeth_one": {
+      "TP": 1,
+      "FP": 0,
+      "TN": 0,
+      "FN": 4,
+      "precision": 1.0,
+      "recall": 0.2
+    },
+    "teeth_two": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 5,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "teeth_three": {
+      "TP": 3,
+      "FP": 0,
+      "TN": 2,
+      "FN": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "teeth_four": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 1,
+      "FN": 4,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "teeth_five": {
+      "TP": 1,
+      "FP": 0,
+      "TN": 0,
+      "FN": 4,
+      "precision": 1.0,
+      "recall": 0.2
+    },
+    "teeth_six": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 5,
+      "precision": 0.0,
+      "recall": 0.0
+    },
+    "teeth_seven": {
+      "TP": 4,
+      "FP": 1,
+      "TN": 0,
+      "FN": 0,
+      "precision": 0.8,
+      "recall": 1.0
+    },
+    "teeth_eight": {
+      "TP": 1,
+      "FP": 1,
+      "TN": 1,
+      "FN": 2,
+      "precision": 0.5,
+      "recall": 0.3333333333333333
+    },
+    "teeth_nine": {
+      "TP": 1,
+      "FP": 0,
+      "TN": 0,
+      "FN": 4,
+      "precision": 1.0,
+      "recall": 0.2
+    },
+    "teeth_ten": {
+      "TP": 2,
+      "FP": 0,
+      "TN": 0,
+      "FN": 3,
+      "precision": 1.0,
+      "recall": 0.4
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "```python\n[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\"]\n```"
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "```python\n[\"teeth_one\", \"teeth_two\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_eight\", \"teeth_nine\"]\n```"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "```python\n[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]\n```"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false
+      ],
+      "raw_response": "```python\n[\"teeth_two\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_nine\", \"teeth_ten\"]\n```"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        true,
+        false,
+        true,
+        false,
+        true,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "Based on the provided image, the healthy teeth are:\n\n```python\n[\"teeth_one\", \"teeth_two\", \"teeth_four\", \"teeth_six\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]\n```"
+    }
+  ]
+}

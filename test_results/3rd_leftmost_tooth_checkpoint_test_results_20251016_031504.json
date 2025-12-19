@@ -1,0 +1,1885 @@
+{
+  "summary": {
+    "total_samples": 266,
+    "correct_predictions": 167,
+    "accuracy": 0.6278195488721805,
+    "skipped_samples": 0,
+    "healthy_count": 97,
+    "unhealthy_count": 169,
+    "healthy_percentage": 36.46616541353384,
+    "unhealthy_percentage": 63.53383458646616,
+    "confusion_matrix": {
+      "true_positives": 162,
+      "false_positives": 92,
+      "true_negatives": 5,
+      "false_negatives": 7
+    },
+    "precision": 0.6377952755905512,
+    "recall": 0.9585798816568047,
+    "f1_score": 0.7659574468085106
+  },
+  "detailed_results": [
+    {
+      "id": "61-王怀煦 2024-11-5全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "183-赵一朵 2021-11-9全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "345-李苡泽 2024-12-25全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "176-赵承赋 2025-4-11全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "138-游鑫岳 2022-8-2全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "375-刘易阳 2024-11-14全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "241-程诺 2024-11-26全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "382-刘子悦 2021-12-10全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "113-许晚夏 2024-4-7全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "125-杨杨 2024-6-25全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "437-代靖羽-2024-11-13全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "197-朱嘉铭 2025-3-20全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "426-张云菘-2019-10-22全麻（缺2）_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "375-刘易阳 2024-11-14全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "395-吕芯语 2021-11-16全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "282-郭舒阳 2022-11-4全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "416-潘楷昕 2025-1-10全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "84-王泽一 2024-12-10全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "168-张云乔 2025-2-27全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "204-吴沐宸-2019-9-29-全麻（缺1）_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "155-张睿晗 2022-7-26全麻（缺2）_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "380-刘泽宣 2022-6-21全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "440-王语茗-2024-3-22全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "5-祁炳辰 2024-11-1全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "365-刘柄硕 2024-7-26全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "269-高铭初 2024-4-12全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "366-刘炳岐 2024-7-26全麻（缺2）_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "353-李子琪 2021-5-18全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "287-韩李一佳 2024-2-2全麻（缺2）_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "188-周昊宇 2024-12-12全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "395-吕芯语 2021-11-16全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "105-谢梓婵 2025-2-24全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "345-李苡泽 2024-12-25全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "278-关璟晨兮 2024-5-13全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "396-吕一可 2024-5-17全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "148-张景瑜 2024-11-7全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "431-崔一诺-2025-4-8全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "178-赵浩然 2021-7-23全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "91-王梓原 2024-12-10全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "196-周梓芯 2021-11-26全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "210-白羽璐-2022-2-21全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "400-马祎昕 2024-12-20全麻（缺1）_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "137-雍可心 2024-10-25全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "310-江来仪 2022-2-25全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "185-赵云开 2022-6-30全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "359-梁怿晗 2022-6-10全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "217-曹翰 2024-3-15全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "153-张茹歆 2024-9-19全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "350-李玥欣 2025-3-25全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "231-陈妙言 2025-1-2全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "151-张绮航 2021-6-21全麻_upper_original",
+      "ground_truth": false,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": true
+    },
+    {
+      "id": "99-文奕桐 2024-12-5全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "220-曹艺涵 2024-2-8全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "124-杨徐朗瑞 2024-12-3全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "21-尚子懿 2021-3-30全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "158-张轩齐 2024-11-29全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "118-杨洛屿 2024-3-29全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "347-李翊沅 2024-6-27全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "17-任梓浠 2024-11-29全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "293-贺进芃 2025-1-9全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "25-舒宸宇 2024-12-17全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "87-王子扬 2024-12-6全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "398-马鑫 2021-10-19全麻（缺2）_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "128-杨煜楷 2025-3-13全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "344-李馨瑶 2021-10-19全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "223-曹子齐 2022-4-22全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "89-王子悠 2022-11-24全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "33-孙柏霖 2024-6-21全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "365-刘柄硕 2024-7-26全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "32-苏奕澄 2024-11-7全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "131-杨紫钰 2024-8-12全麻_upper_original",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "296-胡鸿乐 2020-8-25全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "30-苏欣浪 2022-6-16全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "350-李玥欣 2025-3-25全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "411-穆亦晗 2024-12-10全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "47-田铭宸 2024-4-1全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "61-王怀煦 2024-11-5全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "354-李籽沐 2024-4-19全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "324-兰若汐 2024-12-17全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "438-刘筱晗-2024-4-7全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "342-李思源 2024-5-24全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "386-柳汐晗雪 2024-10-31全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "257-杜锦墨 2024-11-13全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "374-刘彦杰 2024-12-24全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "331-李嘉祥 2024-1-19全麻（缺2）_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "73-王歆然 2024-6-28全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_upper_original",
+      "ground_truth": false,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": true
+    },
+    {
+      "id": "282-郭舒阳 2022-11-4全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "64-王敬菲 2024-3-25全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "350-李玥欣 2025-3-25全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "258-杜乐成 2022-9-23全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "320-柯梓萌 2025-3-6全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "42-孙一禾 2024-11-5全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "213-包学达 2024-11-20全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "297-胡诗晨 2024-5-14全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "19-阮辰峰 2025-3-13全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "393-吕高辰 2025-1-16全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "15-任潇然 2024-5-16全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "139-于卓凡 2024-8-12全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "279-郭晨博 2024-7-19全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "205-阿碧雅斯-2024-11-22全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "205-阿碧雅斯-2024-11-22全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "348-李羽婧 2022-8-11全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "155-张睿晗 2022-7-26全麻（缺2）_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "188-周昊宇 2024-12-12全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "302-胡奕禾 2024-12-5全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "77-王一伊 2024-10-22全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "53-王安琦 2024-4-22全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "425-张羽萱-2019-10-12-全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "187-郑大焱 2024-12-11全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "136-仪诺 2024-7-15全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "83-王樱童 2025-2-25全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "280-郭楚珩 2023-1-17全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": true
+    },
+    {
+      "id": "150-张启梵 2024-6-24全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "88-王子阳 2024-11-12全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "236-陈钰莹 2021-12-10全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "199-朱逸琛 2024-9-26全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "183-赵一朵 2021-11-9全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "102-吴于瑾 2024-7-23全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "220-曹艺涵 2024-2-8全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "390-罗祎泽 2021-10-29全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "334-李洛尘 2024-10-22全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "262-樊嘉佑 2024-12-13全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "325-雷鹏煜 2022-7-22全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "123-杨馨玥 2022-5-6全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "443-高芯安-2024-11-14全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "350-李玥欣 2025-3-25全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "318-巨文馨 2024-4-8全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "428-兰嘉洋-2022-6-14全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "407-孟子诺 2023-3-9全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "110-徐文岳 2023-2-2全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "62-王佳宇 2024-5-30全麻（缺2）_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "231-陈妙言 2025-1-2全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "137-雍可心 2024-10-25全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "105-谢梓婵 2025-2-24全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "377-刘奕轩 2022-3-31全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "355-连佳乐 2025-2-13全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "167-张昱宸 2022-3-8全麻_upper_original",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "1-彭志远 2024-1-26全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "190-周怀瑾 2021-9-24全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "408-闵谦 2024-12-3全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "137-雍可心 2024-10-25全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "163-张以栀 2022-2-11全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "26-宋峻瑜 2022-4-26全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "255-窦依欣 2025-1-10全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "164-张艺凡 2024-11-4全麻（缺2）_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "288-韩梓睿-2019-10-22全麻（缺1）_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "252-董千辉 2020-8-21全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "231-陈妙言 2025-1-2全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "82-王奕翔 2024-10-21全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "159-张雪蕊 2025-3-31全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "238-陈泽豪 2024-11-14全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "400-马祎昕 2024-12-20全麻（缺1）_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "118-杨洛屿 2024-3-29全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "323-库扎德 2024-11-5全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "9-秦子涵 2022-2-25全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "341-李舒雨 2024-12-21全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "340-李睿晨 2024-12-23全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "420-乔晨希-2019-11-1全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "377-刘奕轩 2022-3-31全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "26-宋峻瑜 2022-4-26全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "163-张以栀 2022-2-11全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "24-石欣妤 2024-3-25全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "441-甘林夕-2021-3-23全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "52-万梓萌 2024-10-18全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "79-王艺儒 2024-4-26全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "134-姚雨昕 2021-4-6全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "106-邢文晟 2022-3-28全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "306-惠梓潇 2025-4-3全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "10-邱唯佐 2021-6-21全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "318-巨文馨 2024-4-8全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "162-张依诺 2024-3-11全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "47-田铭宸 2024-4-1全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "410-慕旭华 2025-2-13全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "226-常桓宁 2021-7-2全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "228-晁煦滢 2024-11-25全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "367-刘铖原 2024-11-7全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "72-王昕瑶 2022-12-9全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "386-柳汐晗雪 2024-10-31全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "107-徐景珩 2024-12-27全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "55-王诚锐 2024-11-21全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "174-赵炳杰 2024-8-19全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "236-陈钰莹 2021-12-10全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "441-甘林夕-2021-3-23全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": true
+    },
+    {
+      "id": "345-李苡泽 2024-12-25全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "347-李翊沅 2024-6-27全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "305-黄郅淑 2022-8-18全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "280-郭楚珩 2023-1-17全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "194-周夏东 2024-11-27全麻（缺2）_upper_shift",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "53-王安琦 2024-4-22全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "354-李籽沐 2024-4-19全麻_upper_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "302-胡奕禾 2024-12-5全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "286-韩景怡 2021-11-12全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "304-黄欣北 2022-4-8全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "72-王昕瑶 2022-12-9全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "423-温宇辰-2019-10-16全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "26-宋峻瑜 2022-4-26全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "150-张启梵 2024-6-24全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "194-周夏东 2024-11-27全麻（缺2）_upper_tilt",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "105-谢梓婵 2025-2-24全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "307-季微雅 2024-12-13全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "87-王子扬 2024-12-6全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "123-杨馨玥 2022-5-6全麻_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_upper_original",
+      "ground_truth": false,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": true
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "154-张锐新 2025-2-6全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "411-穆亦晗 2024-12-10全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "158-张轩齐 2024-11-29全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "223-曹子齐 2022-4-22全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_lower_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "212-白梓恩 2022-9-9全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "286-韩景怡 2021-11-12全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "416-潘楷昕 2025-1-10全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "357-梁恒硕 2022-5-12全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "88-王子阳 2024-11-12全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "307-季微雅 2024-12-13全麻_upper_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "174-赵炳杰 2024-8-19全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "294-侯熠宸 2024-4-1全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "230-陈柯睿 2025-3-7全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "224-曾一腾 2024-3-1全麻_lower_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "13-任泉秀 2024-9-19全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "79-王艺儒 2024-4-26全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "227-常子龙 2024-10-15全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "49-田兆桐 2022-2-15全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "31-苏屹辰 2025-2-20全麻_upper_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "75-王一航 2024-6-7全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "179-赵米嘉 2024-8-2全麻_lower_shift",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "378-刘予诺 2024-7-22全麻_lower_original",
+      "ground_truth": true,
+      "prediction": false,
+      "raw_response": "No",
+      "correct": false
+    },
+    {
+      "id": "275-葛杨靖浩 2021-7-27全麻_lower_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "104-项思远 2025-1-3全麻_upper_shift",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "366-刘炳岐 2024-7-26全麻（缺2）_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "421-屈远翔-2019-10-17全麻（缺2）_upper_tilt",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    },
+    {
+      "id": "29-宋奕杉 2021-6-9全麻_lower_original",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "89-王子悠 2022-11-24全麻_lower_tilt",
+      "ground_truth": true,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": true
+    },
+    {
+      "id": "394-吕无忧 2022-11-17全麻_upper_original",
+      "ground_truth": false,
+      "prediction": true,
+      "raw_response": "Yes.",
+      "correct": false
+    }
+  ]
+}

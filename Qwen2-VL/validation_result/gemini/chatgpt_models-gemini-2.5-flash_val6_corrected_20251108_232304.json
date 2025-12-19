@@ -1,0 +1,1365 @@
+{
+  "summary": {
+    "model": "models/gemini-2.5-flash",
+    "dataset": "val6_corrected",
+    "data_size": 67,
+    "overall_precision": 0.7481203007518797,
+    "overall_recall": 0.42887931034482757,
+    "total_tp": 199,
+    "total_fp": 67,
+    "total_tn": 139,
+    "total_fn": 265,
+    "estimated_cost_usd": 0.00231615,
+    "total_input_tokens": 30882,
+    "total_output_tokens": 0
+  },
+  "per_tooth_metrics": {
+    "left_tooth_A": {
+      "TP": 19,
+      "FP": 12,
+      "TN": 19,
+      "FN": 17,
+      "precision": 0.6129032258064516,
+      "recall": 0.5277777777777778
+    },
+    "left_tooth_B": {
+      "TP": 18,
+      "FP": 13,
+      "TN": 23,
+      "FN": 13,
+      "precision": 0.5806451612903226,
+      "recall": 0.5806451612903226
+    },
+    "left_tooth_C": {
+      "TP": 18,
+      "FP": 0,
+      "TN": 28,
+      "FN": 21,
+      "precision": 1.0,
+      "recall": 0.46153846153846156
+    },
+    "left_tooth_D": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 1,
+      "FN": 42,
+      "precision": 1.0,
+      "recall": 0.36363636363636365
+    },
+    "left_tooth_E": {
+      "TP": 25,
+      "FP": 0,
+      "TN": 5,
+      "FN": 37,
+      "precision": 1.0,
+      "recall": 0.4032258064516129
+    },
+    "right_tooth_A": {
+      "TP": 20,
+      "FP": 18,
+      "TN": 15,
+      "FN": 14,
+      "precision": 0.5263157894736842,
+      "recall": 0.5882352941176471
+    },
+    "right_tooth_B": {
+      "TP": 18,
+      "FP": 16,
+      "TN": 18,
+      "FN": 15,
+      "precision": 0.5294117647058824,
+      "recall": 0.5454545454545454
+    },
+    "right_tooth_C": {
+      "TP": 12,
+      "FP": 6,
+      "TN": 29,
+      "FN": 20,
+      "precision": 0.6666666666666666,
+      "recall": 0.375
+    },
+    "right_tooth_D": {
+      "TP": 22,
+      "FP": 1,
+      "TN": 0,
+      "FN": 44,
+      "precision": 0.9565217391304348,
+      "recall": 0.3333333333333333
+    },
+    "right_tooth_E": {
+      "TP": 23,
+      "FP": 1,
+      "TN": 1,
+      "FN": 42,
+      "precision": 0.9583333333333334,
+      "recall": 0.35384615384615387
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "175-赵博远 2024-7-8全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\",\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "281-郭涵宇 2024-2-1全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Extensive dental caries with cavitation and material loss",
+        "lower_left_tooth_B": "Dental caries with occlusal cavitation",
+        "lower_right_tooth_A": "Severe dental caries with large cavitation and likely pulpal involvement",
+        "lower_right_tooth_B": "Dental caries with occlusal and possibly interproximal cavitation"
+      },
+      "raw_response": "{\n  \"lower_left_tooth_A\": \"Extensive dental caries with cavitation and material loss\",\n  \"lower_left_tooth_B\": \"Dental caries with occlusal cavitation\",\n  \"lower_right_tooth_A\": \"Severe dental caries with large cavitation and likely pulpal involvement\",\n  \"lower_right_tooth_B\": \"Dental caries with occlusal and possibly interproximal cavitation\"\n}"
+    },
+    {
+      "id": "198-朱欣严 2025-3-21全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_B": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_B\": \"present\",\n  \"lower_right_tooth_A\": \"present\",\n  \"lower_right_tooth_B\": \"present\"\n}\n```"
+    },
+    {
+      "id": "435- 邱梓皓-2025-1-17全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Upon careful examination of the upper jaw images, the following teeth show visible signs of dental problems or abnormalities, primarily severe dental caries:\n\n*   **upper_left_tooth_A:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_B:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_C:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_D:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_E:** present (severe decay with significant loss of tooth structure, likely pulp involvement)\n*   **upper_right_tooth_A:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_B:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_C:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_D:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_E:** present (severe decay with significant loss of tooth structure, visible pulp exposure/inflammation)",
+      "raw_response": "Upon careful examination of the upper jaw images, the following teeth show visible signs of dental problems or abnormalities, primarily severe dental caries:\n\n*   **upper_left_tooth_A:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_B:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_C:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_D:** present (severe decay with significant loss of tooth structure)\n*   **upper_left_tooth_E:** present (severe decay with significant loss of tooth structure, likely pulp involvement)\n*   **upper_right_tooth_A:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_B:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_C:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_D:** present (severe decay with significant loss of tooth structure)\n*   **upper_right_tooth_E:** present (severe decay with significant loss of tooth structure, visible pulp exposure/inflammation)"
+    },
+    {
+      "id": "156-张芯语 2022-6-23全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Severe dental caries with extensive tooth structure loss on occlusal, buccal, and lingual surfaces, likely involving the pulp.",
+        "lower_left_tooth_B": "Extensive dental caries with significant tooth structure loss on occlusal and interproximal surfaces.",
+        "lower_right_tooth_A": "Severe dental caries with extensive tooth structure loss on occlusal, buccal, and lingual surfaces, likely involving the pulp.",
+        "lower_right_tooth_B": "Extensive dental caries with significant tooth structure loss on occlusal and interproximal surfaces."
+      },
+      "raw_response": "{\n  \"lower_left_tooth_A\": \"Severe dental caries with extensive tooth structure loss on occlusal, buccal, and lingual surfaces, likely involving the pulp.\",\n  \"lower_left_tooth_B\": \"Extensive dental caries with significant tooth structure loss on occlusal and interproximal surfaces.\",\n  \"lower_right_tooth_A\": \"Severe dental caries with extensive tooth structure loss on occlusal, buccal, and lingual surfaces, likely involving the pulp.\",\n  \"lower_right_tooth_B\": \"Extensive dental caries with significant tooth structure loss on occlusal and interproximal surfaces.\"\n}"
+    },
+    {
+      "id": "218-曹汐睿 2024-11-18全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Based on the provided images, here are the identified dental problems or abnormalities:\n\n*   **upper_left_tooth_D**: Early caries/demineralization (on the buccal/occlusal surface of the primary first molar)\n*   **upper_left_tooth_E**: Caries (on the occlusal surface of the primary second molar)\n*   **upper_right_tooth_D**: Early caries/demineralization (on the buccal/occlusal surface of the primary first molar)\n*   **upper_right_tooth_E**: Caries (on the occlusal surface of the primary second molar)",
+      "raw_response": "Based on the provided images, here are the identified dental problems or abnormalities:\n\n*   **upper_left_tooth_D**: Early caries/demineralization (on the buccal/occlusal surface of the primary first molar)\n*   **upper_left_tooth_E**: Caries (on the occlusal surface of the primary second molar)\n*   **upper_right_tooth_D**: Early caries/demineralization (on the buccal/occlusal surface of the primary first molar)\n*   **upper_right_tooth_E**: Caries (on the occlusal surface of the primary second molar)"
+    },
+    {
+      "id": "298-胡婉萱 2022-9-2全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "incisal wear, demineralization, possible early caries",
+        "upper_left_tooth_B": "incisal wear, demineralization, possible early caries",
+        "upper_left_tooth_C": "incisal wear, demineralization, possible early caries",
+        "upper_left_tooth_D": "deep occlusal caries with significant tooth structure loss, likely pulpal involvement",
+        "upper_left_tooth_E": "extensive deep occlusal and interproximal caries with significant tooth structure loss and likely pulpal involvement",
+        "upper_right_tooth_A": "incisal wear, demineralization, possible early caries",
+        "upper_right_tooth_B": "incisal wear, demineralization, possible early caries",
+        "upper_right_tooth_C": "incisal wear, demineralization, possible early caries",
+        "upper_right_tooth_E": "extensive deep occlusal and interproximal caries with significant tooth structure loss and likely pulpal involvement"
+      },
+      "raw_response": "Here is an analysis of the upper jaw images, identifying teeth with visible issues:\n\n```json\n{\n  \"upper_left_tooth_A\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_left_tooth_B\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_left_tooth_C\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_left_tooth_D\": \"deep occlusal caries with significant tooth structure loss, likely pulpal involvement\",\n  \"upper_left_tooth_E\": \"extensive deep occlusal and interproximal caries with significant tooth structure loss and likely pulpal involvement\",\n  \"upper_right_tooth_A\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_right_tooth_B\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_right_tooth_C\": \"incisal wear, demineralization, possible early caries\",\n  \"upper_right_tooth_E\": \"extensive deep occlusal and interproximal caries with significant tooth structure loss and likely pulpal involvement\"\n}\n```"
+    },
+    {
+      "id": "207-白昊鑫-2012-7-6全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Extensive occlusal and buccal caries with cavitation, deep discoloration.",
+        "lower_left_tooth_B": "Extensive occlusal and buccal caries with cavitation, deep discoloration.",
+        "lower_left_tooth_C": "Buccal surface extrinsic staining/hypoplasia.",
+        "lower_right_tooth_A": "Extensive occlusal and buccal caries with cavitation, deep discoloration.",
+        "lower_right_tooth_B": "Extensive occlusal and buccal caries with cavitation, deep discoloration.",
+        "lower_right_tooth_C": "Buccal surface extrinsic staining/hypoplasia."
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_A\": \"Extensive occlusal and buccal caries with cavitation, deep discoloration.\",\n  \"lower_left_tooth_B\": \"Extensive occlusal and buccal caries with cavitation, deep discoloration.\",\n  \"lower_left_tooth_C\": \"Buccal surface extrinsic staining/hypoplasia.\",\n  \"lower_right_tooth_A\": \"Extensive occlusal and buccal caries with cavitation, deep discoloration.\",\n  \"lower_right_tooth_B\": \"Extensive occlusal and buccal caries with cavitation, deep discoloration.\",\n  \"lower_right_tooth_C\": \"Buccal surface extrinsic staining/hypoplasia.\"\n}\n```"
+    },
+    {
+      "id": "270-高栩晨 2025-4-11全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_D": "occlusal discoloration/possible early caries",
+        "upper_left_tooth_E": "occlusal caries with cavitation"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_D\": \"occlusal discoloration/possible early caries\",\n  \"upper_left_tooth_E\": \"occlusal caries with cavitation\"\n}\n```"
+    },
+    {
+      "id": "193-周雯熙 2022-5-16全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Upon careful examination of the upper jaw images, the following teeth show visible signs of dental problems or abnormalities:\n\n*   **upper_left_tooth_A:** present (extensive dental caries)\n*   **upper_left_tooth_B:** present (extensive dental caries)\n*   **upper_left_tooth_C:** present (extensive dental caries)\n*   **upper_left_tooth_D:** present (extensive dental caries)\n*   **upper_left_tooth_E:** present (dental caries in pits and fissures)\n*   **upper_right_tooth_A:** present (extensive dental caries)\n*   **upper_right_tooth_B:** present (extensive dental caries)\n*   **upper_right_tooth_C:** present (extensive dental caries)\n*   **upper_right_tooth_D:** present (extensive dental caries)\n*   **upper_right_tooth_E:** present (dental caries in pits and fissures)",
+      "raw_response": "Upon careful examination of the upper jaw images, the following teeth show visible signs of dental problems or abnormalities:\n\n*   **upper_left_tooth_A:** present (extensive dental caries)\n*   **upper_left_tooth_B:** present (extensive dental caries)\n*   **upper_left_tooth_C:** present (extensive dental caries)\n*   **upper_left_tooth_D:** present (extensive dental caries)\n*   **upper_left_tooth_E:** present (dental caries in pits and fissures)\n*   **upper_right_tooth_A:** present (extensive dental caries)\n*   **upper_right_tooth_B:** present (extensive dental caries)\n*   **upper_right_tooth_C:** present (extensive dental caries)\n*   **upper_right_tooth_D:** present (extensive dental caries)\n*   **upper_right_tooth_E:** present (dental caries in pits and fissures)"
+    },
+    {
+      "id": "394-吕无忧 2022-11-17全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {},
+      "raw_response": "{}"
+    },
+    {
+      "id": "221-曹艺源 2024-7-12全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Dental Caries",
+        "lower_left_tooth_B": "Dental Caries",
+        "lower_right_tooth_A": "Dental Caries",
+        "lower_right_tooth_B": "Dental Caries"
+      },
+      "raw_response": "Here is the analysis of the lower jaw images:\n\n```json\n{\n  \"lower_left_tooth_A\": \"Dental Caries\",\n  \"lower_left_tooth_B\": \"Dental Caries\",\n  \"lower_right_tooth_A\": \"Dental Caries\",\n  \"lower_right_tooth_B\": \"Dental Caries\"\n}\n```"
+    },
+    {
+      "id": "270-高栩晨 2025-4-11全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Deep, stained occlusal grooves and pits, suggestive of incipient caries or heavy staining requiring further evaluation.",
+        "lower_left_tooth_B": "Large, discolored occlusal restoration with suspected marginal breakdown and/or recurrent decay.",
+        "lower_left_tooth_C": "Discolored occlusal restoration, possibly an amalgam, with minor marginal discoloration.",
+        "lower_right_tooth_A": "Deep, stained occlusal grooves and pits, suggestive of incipient caries or heavy staining requiring further evaluation.",
+        "lower_right_tooth_B": "Large, discolored occlusal restoration with suspected marginal breakdown and/or recurrent decay.",
+        "lower_right_tooth_C": "Discolored occlusal restoration, possibly an amalgam, with minor marginal discoloration."
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_A\": \"Deep, stained occlusal grooves and pits, suggestive of incipient caries or heavy staining requiring further evaluation.\",\n  \"lower_left_tooth_B\": \"Large, discolored occlusal restoration with suspected marginal breakdown and/or recurrent decay.\",\n  \"lower_left_tooth_C\": \"Discolored occlusal restoration, possibly an amalgam, with minor marginal discoloration.\",\n  \"lower_right_tooth_A\": \"Deep, stained occlusal grooves and pits, suggestive of incipient caries or heavy staining requiring further evaluation.\",\n  \"lower_right_tooth_B\": \"Large, discolored occlusal restoration with suspected marginal breakdown and/or recurrent decay.\",\n  \"lower_right_tooth_C\": \"Discolored occlusal restoration, possibly an amalgam, with minor marginal discoloration.\"\n}\n```"
+    },
+    {
+      "id": "425-张羽萱-2019-10-12-全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "carious lesion",
+        "upper_left_tooth_B": "carious lesion",
+        "upper_left_tooth_D": "carious lesion",
+        "upper_left_tooth_E": "carious lesion",
+        "upper_right_tooth_A": "carious lesion",
+        "upper_right_tooth_B": "carious lesion",
+        "upper_right_tooth_D": "carious lesion",
+        "upper_right_tooth_E": "carious lesion"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_A\": \"carious lesion\",\n  \"upper_left_tooth_B\": \"carious lesion\",\n  \"upper_left_tooth_D\": \"carious lesion\",\n  \"upper_left_tooth_E\": \"carious lesion\",\n  \"upper_right_tooth_A\": \"carious lesion\",\n  \"upper_right_tooth_B\": \"carious lesion\",\n  \"upper_right_tooth_D\": \"carious lesion\",\n  \"upper_right_tooth_E\": \"carious lesion\"\n}\n```"
+    },
+    {
+      "id": "48-田文昕 2024-2-27全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "raw_response": "Based on the careful examination of the lower jaw images:\n\n```json\n{\n  \"lower_left_tooth_E\": \"present\",\n  \"lower_right_tooth_E\": \"present\",\n  \"lower_right_tooth_6\": \"present\"\n}\n```"
+    },
+    {
+      "id": "251-董翎烁 2024-12-27全麻（缺2）_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_A\": \"present\",\n  \"lower_left_tooth_B\": \"present\",\n  \"lower_right_tooth_A\": \"present\",\n  \"lower_right_tooth_B\": \"present\"\n}\n```"
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_left_tooth_6": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_6": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "missing primary tooth, palatally displaced/impacted permanent successor",
+        "upper_left_tooth_A": "microdontia (peg-shaped), enamel hypoplasia, displacement"
+      },
+      "raw_response": "Upon careful examination of the provided images, the following teeth in the upper jaw show signs of dental problems or abnormalities, labeled from A to E (where A represents the central incisor, B the lateral incisor, etc., in primary dentition):\n\n*   **upper_right_tooth_A**: The primary upper right central incisor is missing. A permanent successor is visible in the palatal view (Image 1), erupting significantly palatally and likely impacted due to a supernumerary tooth (mesiodens) in the midline.\n*   **upper_left_tooth_A**: The primary upper left central incisor is present but exhibits microdontia (peg-shaped appearance), enamel hypoplasia/irregularities, and is displaced due to the presence of the supernumerary tooth in the midline.\n\n```json\n{\n  \"upper_right_tooth_A\": \"missing primary tooth, palatally displaced/impacted permanent successor\",\n  \"upper_left_tooth_A\": \"microdontia (peg-shaped), enamel hypoplasia, displacement\"\n}\n```"
+    },
+    {
+      "id": "85-王致博 2021-5-21全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_B": "occlusal carious lesion",
+        "lower_right_tooth_A": "large occlusal carious lesion",
+        "lower_right_tooth_B": "failing restoration with recurrent caries"
+      },
+      "raw_response": "Based on the examination of the lower jaw images, here are the identified dental problems and abnormalities:\n\n{\n  \"lower_left_tooth_B\": \"occlusal carious lesion\",\n  \"lower_right_tooth_A\": \"large occlusal carious lesion\",\n  \"lower_right_tooth_B\": \"failing restoration with recurrent caries\"\n}"
+    },
+    {
+      "id": "22-沈慕凡 2024-12-26全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "As a pediatric dentist analyzing the provided images of the lower jaw, here are the identified dental problems and abnormalities for the visible teeth:\n\n**Lower Left Quadrant (Patient's Right):**\n*   **lower_left_tooth_A**: Extensive mesio-buccal caries with evidence of a failing restoration or crown.\n*   **lower_left_tooth_B**: Buccal surface incipient caries/demineralization.\n\n**Lower Right Quadrant (Patient's Left):**\n*   **lower_right_tooth_A**: Occlusal staining with possible recurrent/incipient caries around an existing restoration.\n*   **lower_right_tooth_B**: Occlusal pit and fissure staining/incipient caries.",
+      "raw_response": "As a pediatric dentist analyzing the provided images of the lower jaw, here are the identified dental problems and abnormalities for the visible teeth:\n\n**Lower Left Quadrant (Patient's Right):**\n*   **lower_left_tooth_A**: Extensive mesio-buccal caries with evidence of a failing restoration or crown.\n*   **lower_left_tooth_B**: Buccal surface incipient caries/demineralization.\n\n**Lower Right Quadrant (Patient's Left):**\n*   **lower_right_tooth_A**: Occlusal staining with possible recurrent/incipient caries around an existing restoration.\n*   **lower_right_tooth_B**: Occlusal pit and fissure staining/incipient caries."
+    },
+    {
+      "id": "337-李培垚 2021-12-14全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_B": "Disto-occlusal caries lesion"
+      },
+      "raw_response": "```json\n{\n  \"lower_right_tooth_B\": \"Disto-occlusal caries lesion\"\n}\n```"
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "dental caries",
+        "lower_left_tooth_E": "dental caries",
+        "lower_right_tooth_D": "dental caries",
+        "lower_right_tooth_E": "dental caries"
+      },
+      "raw_response": "{\n  \"lower_left_tooth_D\": \"dental caries\",\n  \"lower_left_tooth_E\": \"dental caries\",\n  \"lower_right_tooth_D\": \"dental caries\",\n  \"lower_right_tooth_E\": \"dental caries\"\n}"
+    },
+    {
+      "id": "178-赵浩然 2021-7-23全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Here's an analysis of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries with brown discoloration.\n*   **lower_left_tooth_B**: Extensive occlusal and buccal/lingual caries with brown discoloration.\n*   **lower_left_tooth_C**: Incisal edge discoloration and possible early caries.\n*   **lower_right_tooth_A**: Extensive occlusal caries with brown discoloration.\n*   **lower_right_tooth_B**: Extensive occlusal and buccal/lingual caries with brown discoloration.\n*   **lower_right_tooth_C**: Incisal edge discoloration and possible early caries.",
+      "raw_response": "Here's an analysis of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries with brown discoloration.\n*   **lower_left_tooth_B**: Extensive occlusal and buccal/lingual caries with brown discoloration.\n*   **lower_left_tooth_C**: Incisal edge discoloration and possible early caries.\n*   **lower_right_tooth_A**: Extensive occlusal caries with brown discoloration.\n*   **lower_right_tooth_B**: Extensive occlusal and buccal/lingual caries with brown discoloration.\n*   **lower_right_tooth_C**: Incisal edge discoloration and possible early caries."
+    },
+    {
+      "id": "323-库扎德 2024-11-5全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Based on a careful examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Severe occlusal caries\n*   **lower_left_tooth_B**: Occlusal caries\n*   **lower_right_tooth_A**: Extensive and deep occlusal caries with significant tooth structure destruction\n*   **lower_right_tooth_B**: Deep occlusal caries",
+      "raw_response": "Based on a careful examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Severe occlusal caries\n*   **lower_left_tooth_B**: Occlusal caries\n*   **lower_right_tooth_A**: Extensive and deep occlusal caries with significant tooth structure destruction\n*   **lower_right_tooth_B**: Deep occlusal caries"
+    },
+    {
+      "id": "276-巩军勋 2023-7-25全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "extensive caries",
+        "lower_left_tooth_B": "extensive caries",
+        "lower_right_tooth_A": "extensive caries",
+        "lower_right_tooth_B": "extensive caries"
+      },
+      "raw_response": "Upon careful examination of the lower jaw images, the following teeth show visible signs of dental problems:\n\n*   **Lower Left Quadrant:**\n    *   **lower_left_tooth_A**: Extensive occlusal and interproximal caries.\n    *   **lower_left_tooth_B**: Extensive occlusal and interproximal caries, visible from both occlusal and buccal views.\n\n*   **Lower Right Quadrant:**\n    *   **lower_right_tooth_A**: Extensive occlusal and interproximal caries.\n    *   **lower_right_tooth_B**: Extensive occlusal and interproximal caries, visible from both occlusal and buccal views.\n\n```json\n{\n  \"lower_left_tooth_A\": \"extensive caries\",\n  \"lower_left_tooth_B\": \"extensive caries\",\n  \"lower_right_tooth_A\": \"extensive caries\",\n  \"lower_right_tooth_B\": \"extensive caries\"\n}\n```"
+    },
+    {
+      "id": "98-文嘉琪 2020-8-18全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Here's an analysis of the upper jaw images:\n\n*   **upper_right_tooth_A**: Severe dental caries with extensive crown destruction.\n*   **upper_right_tooth_F**: Occlusal pit and fissure staining/possible incipient caries.\n*   **upper_left_tooth_A**: Severe dental caries with extensive crown destruction.\n*   **upper_left_tooth_E**: Occlusal caries.\n*   **upper_left_tooth_F**: Occlusal pit and fissure staining/possible incipient caries.",
+      "raw_response": "Here's an analysis of the upper jaw images:\n\n*   **upper_right_tooth_A**: Severe dental caries with extensive crown destruction.\n*   **upper_right_tooth_F**: Occlusal pit and fissure staining/possible incipient caries.\n*   **upper_left_tooth_A**: Severe dental caries with extensive crown destruction.\n*   **upper_left_tooth_E**: Occlusal caries.\n*   **upper_left_tooth_F**: Occlusal pit and fissure staining/possible incipient caries."
+    },
+    {
+      "id": "96-魏泽睿 2020-8-11全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_A": "discoloration/staining on occlusal surface"
+      },
+      "raw_response": "{\n  \"lower_right_tooth_A\": \"discoloration/staining on occlusal surface\"\n}"
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "Here are the findings based on the provided images:\n\n```json\n{\n  \"lower_left_tooth_A\": \"present\",\n  \"lower_left_tooth_B\": \"present\",\n  \"lower_right_tooth_A\": \"present\",\n  \"lower_right_tooth_B\": \"present\"\n}\n```"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Based on the careful examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries with cavitation.\n*   **lower_right_tooth_A**: Occlusal caries.\n*   **lower_right_tooth_B**: Occlusal caries.",
+      "raw_response": "Based on the careful examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries with cavitation.\n*   **lower_right_tooth_A**: Occlusal caries.\n*   **lower_right_tooth_B**: Occlusal caries."
+    },
+    {
+      "id": "173-张紫昂 2022-10-28全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_D": "Amalgam restoration",
+        "upper_left_tooth_E": "Amalgam restoration",
+        "upper_right_tooth_A": "Enamel hypoplasia, discoloration",
+        "upper_right_tooth_B": "Enamel hypoplasia, discoloration",
+        "upper_right_tooth_C": "Enamel hypoplasia",
+        "upper_right_tooth_D": "Amalgam restoration",
+        "upper_right_tooth_E": "Amalgam restoration"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_D\": \"Amalgam restoration\",\n  \"upper_left_tooth_E\": \"Amalgam restoration\",\n  \"upper_right_tooth_A\": \"Enamel hypoplasia, discoloration\",\n  \"upper_right_tooth_B\": \"Enamel hypoplasia, discoloration\",\n  \"upper_right_tooth_C\": \"Enamel hypoplasia\",\n  \"upper_right_tooth_D\": \"Amalgam restoration\",\n  \"upper_right_tooth_E\": \"Amalgam restoration\"\n}\n```"
+    },
+    {
+      "id": "331-李嘉祥 2024-1-19全麻（缺2）_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Here is the analysis of the upper jaw images:\n\n*   **upper_left_tooth_A**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_left_tooth_B**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_left_tooth_C**: present (Severe dental caries with extensive tooth structure loss.)\n*   **upper_left_tooth_D**: present (Dental caries, likely recurrent around a previous restoration, with significant discoloration and breakdown.)\n*   **upper_right_tooth_A**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_right_tooth_B**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_right_tooth_C**: present (Severe dental caries with extensive tooth structure loss.)\n*   **upper_right_tooth_D**: present (Dental caries, multiple dark lesions on the occlusal surface.)\n*   **upper_right_tooth_E**: present (Suspicious deep, dark pits and fissures on the occlusal surface, indicative of early caries or high-risk areas requiring intervention in this high-caries risk patient.)",
+      "raw_response": "Here is the analysis of the upper jaw images:\n\n*   **upper_left_tooth_A**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_left_tooth_B**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_left_tooth_C**: present (Severe dental caries with extensive tooth structure loss.)\n*   **upper_left_tooth_D**: present (Dental caries, likely recurrent around a previous restoration, with significant discoloration and breakdown.)\n*   **upper_right_tooth_A**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_right_tooth_B**: present (Severe dental caries with extensive tooth structure loss, likely involving the pulp.)\n*   **upper_right_tooth_C**: present (Severe dental caries with extensive tooth structure loss.)\n*   **upper_right_tooth_D**: present (Dental caries, multiple dark lesions on the occlusal surface.)\n*   **upper_right_tooth_E**: present (Suspicious deep, dark pits and fissures on the occlusal surface, indicative of early caries or high-risk areas requiring intervention in this high-caries risk patient.)"
+    },
+    {
+      "id": "107-徐景珩 2024-12-27全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Here's an analysis of the lower jaw images, identifying teeth with visible dental problems or abnormalities:\n\n*   **lower_right_tooth_D**: Decay\n*   **lower_right_tooth_E**: Extensive decay\n*   **lower_right_tooth_6**: Decay (permanent molar)\n*   **lower_left_tooth_D**: Decay\n*   **lower_left_tooth_E**: Extensive decay\n*   **lower_left_tooth_6**: Decay (permanent molar)",
+      "raw_response": "Here's an analysis of the lower jaw images, identifying teeth with visible dental problems or abnormalities:\n\n*   **lower_right_tooth_D**: Decay\n*   **lower_right_tooth_E**: Extensive decay\n*   **lower_right_tooth_6**: Decay (permanent molar)\n*   **lower_left_tooth_D**: Decay\n*   **lower_left_tooth_E**: Extensive decay\n*   **lower_left_tooth_6**: Decay (permanent molar)"
+    },
+    {
+      "id": "141-余铖洋 2023-12-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Mesio-occlusal caries with discoloration and tooth structure loss",
+        "lower_left_tooth_B": "Extensive mesio-occlusal caries with deep cavitation, likely pulp exposure, and severe tooth structure loss",
+        "lower_left_tooth_C": "Occlusal caries with discoloration and cavitation",
+        "lower_right_tooth_A": "Occlusal and buccal caries with brown discoloration",
+        "lower_right_tooth_B": "Extensive occlusal caries with cavitation and tooth structure loss"
+      },
+      "raw_response": "Here's an analysis of the lower jaw images, identifying teeth with visible dental problems or abnormalities, labeled sequentially from A for the most mesial affected tooth on each side:\n\n**Lower Left Quadrant (patient's left):**\n*   **lower_left_tooth_A** (primary canine): Mesio-occlusal caries with discoloration and tooth structure loss.\n*   **lower_left_tooth_B** (primary first molar): Extensive mesio-occlusal caries with deep cavitation, likely pulp exposure, and severe tooth structure loss.\n*   **lower_left_tooth_C** (primary second molar): Occlusal caries with discoloration and cavitation.\n\n**Lower Right Quadrant (patient's right):**\n*   **lower_right_tooth_A** (primary first molar): Occlusal and buccal caries with brown discoloration.\n*   **lower_right_tooth_B** (primary second molar): Extensive occlusal caries with cavitation and tooth structure loss.\n\n```json\n{\n  \"lower_left_tooth_A\": \"Mesio-occlusal caries with discoloration and tooth structure loss\",\n  \"lower_left_tooth_B\": \"Extensive mesio-occlusal caries with deep cavitation, likely pulp exposure, and severe tooth structure loss\",\n  \"lower_left_tooth_C\": \"Occlusal caries with discoloration and cavitation\",\n  \"lower_right_tooth_A\": \"Occlusal and buccal caries with brown discoloration\",\n  \"lower_right_tooth_B\": \"Extensive occlusal caries with cavitation and tooth structure loss\"\n}\n```"
+    },
+    {
+      "id": "407-孟子诺 2023-3-9全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Here is the analysis of the upper jaw images, identifying teeth with visible dental problems or abnormalities:\n\n*   **upper_left_tooth_A**: caries/compromised restoration\n*   **upper_left_tooth_B**: caries/compromised restoration\n*   **upper_left_tooth_C**: caries/compromised restoration\n*   **upper_left_tooth_D**: caries/compromised restoration\n*   **upper_left_tooth_E**: caries/compromised restoration\n*   **upper_right_tooth_A**: caries/compromised restoration\n*   **upper_right_tooth_B**: caries/compromised restoration\n*   **upper_right_tooth_C**: caries/compromised restoration\n*   **upper_right_tooth_D**: caries/compromised restoration\n*   **upper_right_tooth_E**: caries/compromised restoration",
+      "raw_response": "Here is the analysis of the upper jaw images, identifying teeth with visible dental problems or abnormalities:\n\n*   **upper_left_tooth_A**: caries/compromised restoration\n*   **upper_left_tooth_B**: caries/compromised restoration\n*   **upper_left_tooth_C**: caries/compromised restoration\n*   **upper_left_tooth_D**: caries/compromised restoration\n*   **upper_left_tooth_E**: caries/compromised restoration\n*   **upper_right_tooth_A**: caries/compromised restoration\n*   **upper_right_tooth_B**: caries/compromised restoration\n*   **upper_right_tooth_C**: caries/compromised restoration\n*   **upper_right_tooth_D**: caries/compromised restoration\n*   **upper_right_tooth_E**: caries/compromised restoration"
+    },
+    {
+      "id": "385-刘梓谦 2024-11-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "261-段天羽 2022-4-19全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Extensive occlusal caries with cavitation",
+        "lower_left_tooth_B": "Occlusal caries with cavitation",
+        "lower_right_tooth_A": "Extensive occlusal caries with significant cavitation",
+        "lower_right_tooth_B": "Occlusal caries with cavitation"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_A\": \"Extensive occlusal caries with cavitation\",\n  \"lower_left_tooth_B\": \"Occlusal caries with cavitation\",\n  \"lower_right_tooth_A\": \"Extensive occlusal caries with significant cavitation\",\n  \"lower_right_tooth_B\": \"Occlusal caries with cavitation\"\n}\n```"
+    },
+    {
+      "id": "138-游鑫岳 2022-8-2全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "373-刘栩琛 2025-1-21全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Extensive dental caries with cavitation and significant tooth structure loss on occlusal and buccal/lingual surfaces.",
+        "lower_left_tooth_B": "Extensive dental caries with cavitation and significant tooth structure loss on occlusal and mesial surfaces.",
+        "lower_left_tooth_C": "Incisal attrition/wear.",
+        "lower_right_tooth_A": "Extensive dental caries with cavitation and significant tooth structure loss on occlusal and buccal surfaces.",
+        "lower_right_tooth_B": "Extensive dental caries with cavitation and significant tooth structure loss on occlusal and mesial surfaces.",
+        "lower_right_tooth_C": "Incisal attrition/wear."
+      },
+      "raw_response": "Here's an analysis of the lower jaw teeth for dental problems or abnormalities:\n\n```json\n{\n  \"lower_left_tooth_A\": \"Extensive dental caries with cavitation and significant tooth structure loss on occlusal and buccal/lingual surfaces.\",\n  \"lower_left_tooth_B\": \"Extensive dental caries with cavitation and significant tooth structure loss on occlusal and mesial surfaces.\",\n  \"lower_left_tooth_C\": \"Incisal attrition/wear.\",\n  \"lower_right_tooth_A\": \"Extensive dental caries with cavitation and significant tooth structure loss on occlusal and buccal surfaces.\",\n  \"lower_right_tooth_B\": \"Extensive dental caries with cavitation and significant tooth structure loss on occlusal and mesial surfaces.\",\n  \"lower_right_tooth_C\": \"Incisal attrition/wear.\"\n}\n```"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "After carefully examining the lower jaw images, here are the identified dental problems and abnormalities:\n\n*   **lower_left_tooth_E**: Occlusal caries (dark discoloration in the pits and fissures).\n*   **lower_left_tooth_D**: Extensive restoration (appears to be a stainless steel crown).\n*   **lower_right_tooth_E**: Occlusal caries (dark discoloration in the pits and fissures).\n*   **lower_right_tooth_D**: Occlusal caries (dark discoloration in the pits and fissures).",
+      "raw_response": "After carefully examining the lower jaw images, here are the identified dental problems and abnormalities:\n\n*   **lower_left_tooth_E**: Occlusal caries (dark discoloration in the pits and fissures).\n*   **lower_left_tooth_D**: Extensive restoration (appears to be a stainless steel crown).\n*   **lower_right_tooth_E**: Occlusal caries (dark discoloration in the pits and fissures).\n*   **lower_right_tooth_D**: Occlusal caries (dark discoloration in the pits and fissures)."
+    },
+    {
+      "id": "3-皮宸楠 2021-6-29全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Here are the identified dental problems in the lower jaw:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries\n*   **lower_left_tooth_B**: Large occlusal caries\n*   **lower_right_tooth_A**: Occlusal caries\n*   **lower_right_tooth_B**: Occlusal caries",
+      "raw_response": "Here are the identified dental problems in the lower jaw:\n\n*   **lower_left_tooth_A**: Extensive occlusal caries\n*   **lower_left_tooth_B**: Large occlusal caries\n*   **lower_right_tooth_A**: Occlusal caries\n*   **lower_right_tooth_B**: Occlusal caries"
+    },
+    {
+      "id": "204-吴沐宸-2019-9-29-全麻（缺1）_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "361-林芮璟 2022-7-5全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/incisal surface.",
+        "upper_left_tooth_B": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.",
+        "upper_left_tooth_C": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.",
+        "upper_left_tooth_D": "Extensive and deep dental caries with dark discoloration and large cavitation on the occlusal surface.",
+        "upper_left_tooth_E": "Dental caries present in occlusal grooves and fossae with dark discoloration.",
+        "upper_left_tooth_F": "Dark discoloration in occlusal grooves, consistent with early dental caries or deep staining in fissures.",
+        "upper_right_tooth_A": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/incisal surface.",
+        "upper_right_tooth_B": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.",
+        "upper_right_tooth_C": "Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.",
+        "upper_right_tooth_D": "Extensive and deep dental caries with dark discoloration and large cavitation on the occlusal surface.",
+        "upper_right_tooth_E": "Dental caries present in occlusal grooves and fossae with dark discoloration.",
+        "upper_right_tooth_F": "Dark discoloration in occlusal grooves, consistent with early dental caries or deep staining in fissures."
+      },
+      "raw_response": "Here is the analysis of the upper jaw images:\n\n```json\n{\n  \"upper_left_tooth_A\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/incisal surface.\",\n  \"upper_left_tooth_B\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.\",\n  \"upper_left_tooth_C\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.\",\n  \"upper_left_tooth_D\": \"Extensive and deep dental caries with dark discoloration and large cavitation on the occlusal surface.\",\n  \"upper_left_tooth_E\": \"Dental caries present in occlusal grooves and fossae with dark discoloration.\",\n  \"upper_left_tooth_F\": \"Dark discoloration in occlusal grooves, consistent with early dental caries or deep staining in fissures.\",\n  \"upper_right_tooth_A\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/incisal surface.\",\n  \"upper_right_tooth_B\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.\",\n  \"upper_right_tooth_C\": \"Extensive dental caries with dark discoloration and significant tooth structure loss on the palatal/occlusal surface.\",\n  \"upper_right_tooth_D\": \"Extensive and deep dental caries with dark discoloration and large cavitation on the occlusal surface.\",\n  \"upper_right_tooth_E\": \"Dental caries present in occlusal grooves and fossae with dark discoloration.\",\n  \"upper_right_tooth_F\": \"Dark discoloration in occlusal grooves, consistent with early dental caries or deep staining in fissures.\"\n}\n```"
+    },
+    {
+      "id": "441-甘林夕-2021-3-23全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "287-韩李一佳 2024-2-2全麻（缺2）_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "Severe occlusal and interproximal decay with cavitation",
+        "lower_left_tooth_B": "Severe occlusal and interproximal decay with cavitation",
+        "lower_left_tooth_C": "Generalized brownish discoloration and significant incisal wear",
+        "lower_left_tooth_D": "Generalized brownish discoloration and significant incisal wear",
+        "lower_left_tooth_E": "Generalized brownish discoloration and significant incisal wear",
+        "lower_right_tooth_A": "Severe occlusal and interproximal decay with cavitation",
+        "lower_right_tooth_B": "Severe occlusal and interproximal decay with cavitation",
+        "lower_right_tooth_C": "Generalized brownish discoloration and significant incisal wear",
+        "lower_right_tooth_D": "Generalized brownish discoloration and significant incisal wear",
+        "lower_right_tooth_E": "Generalized brownish discoloration and significant incisal wear"
+      },
+      "raw_response": "{\n  \"lower_left_tooth_A\": \"Severe occlusal and interproximal decay with cavitation\",\n  \"lower_left_tooth_B\": \"Severe occlusal and interproximal decay with cavitation\",\n  \"lower_left_tooth_C\": \"Generalized brownish discoloration and significant incisal wear\",\n  \"lower_left_tooth_D\": \"Generalized brownish discoloration and significant incisal wear\",\n  \"lower_left_tooth_E\": \"Generalized brownish discoloration and significant incisal wear\",\n  \"lower_right_tooth_A\": \"Severe occlusal and interproximal decay with cavitation\",\n  \"lower_right_tooth_B\": \"Severe occlusal and interproximal decay with cavitation\",\n  \"lower_right_tooth_C\": \"Generalized brownish discoloration and significant incisal wear\",\n  \"lower_right_tooth_D\": \"Generalized brownish discoloration and significant incisal wear\",\n  \"lower_right_tooth_E\": \"Generalized brownish discoloration and significant incisal wear\"\n}"
+    },
+    {
+      "id": "212-白梓恩 2022-9-9全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "Severe dental caries with extensive cavitation and destruction of tooth structure.",
+        "upper_left_tooth_C": "Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the cuspal tip.",
+        "upper_left_tooth_D": "Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the incisal edge.",
+        "upper_left_tooth_E": "Severe enamel defects (hypoplasia/wear) with extensive yellow-brown discoloration/staining and probable dentin exposure on the incisal edge.",
+        "upper_right_tooth_E": "Severe enamel defects (hypoplasia/wear) with extensive yellow-brown discoloration/staining and probable dentin exposure on the incisal edge.",
+        "upper_right_tooth_D": "Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the incisal edge.",
+        "upper_right_tooth_C": "Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the cuspal tip.",
+        "upper_right_tooth_A": "Severe dental caries with extensive cavitation and destruction of tooth structure."
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_A\": \"Severe dental caries with extensive cavitation and destruction of tooth structure.\",\n  \"upper_left_tooth_C\": \"Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the cuspal tip.\",\n  \"upper_left_tooth_D\": \"Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the incisal edge.\",\n  \"upper_left_tooth_E\": \"Severe enamel defects (hypoplasia/wear) with extensive yellow-brown discoloration/staining and probable dentin exposure on the incisal edge.\",\n  \"upper_right_tooth_E\": \"Severe enamel defects (hypoplasia/wear) with extensive yellow-brown discoloration/staining and probable dentin exposure on the incisal edge.\",\n  \"upper_right_tooth_D\": \"Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the incisal edge.\",\n  \"upper_right_tooth_C\": \"Enamel defects (hypoplasia/wear) with significant yellow-brown discoloration/staining on the cuspal tip.\",\n  \"upper_right_tooth_A\": \"Severe dental caries with extensive cavitation and destruction of tooth structure.\"\n}\n```"
+    },
+    {
+      "id": "349-李雨铭 2025-3-21全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "palatal demineralization/early caries and irregular enamel structure",
+        "upper_left_tooth_B": "palatal discoloration and irregular enamel",
+        "upper_left_tooth_D": "dental caries (cavitated lesion)",
+        "upper_right_tooth_A": "palatal demineralization/early caries and irregular enamel structure",
+        "upper_right_tooth_B": "palatal discoloration and irregular enamel",
+        "upper_right_tooth_D": "dental caries (cavitated lesion)"
+      },
+      "raw_response": "Upon careful examination of the upper jaw images, the following teeth show visible signs of dental problems or abnormalities:\n\n*   **upper_left_tooth_A**: Shows signs of palatal demineralization/early caries, as well as irregular enamel structure (possibly hypoplasia).\n*   **upper_left_tooth_B**: Exhibits palatal discoloration and irregular enamel, suggestive of demineralization or early enamel defects.\n*   **upper_left_tooth_D**: Presents with a significant occlusal/palatal cavitated lesion, indicative of dental caries.\n*   **upper_right_tooth_A**: Shows signs of palatal demineralization/early caries, as well as irregular enamel structure (possibly hypoplasia).\n*   **upper_right_tooth_B**: Exhibits palatal discoloration and irregular enamel, suggestive of demineralization or early enamel defects.\n*   **upper_right_tooth_D**: Presents with a significant occlusal/palatal cavitated lesion, indicative of dental caries.\n\n```json\n{\n  \"upper_left_tooth_A\": \"palatal demineralization/early caries and irregular enamel structure\",\n  \"upper_left_tooth_B\": \"palatal discoloration and irregular enamel\",\n  \"upper_left_tooth_D\": \"dental caries (cavitated lesion)\",\n  \"upper_right_tooth_A\": \"palatal demineralization/early caries and irregular enamel structure\",\n  \"upper_right_tooth_B\": \"palatal discoloration and irregular enamel\",\n  \"upper_right_tooth_D\": \"dental caries (cavitated lesion)\"\n}\n```"
+    },
+    {
+      "id": "107-徐景珩 2024-12-27全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "163-张以栀 2022-2-11全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": "Here is the analysis of the upper jaw images:\n\n*   **upper_right_tooth_A**: present (extensive caries)\n*   **upper_right_tooth_B**: present (extensive caries)\n*   **upper_right_tooth_C**: present (caries)\n*   **upper_right_tooth_D**: present (occlusal/palatal caries)\n*   **upper_right_tooth_E**: present (occlusal discoloration/possible early caries)\n*   **upper_left_tooth_A**: present (extensive caries)\n*   **upper_left_tooth_B**: present (extensive caries)\n*   **upper_left_tooth_C**: present (caries)\n*   **upper_left_tooth_D**: present (extensive occlusal caries)\n*   **upper_left_tooth_E**: present (occlusal discoloration/possible early caries)",
+      "raw_response": "Here is the analysis of the upper jaw images:\n\n*   **upper_right_tooth_A**: present (extensive caries)\n*   **upper_right_tooth_B**: present (extensive caries)\n*   **upper_right_tooth_C**: present (caries)\n*   **upper_right_tooth_D**: present (occlusal/palatal caries)\n*   **upper_right_tooth_E**: present (occlusal discoloration/possible early caries)\n*   **upper_left_tooth_A**: present (extensive caries)\n*   **upper_left_tooth_B**: present (extensive caries)\n*   **upper_left_tooth_C**: present (caries)\n*   **upper_left_tooth_D**: present (extensive occlusal caries)\n*   **upper_left_tooth_E**: present (occlusal discoloration/possible early caries)"
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "dental caries",
+        "lower_left_tooth_E": "dental caries",
+        "lower_right_tooth_D": "dental caries",
+        "lower_right_tooth_E": "dental caries"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_D\": \"dental caries\",\n  \"lower_left_tooth_E\": \"dental caries\",\n  \"lower_right_tooth_D\": \"dental caries\",\n  \"lower_right_tooth_E\": \"dental caries\"\n}\n```"
+    },
+    {
+      "id": "440-王语茗-2024-3-22全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_A": "present"
+      },
+      "raw_response": "After careful examination of the provided images focusing on the lower jaw, the following dental abnormality was identified:\n\n*   **lower_right_tooth_A**: Shows signs of an enamel abnormality (e.g., hypoplasia or demineralization) on its facial surface near the incisal edge.\n\n```json\n{\n  \"lower_right_tooth_A\": \"present\"\n}\n```"
+    },
+    {
+      "id": "170-张赵梓言 2024-9-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "Extensive occlusal caries",
+        "lower_right_tooth_D": "Extensive occlusal caries"
+      },
+      "raw_response": "After carefully examining the provided images of the lower jaw, the following dental problems or abnormalities are identified:\n\n*   **Image 1 (Occlusal View):**\n    *   **Lower left side:** The tooth identified as the primary first molar (anterior to the restored primary second molar) exhibits a large, dark, and cavitated carious lesion on its occlusal surface.\n    *   **Lower right side:** Similarly, the tooth identified as the primary first molar (anterior to the restored primary second molar) shows a large, dark, and cavitated carious lesion on its occlusal surface.\n    *   The primary second molars on both the left and right sides appear to have intact restorations and no active decay.\n    *   The lingual surfaces of the lower anterior teeth (incisors and canines) appear healthy from this view.\n\n*   **Image 2 (Frontal View):**\n    *   The labial surfaces of the lower anterior teeth (incisors and canines) appear healthy, with no visible signs of caries, enamel defects, or other abnormalities.\n\nBased on standard primary dentition labeling where 'D' represents the primary first molar within a quadrant (e.g., A=central incisor, B=lateral incisor, C=canine, D=first molar, E=second molar), the affected teeth are the lower left first primary molar and the lower right first primary molar.\n\n```json\n{\n  \"lower_left_tooth_D\": \"Extensive occlusal caries\",\n  \"lower_right_tooth_D\": \"Extensive occlusal caries\"\n}\n```"
+    },
+    {
+      "id": "329-李黄子越 2024-12-31全麻（缺2）_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_A\": \"present\",\n  \"lower_left_tooth_B\": \"present\",\n  \"lower_right_tooth_A\": \"present\",\n  \"lower_right_tooth_B\": \"present\"\n}\n```"
+    },
+    {
+      "id": "38-孙婉清 2023-1-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\",\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "98-文嘉琪 2020-8-18全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "severe caries",
+        "upper_right_tooth_E": "caries (occlusal)",
+        "upper_right_tooth_F": "caries (occlusal)",
+        "upper_left_tooth_A": "severe caries",
+        "upper_left_tooth_E": "caries (occlusal)",
+        "upper_left_tooth_F": "caries (occlusal)"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"severe caries\",\n  \"upper_right_tooth_E\": \"caries (occlusal)\",\n  \"upper_right_tooth_F\": \"caries (occlusal)\",\n  \"upper_left_tooth_A\": \"severe caries\",\n  \"upper_left_tooth_E\": \"caries (occlusal)\",\n  \"upper_left_tooth_F\": \"caries (occlusal)\"\n}\n```"
+    },
+    {
+      "id": "295-呼子渊 2021-10-15全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "As a pediatric dentist analyzing these images, here are the findings for the lower jaw:\n\n*   **lower_left_tooth_A:** Extensive dental caries with significant occlusal and likely proximal cavitation.\n*   **lower_left_tooth_B:** Extensive dental caries with significant occlusal and possibly buccal cavitation.\n*   **lower_right_tooth_A:** Extensive dental caries with significant occlusal and likely distal cavitation and loss of tooth structure.\n*   **lower_right_tooth_B:** Extensive dental caries with significant occlusal and possibly buccal cavitation.",
+      "raw_response": "As a pediatric dentist analyzing these images, here are the findings for the lower jaw:\n\n*   **lower_left_tooth_A:** Extensive dental caries with significant occlusal and likely proximal cavitation.\n*   **lower_left_tooth_B:** Extensive dental caries with significant occlusal and possibly buccal cavitation.\n*   **lower_right_tooth_A:** Extensive dental caries with significant occlusal and likely distal cavitation and loss of tooth structure.\n*   **lower_right_tooth_B:** Extensive dental caries with significant occlusal and possibly buccal cavitation."
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_left_tooth_6": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_6": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_F": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present"
+      },
+      "raw_response": "As a pediatric dentist analyzing the provided images of the upper jaw, I've identified the following teeth with visible signs of dental problems or abnormalities:\n\n*   **`upper_right_tooth_A`**: This tooth, likely the primary central incisor, exhibits significant malpositioning, severe rotation, and an irregular morphology. There is also associated gingival inflammation around its eruption site.\n*   **`upper_right_tooth_B`**: This tooth, likely the primary lateral incisor, appears to be displaced and crowded due to the malposition of the central incisor and the presence of the supernumerary tooth.\n*   **`upper_right_tooth_F`**: This represents the supernumerary tooth (mesiodens) located in the midline, palatal to the primary central incisors. It is malpositioned (palatally erupted) and contributes to the displacement and malposition of adjacent teeth. It is designated as 'F' to account for an extra tooth in the quadrant or region.\n*   **`upper_left_tooth_A`**: This tooth, likely the primary central incisor, is malpositioned and rotated.\n*   **`upper_left_tooth_B`**: This tooth, likely the primary lateral incisor, appears to be displaced and crowded due to the malposition of the central incisor and the supernumerary tooth.\n\nHere is the output in the requested format:\n```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_F\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\"\n}\n```"
+    },
+    {
+      "id": "312-江芷诺 2020-8-25全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_A": "Extensive occlusal restoration with evidence of recurrent decay and marginal breakdown.",
+        "lower_right_tooth_B": "Extensive occlusal restoration with evidence of recurrent decay and marginal breakdown."
+      },
+      "raw_response": "```json\n{\n  \"lower_right_tooth_A\": \"Extensive occlusal restoration with evidence of recurrent decay and marginal breakdown.\",\n  \"lower_right_tooth_B\": \"Extensive occlusal restoration with evidence of recurrent decay and marginal breakdown.\"\n}\n```"
+    },
+    {
+      "id": "38-孙婉清 2023-1-12全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Here are the findings based on the examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive dental caries on occlusal and buccal surfaces.\n*   **lower_left_tooth_B**: Dental caries on the occlusal surface.\n*   **lower_right_tooth_A**: Extensive dental caries on occlusal and buccal surfaces.\n*   **lower_right_tooth_B**: Dental caries on the occlusal surface.",
+      "raw_response": "Here are the findings based on the examination of the lower jaw images:\n\n*   **lower_left_tooth_A**: Extensive dental caries on occlusal and buccal surfaces.\n*   **lower_left_tooth_B**: Dental caries on the occlusal surface.\n*   **lower_right_tooth_A**: Extensive dental caries on occlusal and buccal surfaces.\n*   **lower_right_tooth_B**: Dental caries on the occlusal surface."
+    },
+    {
+      "id": "196-周梓芯 2021-11-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_E": "dental caries",
+        "lower_right_tooth_D": "dental caries",
+        "lower_right_tooth_E": "dental caries"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_E\": \"dental caries\",\n  \"lower_right_tooth_D\": \"dental caries\",\n  \"lower_right_tooth_E\": \"dental caries\"\n}\n```"
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Based on the analysis of the provided images, acting as a pediatric dentist, here are the identified dental problems or abnormalities in the lower jaw:\n\n*   **Lower Right Tooth D (primary first molar):** Restoration present\n*   **Lower Right Tooth E (primary second molar):** Restoration present\n*   **Lower Left Tooth D (primary first molar):** Restoration present\n*   **Lower Left Tooth E (primary second molar):** Restoration present\n\nAll other teeth in the lower jaw appear to be healthy with no visible signs of active caries, fractures, or significant developmental abnormalities. The existing restorations appear sound.",
+      "raw_response": "Based on the analysis of the provided images, acting as a pediatric dentist, here are the identified dental problems or abnormalities in the lower jaw:\n\n*   **Lower Right Tooth D (primary first molar):** Restoration present\n*   **Lower Right Tooth E (primary second molar):** Restoration present\n*   **Lower Left Tooth D (primary first molar):** Restoration present\n*   **Lower Left Tooth E (primary second molar):** Restoration present\n\nAll other teeth in the lower jaw appear to be healthy with no visible signs of active caries, fractures, or significant developmental abnormalities. The existing restorations appear sound."
+    },
+    {
+      "id": "282-郭舒阳 2022-11-4全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_C": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_E": "Gross occlusal caries, cavitated",
+        "lower_left_tooth_D": "Gross occlusal caries, cavitated",
+        "lower_left_tooth_C": "Labial demineralization and incisal wear",
+        "lower_left_tooth_B": "Incisal wear, labial demineralization/caries",
+        "lower_left_tooth_A": "Severe incisal wear with dentin exposure, possible caries",
+        "lower_right_tooth_A": "Severe incisal wear with dentin exposure, possible caries",
+        "lower_right_tooth_B": "Incisal wear, labial demineralization/caries",
+        "lower_right_tooth_C": "Labial demineralization and incisal wear",
+        "lower_right_tooth_D": "Gross occlusal caries, cavitated",
+        "lower_right_tooth_E": "Gross occlusal caries, cavitated"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_E\": \"Gross occlusal caries, cavitated\",\n  \"lower_left_tooth_D\": \"Gross occlusal caries, cavitated\",\n  \"lower_left_tooth_C\": \"Labial demineralization and incisal wear\",\n  \"lower_left_tooth_B\": \"Incisal wear, labial demineralization/caries\",\n  \"lower_left_tooth_A\": \"Severe incisal wear with dentin exposure, possible caries\",\n  \"lower_right_tooth_A\": \"Severe incisal wear with dentin exposure, possible caries\",\n  \"lower_right_tooth_B\": \"Incisal wear, labial demineralization/caries\",\n  \"lower_right_tooth_C\": \"Labial demineralization and incisal wear\",\n  \"lower_right_tooth_D\": \"Gross occlusal caries, cavitated\",\n  \"lower_right_tooth_E\": \"Gross occlusal caries, cavitated\"\n}\n```"
+    },
+    {
+      "id": "189-周皓宸 2025-1-21全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "Based on the examination of the upper jaw images, here are the teeth that show visible signs of dental problems or abnormalities:\n\n```json\n{\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\",\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "238-陈泽豪 2024-11-14全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "310-江来仪 2022-2-25全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present"
+      },
+      "raw_response": "```json\n{\n  \"upper_right_tooth_A\": \"present\",\n  \"upper_right_tooth_B\": \"present\",\n  \"upper_right_tooth_C\": \"present\",\n  \"upper_right_tooth_D\": \"present\",\n  \"upper_right_tooth_E\": \"present\",\n  \"upper_left_tooth_A\": \"present\",\n  \"upper_left_tooth_B\": \"present\",\n  \"upper_left_tooth_C\": \"present\",\n  \"upper_left_tooth_D\": \"present\",\n  \"upper_left_tooth_E\": \"present\"\n}\n```"
+    },
+    {
+      "id": "342-李思源 2024-5-24全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": "Upon careful examination of the provided images, acting as a pediatric dentist, I have identified the following dental issues in the lower jaw, using the standard primary dentition notation (A=central incisor, B=lateral incisor, C=canine, D=first molar, E=second molar for each quadrant):\n\n*   **lower_left_tooth_D**: Extensive dental caries (severe decay affecting the occlusal and likely interproximal surfaces).\n*   **lower_left_tooth_E**: Extensive dental caries (severe decay affecting the occlusal and likely interproximal surfaces).",
+      "raw_response": "Upon careful examination of the provided images, acting as a pediatric dentist, I have identified the following dental issues in the lower jaw, using the standard primary dentition notation (A=central incisor, B=lateral incisor, C=canine, D=first molar, E=second molar for each quadrant):\n\n*   **lower_left_tooth_D**: Extensive dental caries (severe decay affecting the occlusal and likely interproximal surfaces).\n*   **lower_left_tooth_E**: Extensive dental caries (severe decay affecting the occlusal and likely interproximal surfaces)."
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "Stainless steel crown (restoration due to previous dental caries)",
+        "lower_left_tooth_E": "Extensive dental caries with cavitation and likely pulp involvement",
+        "lower_right_tooth_D": "Stainless steel crown (restoration due to previous dental caries)",
+        "lower_right_tooth_E": "Extensive dental caries with cavitation and likely pulp involvement"
+      },
+      "raw_response": "```json\n{\n  \"lower_left_tooth_D\": \"Stainless steel crown (restoration due to previous dental caries)\",\n  \"lower_left_tooth_E\": \"Extensive dental caries with cavitation and likely pulp involvement\",\n  \"lower_right_tooth_D\": \"Stainless steel crown (restoration due to previous dental caries)\",\n  \"lower_right_tooth_E\": \"Extensive dental caries with cavitation and likely pulp involvement\"\n}\n```"
+    }
+  ]
+}

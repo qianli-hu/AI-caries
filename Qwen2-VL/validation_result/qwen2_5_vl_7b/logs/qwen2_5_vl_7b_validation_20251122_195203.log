@@ -1,0 +1,141 @@
+2025-11-22 19:52:03,756 - qwen2_5_vl_7b_validation - INFO - Starting validation for Qwen/Qwen2.5-VL-7B-Instruct
+2025-11-22 19:52:03,756 - qwen2_5_vl_7b_validation - INFO - Loading dataset: /home/qianli/data/code/Qwen2-VL-Finetune/data/val_teeth_only4.json
+2025-11-22 19:52:03,757 - qwen2_5_vl_7b_validation - INFO - Found 110 samples in dataset
+2025-11-22 19:52:03,757 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 1/110: 432-徐弈博-2024-01-12全麻_upper_original
+2025-11-22 19:52:03,757 - qwen2_5_vl_7b_validation - INFO - Progress: 1/110 samples processed
+2025-11-22 19:52:03,757 - qwen2_5_vl_7b_validation - INFO - Loading base model: Qwen/Qwen2.5-VL-7B-Instruct
+2025-11-22 19:54:10,246 - qwen2_5_vl_7b_validation - INFO - Model loaded successfully!
+2025-11-22 19:54:11,924 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 2/110: 432-徐弈博-2024-01-12全麻_lower_original
+2025-11-22 19:54:13,583 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 3/110: 265-冯昱人 2024-11-12全麻_upper_original
+2025-11-22 19:54:15,082 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 4/110: 265-冯昱人 2024-11-12全麻_lower_original
+2025-11-22 19:54:16,317 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 5/110: 208-白米栖-2024-11-28全麻_upper_original
+2025-11-22 19:54:17,981 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 6/110: 208-白米栖-2024-11-28全麻_lower_original
+2025-11-22 19:54:19,481 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 7/110: 120-杨千艺 2024-3-1全麻_upper_original
+2025-11-22 19:54:20,426 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 8/110: 120-杨千艺 2024-3-1全麻_lower_original
+2025-11-22 19:54:21,371 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 9/110: 18-任梓逸 2024-1-4全麻_upper_original
+2025-11-22 19:54:22,026 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 10/110: 18-任梓逸 2024-1-4全麻_lower_original
+2025-11-22 19:54:22,026 - qwen2_5_vl_7b_validation - INFO - Progress: 10/110 samples processed
+2025-11-22 19:54:22,679 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 11/110: 160-张一辰 2023-6-13全麻_upper_original
+2025-11-22 19:54:23,334 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 12/110: 160-张一辰 2023-6-13全麻_lower_original
+2025-11-22 19:54:25,004 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 13/110: 52-万梓萌 2024-10-18全麻_upper_original
+2025-11-22 19:54:25,949 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 14/110: 52-万梓萌 2024-10-18全麻_lower_original
+2025-11-22 19:54:27,611 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 15/110: 164-张艺凡 2024-11-4全麻（缺2）_upper_original
+2025-11-22 19:54:29,275 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 16/110: 164-张艺凡 2024-11-4全麻（缺2）_lower_original
+2025-11-22 19:54:30,782 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 17/110: 343-李忻晔 2023-2-9全麻_upper_original
+2025-11-22 19:54:31,452 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 18/110: 343-李忻晔 2023-2-9全麻_lower_original
+2025-11-22 19:54:33,157 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 19/110: 406-孟辛 2024-6-28全麻_upper_original
+2025-11-22 19:54:33,824 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 20/110: 406-孟辛 2024-6-28全麻_lower_original
+2025-11-22 19:54:33,824 - qwen2_5_vl_7b_validation - INFO - Progress: 20/110 samples processed
+2025-11-22 19:54:34,492 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 21/110: 62-王佳宇 2024-5-30全麻（缺2）_upper_original
+2025-11-22 19:54:36,198 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 22/110: 62-王佳宇 2024-5-30全麻（缺2）_lower_original
+2025-11-22 19:54:37,733 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 23/110: 84-王泽一 2024-12-10全麻_upper_original
+2025-11-22 19:54:39,432 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 24/110: 84-王泽一 2024-12-10全麻_lower_original
+2025-11-22 19:54:40,395 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 25/110: 132-姚芊彤 2024-11-8全麻_upper_original
+2025-11-22 19:54:41,062 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 26/110: 132-姚芊彤 2024-11-8全麻_lower_original
+2025-11-22 19:54:41,728 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 27/110: 122-杨翔宇 2024-10-29全麻_upper_original
+2025-11-22 19:54:42,528 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 28/110: 122-杨翔宇 2024-10-29全麻_lower_original
+2025-11-22 19:54:43,494 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 29/110: 322-孔德翌 2024-11-27全麻_upper_original
+2025-11-22 19:54:45,194 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 30/110: 322-孔德翌 2024-11-27全麻_lower_original
+2025-11-22 19:54:45,195 - qwen2_5_vl_7b_validation - INFO - Progress: 30/110 samples processed
+2025-11-22 19:54:46,891 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 31/110: 14-任维祯 2024-4-12全麻_upper_original
+2025-11-22 19:54:47,860 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 32/110: 14-任维祯 2024-4-12全麻_lower_original
+2025-11-22 19:54:48,827 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 33/110: 202-周书安-2019-10-9全麻（缺2）_upper_original
+2025-11-22 19:54:50,527 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 34/110: 202-周书安-2019-10-9全麻（缺2）_lower_original
+2025-11-22 19:54:52,222 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 35/110: 60-王婳仪 2021-6-10全麻_upper_original
+2025-11-22 19:54:52,891 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 36/110: 60-王婳仪 2021-6-10全麻_lower_original
+2025-11-22 19:54:53,560 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 37/110: 66-王静怡 2022-5-24全麻_upper_original
+2025-11-22 19:54:55,259 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 38/110: 66-王静怡 2022-5-24全麻_lower_original
+2025-11-22 19:54:56,956 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 39/110: 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-11-22 19:54:57,625 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 40/110: 386-柳汐晗雪 2024-10-31全麻_lower_original
+2025-11-22 19:54:57,625 - qwen2_5_vl_7b_validation - INFO - Progress: 40/110 samples processed
+2025-11-22 19:54:59,164 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 41/110: 277-苟翌航 2024-8-6全麻_upper_original
+2025-11-22 19:54:59,834 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 42/110: 277-苟翌航 2024-8-6全麻_lower_original
+2025-11-22 19:55:01,370 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 43/110: 248-党奕皓 2021-9-16全麻_upper_original
+2025-11-22 19:55:02,039 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 44/110: 248-党奕皓 2021-9-16全麻_lower_original
+2025-11-22 19:55:03,006 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 45/110: 363-林霄 2025-1-22全麻_upper_original
+2025-11-22 19:55:03,666 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 46/110: 363-林霄 2025-1-22全麻_lower_original
+2025-11-22 19:55:05,194 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 47/110: 171-张子优 2022-5-24全麻_upper_original
+2025-11-22 19:55:06,871 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 48/110: 171-张子优 2022-5-24全麻_lower_original
+2025-11-22 19:55:08,565 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 49/110: 58-王皓宸 2024-11-14全麻_upper_original
+2025-11-22 19:55:10,257 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 50/110: 58-王皓宸 2024-11-14全麻_lower_original
+2025-11-22 19:55:10,258 - qwen2_5_vl_7b_validation - INFO - Progress: 50/110 samples processed
+2025-11-22 19:55:11,090 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 51/110: 146-张翰枭 2024-11-21全麻_upper_original
+2025-11-22 19:55:11,759 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 52/110: 146-张翰枭 2024-11-21全麻_lower_original
+2025-11-22 19:55:12,429 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 53/110: 402-马煜惠 2024-10-22全麻_upper_original
+2025-11-22 19:55:14,123 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 54/110: 402-马煜惠 2024-10-22全麻_lower_original
+2025-11-22 19:55:15,663 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 55/110: 31-苏屹辰 2025-2-20全麻_upper_original
+2025-11-22 19:55:16,323 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 56/110: 31-苏屹辰 2025-2-20全麻_lower_original
+2025-11-22 19:55:16,978 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 57/110: 299-胡伊静 2024-9-3全麻_upper_original
+2025-11-22 19:55:17,634 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 58/110: 299-胡伊静 2024-9-3全麻_lower_original
+2025-11-22 19:55:19,294 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 59/110: 266-付文轩 2023-1-31全麻_upper_original
+2025-11-22 19:55:19,949 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 60/110: 266-付文轩 2023-1-31全麻_lower_original
+2025-11-22 19:55:19,949 - qwen2_5_vl_7b_validation - INFO - Progress: 60/110 samples processed
+2025-11-22 19:55:20,446 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 61/110: 49-田兆桐 2022-2-15全麻_upper_original
+2025-11-22 19:55:21,102 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 62/110: 49-田兆桐 2022-2-15全麻_lower_original
+2025-11-22 19:55:22,605 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 63/110: 357-梁恒硕 2022-5-12全麻_upper_original
+2025-11-22 19:55:24,264 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 64/110: 357-梁恒硕 2022-5-12全麻_lower_original
+2025-11-22 19:55:25,953 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 65/110: 29-宋奕杉 2021-6-9全麻_upper_original
+2025-11-22 19:55:27,660 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 66/110: 29-宋奕杉 2021-6-9全麻_lower_original
+2025-11-22 19:55:29,363 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 67/110: 364-刘秉华 2024-3-29全麻_upper_original
+2025-11-22 19:55:30,034 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 68/110: 364-刘秉华 2024-3-29全麻_lower_original
+2025-11-22 19:55:30,705 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 69/110: 97-温皓宸 2022-4-12全麻_upper_original
+2025-11-22 19:55:31,375 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 70/110: 97-温皓宸 2022-4-12全麻_lower_original
+2025-11-22 19:55:31,376 - qwen2_5_vl_7b_validation - INFO - Progress: 70/110 samples processed
+2025-11-22 19:55:31,883 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 71/110: 359-梁怿晗 2022-6-10全麻_upper_original
+2025-11-22 19:55:33,589 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 72/110: 359-梁怿晗 2022-6-10全麻_lower_original
+2025-11-22 19:55:35,290 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 73/110: 431-崔一诺-2025-4-8全麻_upper_original
+2025-11-22 19:55:37,001 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 74/110: 431-崔一诺-2025-4-8全麻_lower_original
+2025-11-22 19:55:38,701 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 75/110: 40-孙煊策 2024-1-25全麻_upper_original
+2025-11-22 19:55:39,670 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 76/110: 40-孙煊策 2024-1-25全麻_lower_original
+2025-11-22 19:55:41,371 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 77/110: 330-李佳臻 2021-8-27全麻_upper_original
+2025-11-22 19:55:43,072 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 78/110: 330-李佳臻 2021-8-27全麻_lower_original
+2025-11-22 19:55:44,041 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 79/110: 193-周雯熙 2022-5-16全麻_upper_original
+2025-11-22 19:55:44,711 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 80/110: 193-周雯熙 2022-5-16全麻_lower_original
+2025-11-22 19:55:44,712 - qwen2_5_vl_7b_validation - INFO - Progress: 80/110 samples processed
+2025-11-22 19:55:45,379 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 81/110: 251-董翎烁 2024-12-27全麻（缺2）_upper_original
+2025-11-22 19:55:46,042 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 82/110: 251-董翎烁 2024-12-27全麻（缺2）_lower_original
+2025-11-22 19:55:47,551 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 83/110: 281-郭涵宇 2024-2-1全麻_upper_original
+2025-11-22 19:55:48,206 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 84/110: 281-郭涵宇 2024-2-1全麻_lower_original
+2025-11-22 19:55:49,155 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 85/110: 112-许琳 2021-6-15全麻_upper_original
+2025-11-22 19:55:49,816 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 86/110: 112-许琳 2021-6-15全麻_lower_original
+2025-11-22 19:55:50,778 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 87/110: 103-喜欢 2024-11-14全麻_upper_original
+2025-11-22 19:55:52,479 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 88/110: 103-喜欢 2024-11-14全麻_lower_original
+2025-11-22 19:55:54,021 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 89/110: 76-王一龙 2024-7-19全麻_upper_original
+2025-11-22 19:55:55,703 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 90/110: 76-王一龙 2024-7-19全麻_lower_original
+2025-11-22 19:55:55,703 - qwen2_5_vl_7b_validation - INFO - Progress: 90/110 samples processed
+2025-11-22 19:55:57,400 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 91/110: 409-莫煜桐 2022-2-22全麻_upper_original
+2025-11-22 19:55:59,085 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 92/110: 409-莫煜桐 2022-2-22全麻_lower_original
+2025-11-22 19:56:00,047 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 93/110: 258-杜乐成 2022-9-23全麻_upper_original
+2025-11-22 19:56:00,712 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 94/110: 258-杜乐成 2022-9-23全麻_lower_original
+2025-11-22 19:56:01,667 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 95/110: 101-吴奕儒 2024-2-29全麻_upper_original
+2025-11-22 19:56:02,330 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 96/110: 101-吴奕儒 2024-2-29全麻_lower_original
+2025-11-22 19:56:03,312 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 97/110: 292-何婉然 2024-5-31全麻_upper_original
+2025-11-22 19:56:03,984 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 98/110: 292-何婉然 2024-5-31全麻_lower_original
+2025-11-22 19:56:05,658 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 99/110: 413-聂祺林 2025-2-25全麻_upper_original
+2025-11-22 19:56:06,320 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 100/110: 413-聂祺林 2025-2-25全麻_lower_original
+2025-11-22 19:56:06,321 - qwen2_5_vl_7b_validation - INFO - Progress: 100/110 samples processed
+2025-11-22 19:56:07,274 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 101/110: 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original
+2025-11-22 19:56:08,231 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 102/110: 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original
+2025-11-22 19:56:09,748 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 103/110: 387-龙姝彤 2024-10-29全麻_upper_original
+2025-11-22 19:56:10,412 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 104/110: 387-龙姝彤 2024-10-29全麻_lower_original
+2025-11-22 19:56:12,091 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 105/110: 189-周皓宸 2025-1-21全麻_upper_original
+2025-11-22 19:56:12,754 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 106/110: 189-周皓宸 2025-1-21全麻_lower_original
+2025-11-22 19:56:13,853 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 107/110: 439-李柏真-2025-4-3全麻_upper_original
+2025-11-22 19:56:14,518 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 108/110: 439-李柏真-2025-4-3全麻_lower_original
+2025-11-22 19:56:15,481 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 109/110: 185-赵云开 2022-6-30全麻_upper_original
+2025-11-22 19:56:16,148 - qwen2_5_vl_7b_validation - INFO - [Qwen/Qwen2.5-VL-7B-Instruct] Testing sample 110/110: 185-赵云开 2022-6-30全麻_lower_original
+2025-11-22 19:56:16,148 - qwen2_5_vl_7b_validation - INFO - Progress: 110/110 samples processed
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Processed 110 valid samples
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - ============================================================
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - QWEN/QWEN2.5-VL-7B-INSTRUCT VALIDATION RESULTS
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - ============================================================
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Samples tested: 110
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Overall Precision: 0.8687
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Overall Recall: 0.3822
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Total TP: 344
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Total FP: 52
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Total TN: 148
+2025-11-22 19:56:17,828 - qwen2_5_vl_7b_validation - INFO - Total FN: 556
+2025-11-22 19:56:17,830 - qwen2_5_vl_7b_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/qwen2_5_vl_7b/Qwen_Qwen2.5-VL-7B-Instruct_val_teeth_only4_20251122_195617.json
+2025-11-22 19:56:17,830 - qwen2_5_vl_7b_validation - INFO - ============================================================
+2025-11-22 19:56:17,830 - qwen2_5_vl_7b_validation - INFO - Qwen/Qwen2.5-VL-7B-Instruct: Precision=0.8687, Recall=0.3822

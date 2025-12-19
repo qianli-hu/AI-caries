@@ -1,0 +1,16 @@
+# 1. Folders to ignore completely
+Qwen2-VL-Finetune/
+**/ .ipynb_checkpoints/
+
+# 2. Large data/model files to ignore (protects your repo size)
+*.pth
+*.bin
+*.pkl
+*.zip
+*.tar.gz
+
+# 3. System files
+.DS_Store
+__pycache__/
+.gitignore.save
+

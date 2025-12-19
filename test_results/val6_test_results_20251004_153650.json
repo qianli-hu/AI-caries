@@ -1,0 +1,241 @@
+{
+  "summary": {
+    "total_samples": 7,
+    "sample_accuracy": 0.14285714285714285,
+    "prediction_accuracy": 0.4489795918367347,
+    "total_predictions": 49,
+    "correct_predictions": 22
+  },
+  "task_type_metrics": {
+    "surfaces_combined": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "total_predictions": 14,
+      "correct_predictions": 5,
+      "sample_accuracy": 0.0,
+      "prediction_accuracy": 0.35714285714285715
+    },
+    "surfaces_single": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "total_predictions": 12,
+      "correct_predictions": 1,
+      "sample_accuracy": 0.0,
+      "prediction_accuracy": 0.08333333333333333
+    },
+    "symptoms_combined": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "total_predictions": 13,
+      "correct_predictions": 6,
+      "sample_accuracy": 0.0,
+      "prediction_accuracy": 0.46153846153846156
+    },
+    "teeth_combined": {
+      "total_samples": 1,
+      "correct_samples": 1,
+      "total_predictions": 10,
+      "correct_predictions": 10,
+      "sample_accuracy": 1.0,
+      "prediction_accuracy": 1.0
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "317-靳君瑜 2024-10-29全麻_lower_surfaces_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "LaMO",
+        "lower_left_tooth_D": "MDO",
+        "lower_left_tooth_E": "O",
+        "lower_right_tooth_D": "True"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "MDLaPI",
+        "lower_left_tooth_B": "MDLaPI",
+        "lower_left_tooth_C": "MDLaPI",
+        "lower_left_tooth_D": "MDO",
+        "lower_left_tooth_E": "MOP",
+        "lower_right_tooth_A": "MDLaPI",
+        "lower_right_tooth_B": "MDLaPI",
+        "lower_right_tooth_C": "MDLaPI",
+        "lower_right_tooth_D": "MDO",
+        "lower_right_tooth_E": "MOP"
+      },
+      "raw_response": "{\"lower_left_tooth_A\": \"MDLaPI\", \"lower_left_tooth_B\": \"MDLaPI\", \"lower_left_tooth_C\": \"MDLaPI\", \"lower_left_tooth_D\": \"MDO\", \"lower_left_tooth_E\": \"MOP\", \"lower_right_tooth_A\": \"MDLaPI\", \"lower_right_tooth_B\": \"MDLaPI\", \"lower_right_tooth_C\": \"MDLaPI\", \"lower_right_tooth_D\": \"MDO\", \"lower_right_tooth_E\": \"MOP\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 4,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "155-张睿晗 2022-7-26全麻（缺2）_upper_surfaces_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "MDLa",
+        "upper_left_tooth_B": "MDLa",
+        "upper_left_tooth_C": "La",
+        "upper_right_tooth_A": "MDLa",
+        "upper_right_tooth_B": "MDLa",
+        "upper_right_tooth_C": "La",
+        "upper_right_tooth_D": "MDO",
+        "upper_right_tooth_E": "MDO"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "MDLaPI",
+        "upper_left_tooth_B": "MDLaPI",
+        "upper_left_tooth_C": "MDLaPI",
+        "upper_left_tooth_D": "MDO",
+        "upper_left_tooth_E": "MOP",
+        "upper_right_tooth_A": "MDLaPI",
+        "upper_right_tooth_B": "MDLaPI",
+        "upper_right_tooth_C": "MDLaPI",
+        "upper_right_tooth_D": "MDO",
+        "upper_right_tooth_E": "MOP"
+      },
+      "raw_response": "{\"upper_left_tooth_A\": \"MDLaPI\", \"upper_left_tooth_B\": \"MDLaPI\", \"upper_left_tooth_C\": \"MDLaPI\", \"upper_left_tooth_D\": \"MDO\", \"upper_left_tooth_E\": \"MOP\", \"upper_right_tooth_A\": \"MDLaPI\", \"upper_right_tooth_B\": \"MDLaPI\", \"upper_right_tooth_C\": \"MDLaPI\", \"upper_right_tooth_D\": \"MDO\", \"upper_right_tooth_E\": \"MOP\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 8,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "272-高羽汐 2025-1-9全麻_lower_symptoms_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "深龋",
+        "lower_left_tooth_D": "深龋",
+        "lower_left_tooth_E": "慢性牙髓炎",
+        "lower_right_tooth_A": "深龋",
+        "lower_right_tooth_D": "慢性牙髓炎",
+        "lower_right_tooth_E": "慢性牙髓炎"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "深龋",
+        "lower_left_tooth_B": "深龋",
+        "lower_left_tooth_C": "深龋",
+        "lower_left_tooth_D": "深龋",
+        "lower_left_tooth_E": "深龋",
+        "lower_right_tooth_A": "深龋",
+        "lower_right_tooth_B": "深龋",
+        "lower_right_tooth_C": "深龋",
+        "lower_right_tooth_D": "深龋",
+        "lower_right_tooth_E": "深龋"
+      },
+      "raw_response": "{\"lower_left_tooth_A\": \"深龋\", \"lower_left_tooth_B\": \"深龋\", \"lower_left_tooth_C\": \"深龋\", \"lower_left_tooth_D\": \"深龋\", \"lower_left_tooth_E\": \"深龋\", \"lower_right_tooth_A\": \"深龋\", \"lower_right_tooth_B\": \"深龋\", \"lower_right_tooth_C\": \"深龋\", \"lower_right_tooth_D\": \"深龋\", \"lower_right_tooth_E\": \"深龋\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 6,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "151-张绮航 2021-6-21全麻_lower_surfaces_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "True",
+        "lower_left_tooth_E": "True",
+        "lower_right_tooth_D": "True",
+        "lower_right_tooth_E": "True"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "MDLaPI",
+        "lower_left_tooth_B": "MDLaPI",
+        "lower_left_tooth_C": "MDLaPI",
+        "lower_left_tooth_D": "MDO",
+        "lower_left_tooth_E": "MOP",
+        "lower_right_tooth_A": "MDLaPI",
+        "lower_right_tooth_B": "MDLaPI",
+        "lower_right_tooth_C": "MDLaPI",
+        "lower_right_tooth_D": "MDO",
+        "lower_right_tooth_E": "MOP"
+      },
+      "raw_response": "{\"lower_left_tooth_A\": \"MDLaPI\", \"lower_left_tooth_B\": \"MDLaPI\", \"lower_left_tooth_C\": \"MDLaPI\", \"lower_left_tooth_D\": \"MDO\", \"lower_left_tooth_E\": \"MOP\", \"lower_right_tooth_A\": \"MDLaPI\", \"lower_right_tooth_B\": \"MDLaPI\", \"lower_right_tooth_C\": \"MDLaPI\", \"lower_right_tooth_D\": \"MDO\", \"lower_right_tooth_E\": \"MOP\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 4,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "175-赵博远 2024-7-8全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{\"upper_left_tooth_A\": \"present\", \"upper_left_tooth_B\": \"present\", \"upper_left_tooth_C\": \"present\", \"upper_left_tooth_D\": \"present\", \"upper_left_tooth_E\": \"present\", \"upper_right_tooth_A\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_E\": \"present\"}",
+      "sample_correct": true,
+      "num_gt_predictions": 10,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "11-邱梓皓 2025-1-17全麻_upper_surfaces_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "True",
+        "upper_left_tooth_B": "MDLaPI",
+        "upper_left_tooth_C": "MDLaPI",
+        "upper_left_tooth_D": "MDOBP",
+        "upper_left_tooth_E": "True",
+        "upper_right_tooth_A": "True",
+        "upper_right_tooth_B": "MDLaPI",
+        "upper_right_tooth_C": "MDLaPI",
+        "upper_right_tooth_D": "MDOBP",
+        "upper_right_tooth_E": "True"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "MDLaPI",
+        "upper_left_tooth_B": "MDLaPI",
+        "upper_left_tooth_C": "MDLaPI",
+        "upper_left_tooth_D": "MDO",
+        "upper_left_tooth_E": "MOP",
+        "upper_right_tooth_A": "MDLaPI",
+        "upper_right_tooth_B": "MDLaPI",
+        "upper_right_tooth_C": "MDLaPI",
+        "upper_right_tooth_D": "MDO",
+        "upper_right_tooth_E": "MOP"
+      },
+      "raw_response": "{\"upper_left_tooth_A\": \"MDLaPI\", \"upper_left_tooth_B\": \"MDLaPI\", \"upper_left_tooth_C\": \"MDLaPI\", \"upper_left_tooth_D\": \"MDO\", \"upper_left_tooth_E\": \"MOP\", \"upper_right_tooth_A\": \"MDLaPI\", \"upper_right_tooth_B\": \"MDLaPI\", \"upper_right_tooth_C\": \"MDLaPI\", \"upper_right_tooth_D\": \"MDO\", \"upper_right_tooth_E\": \"MOP\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 10,
+      "num_pred_predictions": 10
+    },
+    {
+      "id": "173-张紫昂 2022-10-28全麻_upper_symptoms_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "牙髓炎",
+        "upper_left_tooth_D": "深龋",
+        "upper_left_tooth_E": "深龋",
+        "upper_right_tooth_A": "牙髓炎",
+        "upper_right_tooth_B": "中龋",
+        "upper_right_tooth_D": "深龋",
+        "upper_right_tooth_E": "中龋"
+      },
+      "prediction": {
+        "upper_left_tooth_A": "深龋",
+        "upper_left_tooth_B": "深龋",
+        "upper_left_tooth_C": "深龋",
+        "upper_left_tooth_D": "深龋",
+        "upper_left_tooth_E": "深龋",
+        "upper_right_tooth_A": "深龋",
+        "upper_right_tooth_B": "深龋",
+        "upper_right_tooth_C": "深龋",
+        "upper_right_tooth_D": "深龋",
+        "upper_right_tooth_E": "深龋"
+      },
+      "raw_response": "{\"upper_left_tooth_A\": \"深龋\", \"upper_left_tooth_B\": \"深龋\", \"upper_left_tooth_C\": \"深龋\", \"upper_left_tooth_D\": \"深龋\", \"upper_left_tooth_E\": \"深龋\", \"upper_right_tooth_A\": \"深龋\", \"upper_right_tooth_B\": \"深龋\", \"upper_right_tooth_C\": \"深龋\", \"upper_right_tooth_D\": \"深龋\", \"upper_right_tooth_E\": \"深龋\"}",
+      "sample_correct": false,
+      "num_gt_predictions": 7,
+      "num_pred_predictions": 10
+    }
+  ]
+}

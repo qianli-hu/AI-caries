@@ -1,0 +1,563 @@
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - Starting validation for models/gemini-2.5-flash
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Found 67 samples in dataset for models/gemini-2.5-flash
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Progress: 1/67 samples processed
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Detected dataset format: val6_corrected
+2025-11-08 23:08:23,569 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 2/67: 281-郭涵宇 2024-2-1全麻_lower_teeth_single
+2025-11-08 23:08:33,485 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 3/67: 198-朱欣严 2025-3-21全麻_lower_teeth_single
+2025-11-08 23:08:49,172 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 4/67: 435- 邱梓皓-2025-1-17全麻_upper_teeth_single
+2025-11-08 23:09:01,390 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 5/67: 156-张芯语 2022-6-23全麻_lower_teeth_combined
+2025-11-08 23:09:10,552 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 6/67: 218-曹汐睿 2024-11-18全麻_upper_teeth_combined
+2025-11-08 23:09:23,699 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 7/67: 298-胡婉萱 2022-9-2全麻_upper_teeth_single
+2025-11-08 23:09:42,939 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 8/67: 207-白昊鑫-2012-7-6全麻_lower_teeth_combined
+2025-11-08 23:09:53,468 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 9/67: 270-高栩晨 2025-4-11全麻_upper_teeth_single
+2025-11-08 23:10:02,434 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 10/67: 193-周雯熙 2022-5-16全麻_upper_teeth_single
+2025-11-08 23:10:02,435 - gemini_comprehensive_validation - INFO - Progress: 10/67 samples processed
+2025-11-08 23:10:12,961 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 11/67: 394-吕无忧 2022-11-17全麻_lower_teeth_combined
+2025-11-08 23:10:21,886 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 12/67: 221-曹艺源 2024-7-12全麻_lower_teeth_combined
+2025-11-08 23:10:32,460 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 13/67: 270-高栩晨 2025-4-11全麻_lower_teeth_combined
+2025-11-08 23:10:47,665 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 14/67: 425-张羽萱-2019-10-12-全麻_upper_teeth_single
+2025-11-08 23:10:57,485 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 15/67: 48-田文昕 2024-2-27全麻_lower_teeth_combined
+2025-11-08 23:11:10,333 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 16/67: 251-董翎烁 2024-12-27全麻（缺2）_lower_teeth_single
+2025-11-08 23:11:19,777 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 17/67: 109-徐然 2025-1-16全麻_upper_teeth_combined
+2025-11-08 23:11:41,695 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 18/67: 85-王致博 2021-5-21全麻_lower_teeth_single
+2025-11-08 23:11:51,358 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 19/67: 22-沈慕凡 2024-12-26全麻_lower_teeth_single
+2025-11-08 23:12:09,126 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 20/67: 337-李培垚 2021-12-14全麻_lower_teeth_combined
+2025-11-08 23:12:09,126 - gemini_comprehensive_validation - INFO - Progress: 20/67 samples processed
+2025-11-08 23:12:17,915 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 21/67: 243-程彧菲 2020-8-7全麻_lower_teeth_combined
+2025-11-08 23:12:28,889 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 22/67: 178-赵浩然 2021-7-23全麻_lower_teeth_combined
+2025-11-08 23:12:39,373 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 23/67: 323-库扎德 2024-11-5全麻_lower_teeth_combined
+2025-11-08 23:12:52,384 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 24/67: 276-巩军勋 2023-7-25全麻_lower_teeth_combined
+2025-11-08 23:13:02,213 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 25/67: 98-文嘉琪 2020-8-18全麻_upper_teeth_combined
+2025-11-08 23:13:19,568 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 26/67: 96-魏泽睿 2020-8-11全麻_lower_teeth_combined
+2025-11-08 23:13:31,832 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 27/67: 58-王皓宸 2024-11-14全麻_lower_teeth_single
+2025-11-08 23:13:41,826 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 28/67: 299-胡伊静 2024-9-3全麻_lower_teeth_combined
+2025-11-08 23:13:57,399 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 29/67: 173-张紫昂 2022-10-28全麻_upper_teeth_combined
+2025-11-08 23:14:07,325 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 30/67: 331-李嘉祥 2024-1-19全麻（缺2）_upper_teeth_single
+2025-11-08 23:14:07,325 - gemini_comprehensive_validation - INFO - Progress: 30/67 samples processed
+2025-11-08 23:14:22,250 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 31/67: 107-徐景珩 2024-12-27全麻_lower_teeth_single
+2025-11-08 23:14:37,404 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 32/67: 141-余铖洋 2023-12-26全麻_lower_teeth_combined
+2025-11-08 23:15:01,378 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 33/67: 407-孟子诺 2023-3-9全麻_upper_teeth_single
+2025-11-08 23:15:10,183 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 34/67: 385-刘梓谦 2024-11-12全麻_upper_teeth_combined
+2025-11-08 23:15:21,188 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 35/67: 261-段天羽 2022-4-19全麻_lower_teeth_single
+2025-11-08 23:15:27,988 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 36/67: 138-游鑫岳 2022-8-2全麻_upper_teeth_combined
+2025-11-08 23:15:44,399 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 37/67: 373-刘栩琛 2025-1-21全麻_lower_teeth_combined
+2025-11-08 23:16:03,596 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 38/67: 343-李忻晔 2023-2-9全麻_lower_teeth_combined
+2025-11-08 23:16:18,885 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 39/67: 3-皮宸楠 2021-6-29全麻_lower_teeth_combined
+2025-11-08 23:16:28,166 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 40/67: 204-吴沐宸-2019-9-29-全麻（缺1）_upper_teeth_single
+2025-11-08 23:16:28,166 - gemini_comprehensive_validation - INFO - Progress: 40/67 samples processed
+2025-11-08 23:16:42,439 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 41/67: 361-林芮璟 2022-7-5全麻_upper_teeth_single
+2025-11-08 23:16:58,289 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 42/67: 441-甘林夕-2021-3-23全麻_upper_teeth_single
+2025-11-08 23:17:08,603 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 43/67: 23-石梦婷 2022-7-12全麻_upper_teeth_combined
+2025-11-08 23:17:18,908 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 44/67: 287-韩李一佳 2024-2-2全麻（缺2）_lower_teeth_single
+2025-11-08 23:17:30,734 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 45/67: 212-白梓恩 2022-9-9全麻_upper_teeth_single
+2025-11-08 23:17:48,772 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 46/67: 349-李雨铭 2025-3-21全麻_upper_teeth_single
+2025-11-08 23:18:00,022 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 47/67: 107-徐景珩 2024-12-27全麻_upper_teeth_single
+2025-11-08 23:18:13,914 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 48/67: 163-张以栀 2022-2-11全麻_upper_teeth_single
+2025-11-08 23:18:21,870 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 49/67: 309-贾祖研 2025-3-27全麻_upper_teeth_single
+2025-11-08 23:18:31,887 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 50/67: 40-孙煊策 2024-1-25全麻_lower_teeth_single
+2025-11-08 23:18:31,888 - gemini_comprehensive_validation - INFO - Progress: 50/67 samples processed
+2025-11-08 23:18:43,038 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 51/67: 440-王语茗-2024-3-22全麻_lower_teeth_combined
+2025-11-08 23:19:02,963 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 52/67: 170-张赵梓言 2024-9-26全麻_lower_teeth_combined
+2025-11-08 23:19:27,236 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 53/67: 329-李黄子越 2024-12-31全麻（缺2）_lower_teeth_combined
+2025-11-08 23:19:35,364 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 54/67: 38-孙婉清 2023-1-12全麻_upper_teeth_combined
+2025-11-08 23:19:46,843 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 55/67: 98-文嘉琪 2020-8-18全麻_upper_teeth_single
+2025-11-08 23:19:56,819 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 56/67: 295-呼子渊 2021-10-15全麻_lower_teeth_combined
+2025-11-08 23:20:10,333 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 57/67: 109-徐然 2025-1-16全麻_upper_teeth_single
+2025-11-08 23:20:51,400 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 58/67: 312-江芷诺 2020-8-25全麻_lower_teeth_single
+2025-11-08 23:21:05,808 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 59/67: 38-孙婉清 2023-1-12全麻_lower_teeth_single
+2025-11-08 23:21:14,532 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 60/67: 196-周梓芯 2021-11-26全麻_lower_teeth_combined
+2025-11-08 23:21:14,532 - gemini_comprehensive_validation - INFO - Progress: 60/67 samples processed
+2025-11-08 23:21:25,830 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 61/67: 309-贾祖研 2025-3-27全麻_lower_teeth_combined
+2025-11-08 23:21:45,330 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 62/67: 282-郭舒阳 2022-11-4全麻_lower_teeth_combined
+2025-11-08 23:22:00,782 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 63/67: 189-周皓宸 2025-1-21全麻_upper_teeth_single
+2025-11-08 23:22:17,964 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 64/67: 238-陈泽豪 2024-11-14全麻_upper_teeth_single
+2025-11-08 23:22:27,806 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 65/67: 310-江来仪 2022-2-25全麻_upper_teeth_single
+2025-11-08 23:22:38,418 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 66/67: 342-李思源 2024-5-24全麻_lower_teeth_combined
+2025-11-08 23:22:54,969 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 67/67: 76-王一龙 2024-7-19全麻_lower_teeth_combined
+2025-11-08 23:23:04,316 - gemini_comprehensive_validation - INFO - Processed 67 valid samples for val6_corrected
+2025-11-08 23:23:04,316 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-08 23:23:04,316 - gemini_comprehensive_validation - INFO - GEMINI MODELS/GEMINI-2.5-FLASH VAL6_CORRECTED VALIDATION RESULTS
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Samples tested: 67
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Overall Precision: 0.7481
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Overall Recall: 0.4289
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Total TP: 199
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Total FP: 67
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Total TN: 139
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Total FN: 265
+2025-11-08 23:23:04,317 - gemini_comprehensive_validation - INFO - Estimated Cost: $0.0023
+2025-11-08 23:23:04,319 - gemini_comprehensive_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/gemini/chatgpt_models-gemini-2.5-flash_val6_corrected_20251108_232304.json
+2025-11-08 23:23:04,319 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-08 23:23:04,395 - gemini_comprehensive_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val_teeth_only1.json...
+2025-11-08 23:23:04,399 - gemini_comprehensive_validation - INFO - Found 266 samples in dataset for models/gemini-2.5-flash
+2025-11-08 23:23:04,399 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 1/266: 61-王怀煦 2024-11-5全麻_upper_original
+2025-11-08 23:23:04,399 - gemini_comprehensive_validation - INFO - Progress: 1/266 samples processed
+2025-11-08 23:23:04,399 - gemini_comprehensive_validation - INFO - Detected dataset format: val_teeth_only1
+2025-11-08 23:23:13,327 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 2/266: 183-赵一朵 2021-11-9全麻_lower_shift
+2025-11-08 23:23:22,475 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 3/266: 345-李苡泽 2024-12-25全麻_upper_original
+2025-11-08 23:23:34,510 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 4/266: 176-赵承赋 2025-4-11全麻_upper_shift
+2025-11-08 23:23:43,410 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 5/266: 112-许琳 2021-6-15全麻_upper_original
+2025-11-08 23:24:08,166 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 6/266: 138-游鑫岳 2022-8-2全麻_lower_tilt
+2025-11-08 23:24:18,616 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 7/266: 76-王一龙 2024-7-19全麻_lower_shift
+2025-11-08 23:24:27,962 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 8/266: 375-刘易阳 2024-11-14全麻_lower_original
+2025-11-08 23:24:52,799 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 9/266: 243-程彧菲 2020-8-7全麻_lower_tilt
+2025-11-08 23:25:11,636 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 10/266: 241-程诺 2024-11-26全麻_lower_tilt
+2025-11-08 23:25:11,636 - gemini_comprehensive_validation - INFO - Progress: 10/266 samples processed
+2025-11-08 23:25:25,323 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 11/266: 382-刘子悦 2021-12-10全麻_lower_tilt
+2025-11-08 23:25:40,008 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 12/266: 277-苟翌航 2024-8-6全麻_upper_tilt
+2025-11-08 23:25:49,551 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 13/266: 113-许晚夏 2024-4-7全麻_lower_original
+2025-11-08 23:26:03,368 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 14/266: 23-石梦婷 2022-7-12全麻_upper_shift
+2025-11-08 23:26:13,015 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 15/266: 125-杨杨 2024-6-25全麻_upper_tilt
+2025-11-08 23:26:20,709 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 16/266: 437-代靖羽-2024-11-13全麻_upper_original
+2025-11-08 23:26:33,248 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 17/266: 197-朱嘉铭 2025-3-20全麻_lower_shift
+2025-11-08 23:26:44,558 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 18/266: 426-张云菘-2019-10-22全麻（缺2）_upper_shift
+2025-11-08 23:26:57,540 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 19/266: 122-杨翔宇 2024-10-29全麻_lower_tilt
+2025-11-08 23:27:16,705 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 20/266: 375-刘易阳 2024-11-14全麻_upper_original
+2025-11-08 23:27:16,705 - gemini_comprehensive_validation - INFO - Progress: 20/266 samples processed
+2025-11-08 23:27:24,674 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 21/266: 326-雷瑞泽 2024-11-15全麻（缺2）_upper_tilt
+2025-11-08 23:27:38,944 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 22/266: 395-吕芯语 2021-11-16全麻_lower_tilt
+2025-11-08 23:27:54,593 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 23/266: 282-郭舒阳 2022-11-4全麻_upper_shift
+2025-11-08 23:28:06,141 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 24/266: 309-贾祖研 2025-3-27全麻_lower_tilt
+2025-11-08 23:28:25,137 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 25/266: 416-潘楷昕 2025-1-10全麻_lower_original
+2025-11-08 23:28:33,480 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 26/266: 406-孟辛 2024-6-28全麻_upper_shift
+2025-11-08 23:28:46,812 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 27/266: 84-王泽一 2024-12-10全麻_upper_original
+2025-11-08 23:28:55,643 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 28/266: 168-张云乔 2025-2-27全麻_upper_original
+2025-11-08 23:29:06,656 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 29/266: 204-吴沐宸-2019-9-29-全麻（缺1）_upper_shift
+2025-11-08 23:29:17,156 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 30/266: 155-张睿晗 2022-7-26全麻（缺2）_upper_shift
+2025-11-08 23:29:17,157 - gemini_comprehensive_validation - INFO - Progress: 30/266 samples processed
+2025-11-08 23:29:27,439 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 31/266: 380-刘泽宣 2022-6-21全麻_upper_shift
+2025-11-08 23:29:35,120 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 32/266: 101-吴奕儒 2024-2-29全麻_lower_tilt
+2025-11-08 23:29:49,088 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 33/266: 440-王语茗-2024-3-22全麻_upper_shift
+2025-11-08 23:30:02,945 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 34/266: 5-祁炳辰 2024-11-1全麻_lower_original
+2025-11-08 23:30:27,258 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 35/266: 365-刘柄硕 2024-7-26全麻_upper_tilt
+2025-11-08 23:30:37,522 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 36/266: 269-高铭初 2024-4-12全麻_lower_original
+2025-11-08 23:30:48,385 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 37/266: 366-刘炳岐 2024-7-26全麻（缺2）_upper_original
+2025-11-08 23:30:59,247 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 38/266: 353-李子琪 2021-5-18全麻_lower_original
+2025-11-08 23:31:11,609 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 39/266: 243-程彧菲 2020-8-7全麻_lower_original
+2025-11-08 23:31:35,302 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 40/266: 287-韩李一佳 2024-2-2全麻（缺2）_lower_original
+2025-11-08 23:31:35,302 - gemini_comprehensive_validation - INFO - Progress: 40/266 samples processed
+2025-11-08 23:31:44,302 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 41/266: 188-周昊宇 2024-12-12全麻_lower_original
+2025-11-08 23:31:53,662 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 42/266: 395-吕芯语 2021-11-16全麻_upper_shift
+2025-11-08 23:32:02,155 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 43/266: 105-谢梓婵 2025-2-24全麻_upper_original
+2025-11-08 23:32:13,177 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 44/266: 345-李苡泽 2024-12-25全麻_lower_tilt
+2025-11-08 23:32:21,874 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 45/266: 278-关璟晨兮 2024-5-13全麻_upper_shift
+2025-11-08 23:32:33,956 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 46/266: 396-吕一可 2024-5-17全麻_upper_tilt
+2025-11-08 23:32:42,432 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 47/266: 148-张景瑜 2024-11-7全麻_upper_original
+2025-11-08 23:32:50,609 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 48/266: 431-崔一诺-2025-4-8全麻_upper_tilt
+2025-11-08 23:33:01,189 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 49/266: 178-赵浩然 2021-7-23全麻_upper_shift
+2025-11-08 23:33:10,343 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 50/266: 91-王梓原 2024-12-10全麻_upper_shift
+2025-11-08 23:33:10,343 - gemini_comprehensive_validation - INFO - Progress: 50/266 samples processed
+2025-11-08 23:33:17,941 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 51/266: 196-周梓芯 2021-11-26全麻_upper_original
+2025-11-08 23:33:36,020 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 52/266: 210-白羽璐-2022-2-21全麻_upper_original
+2025-11-08 23:33:49,113 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 53/266: 400-马祎昕 2024-12-20全麻（缺1）_lower_tilt
+2025-11-08 23:33:59,183 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 54/266: 137-雍可心 2024-10-25全麻_lower_shift
+2025-11-08 23:34:08,469 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 55/266: 310-江来仪 2022-2-25全麻_lower_original
+2025-11-08 23:34:17,466 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 56/266: 185-赵云开 2022-6-30全麻_upper_original
+2025-11-08 23:34:29,971 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 57/266: 359-梁怿晗 2022-6-10全麻_upper_original
+2025-11-08 23:34:38,665 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 58/266: 217-曹翰 2024-3-15全麻_upper_original
+2025-11-08 23:34:54,514 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 59/266: 153-张茹歆 2024-9-19全麻_upper_original
+2025-11-08 23:35:15,751 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 60/266: 432-徐弈博-2024-01-12全麻_lower_shift
+2025-11-08 23:35:15,751 - gemini_comprehensive_validation - INFO - Progress: 60/266 samples processed
+2025-11-08 23:35:28,982 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 61/266: 350-李玥欣 2025-3-25全麻_lower_tilt
+2025-11-08 23:35:41,541 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 62/266: 231-陈妙言 2025-1-2全麻_upper_tilt
+2025-11-08 23:35:48,951 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 63/266: 151-张绮航 2021-6-21全麻_upper_original
+2025-11-08 23:35:57,338 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 64/266: 99-文奕桐 2024-12-5全麻_upper_tilt
+2025-11-08 23:36:06,863 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 65/266: 220-曹艺涵 2024-2-8全麻_upper_tilt
+2025-11-08 23:36:24,026 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 66/266: 124-杨徐朗瑞 2024-12-3全麻_upper_original
+2025-11-08 23:36:37,776 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 67/266: 21-尚子懿 2021-3-30全麻_upper_shift
+2025-11-08 23:36:55,142 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 68/266: 158-张轩齐 2024-11-29全麻_lower_tilt
+2025-11-08 23:37:10,005 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 69/266: 118-杨洛屿 2024-3-29全麻_upper_original
+2025-11-08 23:37:25,249 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 70/266: 347-李翊沅 2024-6-27全麻_upper_shift
+2025-11-08 23:37:25,249 - gemini_comprehensive_validation - INFO - Progress: 70/266 samples processed
+2025-11-08 23:37:58,061 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 71/266: 17-任梓浠 2024-11-29全麻_upper_original
+2025-11-08 23:38:05,788 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 72/266: 293-贺进芃 2025-1-9全麻_lower_tilt
+2025-11-08 23:38:16,221 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 73/266: 25-舒宸宇 2024-12-17全麻_lower_tilt
+2025-11-08 23:38:25,164 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 74/266: 87-王子扬 2024-12-6全麻_lower_shift
+2025-11-08 23:38:33,740 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 75/266: 398-马鑫 2021-10-19全麻（缺2）_lower_tilt
+2025-11-08 23:38:49,212 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 76/266: 128-杨煜楷 2025-3-13全麻_lower_shift
+2025-11-08 23:38:57,056 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 77/266: 344-李馨瑶 2021-10-19全麻_upper_shift
+2025-11-08 23:39:05,335 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 78/266: 223-曹子齐 2022-4-22全麻_upper_shift
+2025-11-08 23:39:15,007 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 79/266: 89-王子悠 2022-11-24全麻_upper_shift
+2025-11-08 23:39:29,997 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 80/266: 33-孙柏霖 2024-6-21全麻_lower_original
+2025-11-08 23:39:29,998 - gemini_comprehensive_validation - INFO - Progress: 80/266 samples processed
+2025-11-08 23:39:38,628 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 81/266: 365-刘柄硕 2024-7-26全麻_upper_original
+2025-11-08 23:39:57,857 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 82/266: 32-苏奕澄 2024-11-7全麻_upper_original
+2025-11-08 23:40:06,765 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 83/266: 131-杨紫钰 2024-8-12全麻_upper_original
+2025-11-08 23:40:23,179 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 84/266: 296-胡鸿乐 2020-8-25全麻_lower_original
+2025-11-08 23:40:29,875 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 85/266: 30-苏欣浪 2022-6-16全麻_upper_tilt
+2025-11-08 23:40:43,732 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 86/266: 350-李玥欣 2025-3-25全麻_lower_shift
+2025-11-08 23:40:57,492 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 87/266: 411-穆亦晗 2024-12-10全麻_lower_tilt
+2025-11-08 23:41:05,809 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 88/266: 47-田铭宸 2024-4-1全麻_lower_original
+2025-11-08 23:41:18,684 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 89/266: 61-王怀煦 2024-11-5全麻_upper_shift
+2025-11-08 23:41:27,626 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 90/266: 354-李籽沐 2024-4-19全麻_lower_original
+2025-11-08 23:41:27,626 - gemini_comprehensive_validation - INFO - Progress: 90/266 samples processed
+2025-11-08 23:41:38,050 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 91/266: 324-兰若汐 2024-12-17全麻_lower_shift
+2025-11-08 23:41:49,455 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 92/266: 432-徐弈博-2024-01-12全麻_upper_shift
+2025-11-08 23:42:11,088 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 93/266: 438-刘筱晗-2024-4-7全麻_upper_shift
+2025-11-08 23:42:20,124 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 94/266: 342-李思源 2024-5-24全麻_lower_shift
+2025-11-08 23:42:31,117 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 95/266: 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-11-08 23:42:46,565 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 96/266: 257-杜锦墨 2024-11-13全麻_upper_original
+2025-11-08 23:42:57,216 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 97/266: 374-刘彦杰 2024-12-24全麻_lower_tilt
+2025-11-08 23:43:16,300 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 98/266: 331-李嘉祥 2024-1-19全麻（缺2）_lower_shift
+2025-11-08 23:43:27,785 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 99/266: 73-王歆然 2024-6-28全麻_upper_shift
+2025-11-08 23:43:35,181 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 100/266: 171-张子优 2022-5-24全麻_upper_original
+2025-11-08 23:43:35,182 - gemini_comprehensive_validation - INFO - Progress: 100/266 samples processed
+2025-11-08 23:43:45,378 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 101/266: 282-郭舒阳 2022-11-4全麻_lower_original
+2025-11-08 23:43:58,112 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 102/266: 64-王敬菲 2024-3-25全麻_lower_tilt
+2025-11-08 23:44:15,391 - gemini_comprehensive_validation - WARNING - Could not compute metrics for sample 64-王敬菲 2024-3-25全麻_lower_tilt
+2025-11-08 23:44:15,396 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 103/266: 350-李玥欣 2025-3-25全麻_upper_original
+2025-11-08 23:44:27,432 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 104/266: 258-杜乐成 2022-9-23全麻_lower_shift
+2025-11-08 23:44:38,286 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 105/266: 320-柯梓萌 2025-3-6全麻_upper_original
+2025-11-08 23:44:53,663 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 106/266: 42-孙一禾 2024-11-5全麻_upper_tilt
+2025-11-08 23:45:02,830 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 107/266: 213-包学达 2024-11-20全麻_upper_shift
+2025-11-08 23:45:12,130 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 108/266: 109-徐然 2025-1-16全麻_upper_shift
+2025-11-08 23:45:27,659 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 109/266: 297-胡诗晨 2024-5-14全麻_upper_tilt
+2025-11-08 23:45:42,703 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 110/266: 277-苟翌航 2024-8-6全麻_lower_shift
+2025-11-08 23:45:42,703 - gemini_comprehensive_validation - INFO - Progress: 110/266 samples processed
+2025-11-08 23:45:58,267 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 111/266: 19-阮辰峰 2025-3-13全麻_upper_shift
+2025-11-08 23:46:09,008 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 112/266: 393-吕高辰 2025-1-16全麻_lower_shift
+2025-11-08 23:46:27,277 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 113/266: 15-任潇然 2024-5-16全麻_lower_shift
+2025-11-08 23:46:36,410 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 114/266: 139-于卓凡 2024-8-12全麻_lower_tilt
+2025-11-08 23:46:54,019 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 115/266: 279-郭晨博 2024-7-19全麻_upper_original
+2025-11-08 23:47:01,933 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 116/266: 205-阿碧雅斯-2024-11-22全麻_lower_tilt
+2025-11-08 23:47:12,936 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 117/266: 205-阿碧雅斯-2024-11-22全麻_lower_original
+2025-11-08 23:47:22,281 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 118/266: 348-李羽婧 2022-8-11全麻_lower_original
+2025-11-08 23:47:41,175 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 119/266: 155-张睿晗 2022-7-26全麻（缺2）_lower_tilt
+2025-11-08 23:47:50,428 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 120/266: 188-周昊宇 2024-12-12全麻_lower_tilt
+2025-11-08 23:47:50,428 - gemini_comprehensive_validation - INFO - Progress: 120/266 samples processed
+2025-11-08 23:47:58,063 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 121/266: 302-胡奕禾 2024-12-5全麻_upper_original
+2025-11-08 23:48:10,014 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 122/266: 77-王一伊 2024-10-22全麻_lower_shift
+2025-11-08 23:48:18,893 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 123/266: 53-王安琦 2024-4-22全麻_lower_shift
+2025-11-08 23:48:27,560 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 124/266: 425-张羽萱-2019-10-12-全麻_lower_tilt
+2025-11-08 23:48:37,441 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 125/266: 187-郑大焱 2024-12-11全麻_upper_tilt
+2025-11-08 23:48:47,033 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 126/266: 292-何婉然 2024-5-31全麻_lower_original
+2025-11-08 23:49:07,963 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 127/266: 136-仪诺 2024-7-15全麻_upper_tilt
+2025-11-08 23:49:23,397 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 128/266: 83-王樱童 2025-2-25全麻_lower_shift
+2025-11-08 23:49:34,071 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 129/266: 280-郭楚珩 2023-1-17全麻_upper_shift
+2025-11-08 23:49:45,265 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 130/266: 150-张启梵 2024-6-24全麻_lower_shift
+2025-11-08 23:49:45,265 - gemini_comprehensive_validation - INFO - Progress: 130/266 samples processed
+2025-11-08 23:50:00,467 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 131/266: 88-王子阳 2024-11-12全麻_lower_original
+2025-11-08 23:50:13,703 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 132/266: 343-李忻晔 2023-2-9全麻_upper_original
+2025-11-08 23:50:29,595 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 133/266: 236-陈钰莹 2021-12-10全麻_lower_tilt
+2025-11-08 23:50:38,790 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 134/266: 199-朱逸琛 2024-9-26全麻_upper_shift
+2025-11-08 23:50:46,290 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 135/266: 183-赵一朵 2021-11-9全麻_upper_shift
+2025-11-08 23:50:56,260 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 136/266: 102-吴于瑾 2024-7-23全麻_lower_tilt
+2025-11-08 23:51:07,743 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 137/266: 220-曹艺涵 2024-2-8全麻_lower_tilt
+2025-11-08 23:51:15,845 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 138/266: 390-罗祎泽 2021-10-29全麻_upper_shift
+2025-11-08 23:51:25,945 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 139/266: 334-李洛尘 2024-10-22全麻_lower_tilt
+2025-11-08 23:51:38,663 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 140/266: 262-樊嘉佑 2024-12-13全麻_upper_shift
+2025-11-08 23:51:38,663 - gemini_comprehensive_validation - INFO - Progress: 140/266 samples processed
+2025-11-08 23:51:49,047 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 141/266: 325-雷鹏煜 2022-7-22全麻_lower_original
+2025-11-08 23:51:58,792 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 142/266: 123-杨馨玥 2022-5-6全麻_lower_shift
+2025-11-08 23:52:18,571 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 143/266: 443-高芯安-2024-11-14全麻_upper_tilt
+2025-11-08 23:52:34,340 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 144/266: 350-李玥欣 2025-3-25全麻_upper_shift
+2025-11-08 23:52:54,374 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 145/266: 318-巨文馨 2024-4-8全麻_upper_original
+2025-11-08 23:53:01,910 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 146/266: 428-兰嘉洋-2022-6-14全麻_upper_shift
+2025-11-08 23:53:09,793 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 147/266: 407-孟子诺 2023-3-9全麻_lower_tilt
+2025-11-08 23:53:19,131 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 148/266: 110-徐文岳 2023-2-2全麻_lower_shift
+2025-11-08 23:53:27,374 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 149/266: 62-王佳宇 2024-5-30全麻（缺2）_lower_tilt
+2025-11-08 23:53:37,322 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 150/266: 231-陈妙言 2025-1-2全麻_lower_original
+2025-11-08 23:53:37,323 - gemini_comprehensive_validation - INFO - Progress: 150/266 samples processed
+2025-11-08 23:53:46,101 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 151/266: 137-雍可心 2024-10-25全麻_lower_original
+2025-11-08 23:53:56,852 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 152/266: 105-谢梓婵 2025-2-24全麻_lower_tilt
+2025-11-08 23:54:09,611 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 153/266: 109-徐然 2025-1-16全麻_upper_tilt
+2025-11-08 23:54:17,721 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 154/266: 377-刘奕轩 2022-3-31全麻_lower_original
+2025-11-08 23:54:39,369 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 155/266: 103-喜欢 2024-11-14全麻_lower_original
+2025-11-08 23:54:48,396 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 156/266: 355-连佳乐 2025-2-13全麻_lower_shift
+2025-11-08 23:54:57,217 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 157/266: 167-张昱宸 2022-3-8全麻_upper_original
+2025-11-08 23:55:13,413 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 158/266: 343-李忻晔 2023-2-9全麻_upper_tilt
+2025-11-08 23:55:23,220 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 159/266: 1-彭志远 2024-1-26全麻_lower_shift
+2025-11-08 23:55:34,035 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 160/266: 190-周怀瑾 2021-9-24全麻_upper_original
+2025-11-08 23:55:34,035 - gemini_comprehensive_validation - INFO - Progress: 160/266 samples processed
+2025-11-08 23:55:41,523 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 161/266: 408-闵谦 2024-12-3全麻_upper_original
+2025-11-08 23:55:54,266 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 162/266: 137-雍可心 2024-10-25全麻_upper_shift
+2025-11-08 23:56:05,346 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 163/266: 101-吴奕儒 2024-2-29全麻_lower_shift
+2025-11-08 23:56:17,605 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 164/266: 163-张以栀 2022-2-11全麻_lower_tilt
+2025-11-08 23:56:28,523 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 165/266: 26-宋峻瑜 2022-4-26全麻_upper_original
+2025-11-08 23:56:41,639 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 166/266: 255-窦依欣 2025-1-10全麻_lower_original
+2025-11-08 23:56:49,335 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 167/266: 164-张艺凡 2024-11-4全麻（缺2）_upper_tilt
+2025-11-08 23:56:59,405 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 168/266: 288-韩梓睿-2019-10-22全麻（缺1）_upper_tilt
+2025-11-08 23:57:08,565 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 169/266: 252-董千辉 2020-8-21全麻_lower_tilt
+2025-11-08 23:57:25,779 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 170/266: 231-陈妙言 2025-1-2全麻_upper_shift
+2025-11-08 23:57:25,780 - gemini_comprehensive_validation - INFO - Progress: 170/266 samples processed
+2025-11-08 23:57:33,449 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 171/266: 82-王奕翔 2024-10-21全麻_lower_original
+2025-11-08 23:57:49,722 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 172/266: 159-张雪蕊 2025-3-31全麻_lower_shift
+2025-11-08 23:57:57,885 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 173/266: 112-许琳 2021-6-15全麻_lower_original
+2025-11-08 23:58:20,732 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 174/266: 238-陈泽豪 2024-11-14全麻_lower_tilt
+2025-11-08 23:58:43,594 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 175/266: 171-张子优 2022-5-24全麻_lower_tilt
+2025-11-08 23:58:55,260 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 176/266: 400-马祎昕 2024-12-20全麻（缺1）_upper_tilt
+2025-11-08 23:59:07,499 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 177/266: 23-石梦婷 2022-7-12全麻_lower_original
+2025-11-08 23:59:15,015 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 178/266: 118-杨洛屿 2024-3-29全麻_lower_original
+2025-11-08 23:59:26,183 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 179/266: 323-库扎德 2024-11-5全麻_lower_original
+2025-11-08 23:59:35,363 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 180/266: 9-秦子涵 2022-2-25全麻_upper_shift
+2025-11-08 23:59:35,363 - gemini_comprehensive_validation - INFO - Progress: 180/266 samples processed
+2025-11-09 00:00:01,325 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 181/266: 341-李舒雨 2024-12-21全麻_upper_shift
+2025-11-09 00:00:09,443 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 182/266: 340-李睿晨 2024-12-23全麻_upper_tilt
+2025-11-09 00:00:21,055 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 183/266: 66-王静怡 2022-5-24全麻_upper_tilt
+2025-11-09 00:00:36,846 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 184/266: 420-乔晨希-2019-11-1全麻_upper_tilt
+2025-11-09 00:00:55,232 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 185/266: 377-刘奕轩 2022-3-31全麻_lower_tilt
+2025-11-09 00:01:06,796 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 186/266: 26-宋峻瑜 2022-4-26全麻_lower_tilt
+2025-11-09 00:01:14,938 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 187/266: 163-张以栀 2022-2-11全麻_upper_shift
+2025-11-09 00:01:23,470 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 188/266: 24-石欣妤 2024-3-25全麻_upper_tilt
+2025-11-09 00:01:35,330 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 189/266: 441-甘林夕-2021-3-23全麻_lower_tilt
+2025-11-09 00:01:51,567 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 190/266: 103-喜欢 2024-11-14全麻_upper_shift
+2025-11-09 00:01:51,568 - gemini_comprehensive_validation - INFO - Progress: 190/266 samples processed
+2025-11-09 00:02:03,000 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 191/266: 52-万梓萌 2024-10-18全麻_lower_tilt
+2025-11-09 00:02:12,733 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 192/266: 79-王艺儒 2024-4-26全麻_upper_tilt
+2025-11-09 00:02:24,861 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 193/266: 134-姚雨昕 2021-4-6全麻_upper_tilt
+2025-11-09 00:02:50,475 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 194/266: 112-许琳 2021-6-15全麻_upper_shift
+2025-11-09 00:03:02,749 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 195/266: 106-邢文晟 2022-3-28全麻_lower_shift
+2025-11-09 00:03:17,924 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 196/266: 306-惠梓潇 2025-4-3全麻_lower_original
+2025-11-09 00:03:34,821 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 197/266: 277-苟翌航 2024-8-6全麻_lower_original
+2025-11-09 00:03:48,046 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 198/266: 10-邱唯佐 2021-6-21全麻_upper_original
+2025-11-09 00:04:08,491 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 199/266: 318-巨文馨 2024-4-8全麻_lower_tilt
+2025-11-09 00:04:29,223 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 200/266: 162-张依诺 2024-3-11全麻_upper_tilt
+2025-11-09 00:04:29,224 - gemini_comprehensive_validation - INFO - Progress: 200/266 samples processed
+2025-11-09 00:04:43,140 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 201/266: 47-田铭宸 2024-4-1全麻_upper_original
+2025-11-09 00:05:09,658 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 202/266: 410-慕旭华 2025-2-13全麻_upper_shift
+2025-11-09 00:05:17,870 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 203/266: 226-常桓宁 2021-7-2全麻_upper_shift
+2025-11-09 00:05:26,510 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 204/266: 292-何婉然 2024-5-31全麻_upper_shift
+2025-11-09 00:05:39,475 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 205/266: 228-晁煦滢 2024-11-25全麻_lower_shift
+2025-11-09 00:05:54,906 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 206/266: 367-刘铖原 2024-11-7全麻_upper_shift
+2025-11-09 00:06:03,352 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 207/266: 292-何婉然 2024-5-31全麻_lower_shift
+2025-11-09 00:06:12,041 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 208/266: 72-王昕瑶 2022-12-9全麻_upper_tilt
+2025-11-09 00:06:25,921 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 209/266: 386-柳汐晗雪 2024-10-31全麻_lower_shift
+2025-11-09 00:06:45,937 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 210/266: 107-徐景珩 2024-12-27全麻_upper_shift
+2025-11-09 00:06:45,937 - gemini_comprehensive_validation - INFO - Progress: 210/266 samples processed
+2025-11-09 00:06:57,599 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 211/266: 55-王诚锐 2024-11-21全麻_upper_shift
+2025-11-09 00:07:09,562 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 212/266: 174-赵炳杰 2024-8-19全麻_lower_shift
+2025-11-09 00:07:22,040 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 213/266: 236-陈钰莹 2021-12-10全麻_lower_original
+2025-11-09 00:07:34,036 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 214/266: 441-甘林夕-2021-3-23全麻_upper_tilt
+2025-11-09 00:07:41,884 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 215/266: 345-李苡泽 2024-12-25全麻_lower_shift
+2025-11-09 00:07:51,744 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 216/266: 347-李翊沅 2024-6-27全麻_upper_original
+2025-11-09 00:08:05,878 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 217/266: 305-黄郅淑 2022-8-18全麻_lower_tilt
+2025-11-09 00:08:17,370 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 218/266: 280-郭楚珩 2023-1-17全麻_upper_original
+2025-11-09 00:08:26,336 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 219/266: 194-周夏东 2024-11-27全麻（缺2）_upper_shift
+2025-11-09 00:08:36,952 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 220/266: 53-王安琦 2024-4-22全麻_upper_tilt
+2025-11-09 00:08:36,952 - gemini_comprehensive_validation - INFO - Progress: 220/266 samples processed
+2025-11-09 00:08:49,439 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 221/266: 354-李籽沐 2024-4-19全麻_upper_shift
+2025-11-09 00:09:07,760 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 222/266: 302-胡奕禾 2024-12-5全麻_lower_tilt
+2025-11-09 00:09:23,151 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 223/266: 286-韩景怡 2021-11-12全麻_lower_tilt
+2025-11-09 00:09:29,165 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 224/266: 304-黄欣北 2022-4-8全麻_upper_original
+2025-11-09 00:09:38,354 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 225/266: 72-王昕瑶 2022-12-9全麻_upper_shift
+2025-11-09 00:09:54,660 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 226/266: 423-温宇辰-2019-10-16全麻_lower_tilt
+2025-11-09 00:10:06,687 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 227/266: 26-宋峻瑜 2022-4-26全麻_lower_original
+2025-11-09 00:10:17,155 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 228/266: 150-张启梵 2024-6-24全麻_lower_original
+2025-11-09 00:10:26,094 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 229/266: 194-周夏东 2024-11-27全麻（缺2）_upper_tilt
+2025-11-09 00:10:34,479 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 230/266: 105-谢梓婵 2025-2-24全麻_lower_shift
+2025-11-09 00:10:34,479 - gemini_comprehensive_validation - INFO - Progress: 230/266 samples processed
+2025-11-09 00:10:45,483 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 231/266: 307-季微雅 2024-12-13全麻_upper_original
+2025-11-09 00:11:00,512 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 232/266: 87-王子扬 2024-12-6全麻_upper_original
+2025-11-09 00:11:09,673 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 233/266: 123-杨馨玥 2022-5-6全麻_upper_tilt
+2025-11-09 00:11:20,560 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 234/266: 66-王静怡 2022-5-24全麻_upper_original
+2025-11-09 00:11:34,384 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 235/266: 103-喜欢 2024-11-14全麻_upper_original
+2025-11-09 00:11:53,684 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 236/266: 154-张锐新 2025-2-6全麻_lower_shift
+2025-11-09 00:12:06,099 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 237/266: 411-穆亦晗 2024-12-10全麻_lower_original
+2025-11-09 00:12:17,401 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 238/266: 158-张轩齐 2024-11-29全麻_upper_tilt
+2025-11-09 00:12:27,808 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 239/266: 223-曹子齐 2022-4-22全麻_lower_original
+2025-11-09 00:12:47,512 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 240/266: 40-孙煊策 2024-1-25全麻_lower_shift
+2025-11-09 00:12:47,513 - gemini_comprehensive_validation - INFO - Progress: 240/266 samples processed
+2025-11-09 00:12:56,936 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 241/266: 212-白梓恩 2022-9-9全麻_upper_original
+2025-11-09 00:13:09,528 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 242/266: 58-王皓宸 2024-11-14全麻_upper_original
+2025-11-09 00:13:17,871 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 243/266: 286-韩景怡 2021-11-12全麻_lower_shift
+2025-11-09 00:13:27,087 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 244/266: 416-潘楷昕 2025-1-10全麻_lower_tilt
+2025-11-09 00:13:36,830 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 245/266: 357-梁恒硕 2022-5-12全麻_lower_tilt
+2025-11-09 00:13:47,695 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 246/266: 88-王子阳 2024-11-12全麻_upper_shift
+2025-11-09 00:13:58,737 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 247/266: 307-季微雅 2024-12-13全麻_upper_tilt
+2025-11-09 00:14:09,386 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 248/266: 174-赵炳杰 2024-8-19全麻_lower_tilt
+2025-11-09 00:14:27,567 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 249/266: 294-侯熠宸 2024-4-1全麻_lower_shift
+2025-11-09 00:14:38,889 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 250/266: 230-陈柯睿 2025-3-7全麻_lower_original
+2025-11-09 00:14:38,889 - gemini_comprehensive_validation - INFO - Progress: 250/266 samples processed
+2025-11-09 00:14:59,552 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 251/266: 224-曾一腾 2024-3-1全麻_lower_original
+2025-11-09 00:15:10,757 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 252/266: 13-任泉秀 2024-9-19全麻_lower_tilt
+2025-11-09 00:15:24,473 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 253/266: 79-王艺儒 2024-4-26全麻_lower_tilt
+2025-11-09 00:15:32,921 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 254/266: 227-常子龙 2024-10-15全麻_upper_shift
+2025-11-09 00:15:46,606 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 255/266: 49-田兆桐 2022-2-15全麻_upper_shift
+2025-11-09 00:16:00,349 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 256/266: 31-苏屹辰 2025-2-20全麻_upper_original
+2025-11-09 00:16:06,916 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 257/266: 75-王一航 2024-6-7全麻_lower_tilt
+2025-11-09 00:16:16,393 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 258/266: 179-赵米嘉 2024-8-2全麻_lower_shift
+2025-11-09 00:16:30,813 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 259/266: 378-刘予诺 2024-7-22全麻_lower_original
+2025-11-09 00:16:42,255 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 260/266: 275-葛杨靖浩 2021-7-27全麻_lower_tilt
+2025-11-09 00:16:42,255 - gemini_comprehensive_validation - INFO - Progress: 260/266 samples processed
+2025-11-09 00:16:57,053 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 261/266: 104-项思远 2025-1-3全麻_upper_shift
+2025-11-09 00:17:10,976 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 262/266: 366-刘炳岐 2024-7-26全麻（缺2）_lower_tilt
+2025-11-09 00:17:24,414 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 263/266: 421-屈远翔-2019-10-17全麻（缺2）_upper_tilt
+2025-11-09 00:17:44,184 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 264/266: 29-宋奕杉 2021-6-9全麻_lower_original
+2025-11-09 00:17:53,258 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 265/266: 89-王子悠 2022-11-24全麻_lower_tilt
+2025-11-09 00:18:03,508 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 266/266: 394-吕无忧 2022-11-17全麻_upper_original
+2025-11-09 00:18:20,378 - gemini_comprehensive_validation - INFO - Processed 265 valid samples for val_teeth_only1
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - GEMINI MODELS/GEMINI-2.5-FLASH VAL_TEETH_ONLY1 VALIDATION RESULTS
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - Samples tested: 265
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - Overall Precision: 0.8755
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - Overall Recall: 0.5231
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - Total TP: 1020
+2025-11-09 00:18:20,379 - gemini_comprehensive_validation - INFO - Total FP: 145
+2025-11-09 00:18:20,380 - gemini_comprehensive_validation - INFO - Total TN: 555
+2025-11-09 00:18:20,380 - gemini_comprehensive_validation - INFO - Total FN: 930
+2025-11-09 00:18:20,380 - gemini_comprehensive_validation - INFO - Estimated Cost: $0.0171
+2025-11-09 00:18:20,388 - gemini_comprehensive_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/gemini/chatgpt_models-gemini-2.5-flash_val_teeth_only1_20251109_001820.json
+2025-11-09 00:18:20,389 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:18:20,467 - gemini_comprehensive_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val_teeth_only4.json...
+2025-11-09 00:18:20,469 - gemini_comprehensive_validation - INFO - Found 110 samples in dataset for models/gemini-2.5-flash
+2025-11-09 00:18:20,469 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 1/110: 432-徐弈博-2024-01-12全麻_upper_original
+2025-11-09 00:18:20,469 - gemini_comprehensive_validation - INFO - Progress: 1/110 samples processed
+2025-11-09 00:18:20,469 - gemini_comprehensive_validation - INFO - Detected dataset format: val_teeth_only4
+2025-11-09 00:18:29,512 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 2/110: 432-徐弈博-2024-01-12全麻_lower_original
+2025-11-09 00:18:36,227 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 3/110: 265-冯昱人 2024-11-12全麻_upper_original
+2025-11-09 00:18:44,479 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 4/110: 265-冯昱人 2024-11-12全麻_lower_original
+2025-11-09 00:18:54,526 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 5/110: 208-白米栖-2024-11-28全麻_upper_original
+2025-11-09 00:19:04,815 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 6/110: 208-白米栖-2024-11-28全麻_lower_original
+2025-11-09 00:19:18,948 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 7/110: 120-杨千艺 2024-3-1全麻_upper_original
+2025-11-09 00:19:25,204 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 8/110: 120-杨千艺 2024-3-1全麻_lower_original
+2025-11-09 00:19:32,802 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 9/110: 18-任梓逸 2024-1-4全麻_upper_original
+2025-11-09 00:19:39,732 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 10/110: 18-任梓逸 2024-1-4全麻_lower_original
+2025-11-09 00:19:39,733 - gemini_comprehensive_validation - INFO - Progress: 10/110 samples processed
+2025-11-09 00:19:46,689 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 11/110: 160-张一辰 2023-6-13全麻_upper_original
+2025-11-09 00:19:52,988 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 12/110: 160-张一辰 2023-6-13全麻_lower_original
+2025-11-09 00:20:03,687 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 13/110: 52-万梓萌 2024-10-18全麻_upper_original
+2025-11-09 00:20:10,856 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 14/110: 52-万梓萌 2024-10-18全麻_lower_original
+2025-11-09 00:20:18,504 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 15/110: 164-张艺凡 2024-11-4全麻（缺2）_upper_original
+2025-11-09 00:20:26,177 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 16/110: 164-张艺凡 2024-11-4全麻（缺2）_lower_original
+2025-11-09 00:20:34,812 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 17/110: 343-李忻晔 2023-2-9全麻_upper_original
+2025-11-09 00:20:51,156 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 18/110: 343-李忻晔 2023-2-9全麻_lower_original
+2025-11-09 00:21:05,048 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 19/110: 406-孟辛 2024-6-28全麻_upper_original
+2025-11-09 00:21:16,449 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 20/110: 406-孟辛 2024-6-28全麻_lower_original
+2025-11-09 00:21:16,449 - gemini_comprehensive_validation - INFO - Progress: 20/110 samples processed
+2025-11-09 00:21:26,498 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 21/110: 62-王佳宇 2024-5-30全麻（缺2）_upper_original
+2025-11-09 00:21:35,134 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 22/110: 62-王佳宇 2024-5-30全麻（缺2）_lower_original
+2025-11-09 00:21:44,701 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 23/110: 84-王泽一 2024-12-10全麻_upper_original
+2025-11-09 00:21:50,847 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 24/110: 84-王泽一 2024-12-10全麻_lower_original
+2025-11-09 00:21:57,976 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 25/110: 132-姚芊彤 2024-11-8全麻_upper_original
+2025-11-09 00:22:04,942 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 26/110: 132-姚芊彤 2024-11-8全麻_lower_original
+2025-11-09 00:22:11,794 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 27/110: 122-杨翔宇 2024-10-29全麻_upper_original
+2025-11-09 00:22:20,669 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 28/110: 122-杨翔宇 2024-10-29全麻_lower_original
+2025-11-09 00:22:26,947 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 29/110: 322-孔德翌 2024-11-27全麻_upper_original
+2025-11-09 00:22:36,065 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 30/110: 322-孔德翌 2024-11-27全麻_lower_original
+2025-11-09 00:22:36,065 - gemini_comprehensive_validation - INFO - Progress: 30/110 samples processed
+2025-11-09 00:22:43,420 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 31/110: 14-任维祯 2024-4-12全麻_upper_original
+2025-11-09 00:23:06,041 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 32/110: 14-任维祯 2024-4-12全麻_lower_original
+2025-11-09 00:23:12,717 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 33/110: 202-周书安-2019-10-9全麻（缺2）_upper_original
+2025-11-09 00:23:19,175 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 34/110: 202-周书安-2019-10-9全麻（缺2）_lower_original
+2025-11-09 00:23:27,279 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 35/110: 60-王婳仪 2021-6-10全麻_upper_original
+2025-11-09 00:23:34,618 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 36/110: 60-王婳仪 2021-6-10全麻_lower_original
+2025-11-09 00:23:42,860 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 37/110: 66-王静怡 2022-5-24全麻_upper_original
+2025-11-09 00:23:49,965 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 38/110: 66-王静怡 2022-5-24全麻_lower_original
+2025-11-09 00:24:00,170 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 39/110: 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-11-09 00:24:05,866 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 40/110: 386-柳汐晗雪 2024-10-31全麻_lower_original
+2025-11-09 00:24:05,868 - gemini_comprehensive_validation - INFO - Progress: 40/110 samples processed
+2025-11-09 00:24:12,279 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 41/110: 277-苟翌航 2024-8-6全麻_upper_original
+2025-11-09 00:24:33,650 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 42/110: 277-苟翌航 2024-8-6全麻_lower_original
+2025-11-09 00:24:40,625 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 43/110: 248-党奕皓 2021-9-16全麻_upper_original
+2025-11-09 00:24:57,886 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 44/110: 248-党奕皓 2021-9-16全麻_lower_original
+2025-11-09 00:25:04,868 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 45/110: 363-林霄 2025-1-22全麻_upper_original
+2025-11-09 00:25:11,739 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 46/110: 363-林霄 2025-1-22全麻_lower_original
+2025-11-09 00:25:20,238 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 47/110: 171-张子优 2022-5-24全麻_upper_original
+2025-11-09 00:25:30,471 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 48/110: 171-张子优 2022-5-24全麻_lower_original
+2025-11-09 00:25:43,599 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 49/110: 58-王皓宸 2024-11-14全麻_upper_original
+2025-11-09 00:25:53,951 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 50/110: 58-王皓宸 2024-11-14全麻_lower_original
+2025-11-09 00:25:53,952 - gemini_comprehensive_validation - INFO - Progress: 50/110 samples processed
+2025-11-09 00:25:59,952 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 51/110: 146-张翰枭 2024-11-21全麻_upper_original
+2025-11-09 00:26:07,986 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 52/110: 146-张翰枭 2024-11-21全麻_lower_original
+2025-11-09 00:26:17,427 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 53/110: 402-马煜惠 2024-10-22全麻_upper_original
+2025-11-09 00:26:26,593 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 54/110: 402-马煜惠 2024-10-22全麻_lower_original
+2025-11-09 00:26:36,348 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 55/110: 31-苏屹辰 2025-2-20全麻_upper_original
+2025-11-09 00:26:59,812 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 56/110: 31-苏屹辰 2025-2-20全麻_lower_original
+2025-11-09 00:27:07,648 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 57/110: 299-胡伊静 2024-9-3全麻_upper_original
+2025-11-09 00:27:15,939 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 58/110: 299-胡伊静 2024-9-3全麻_lower_original
+2025-11-09 00:27:23,385 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 59/110: 266-付文轩 2023-1-31全麻_upper_original
+2025-11-09 00:27:29,316 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 60/110: 266-付文轩 2023-1-31全麻_lower_original
+2025-11-09 00:27:29,317 - gemini_comprehensive_validation - INFO - Progress: 60/110 samples processed
+2025-11-09 00:27:46,801 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 61/110: 49-田兆桐 2022-2-15全麻_upper_original
+2025-11-09 00:27:57,540 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 62/110: 49-田兆桐 2022-2-15全麻_lower_original
+2025-11-09 00:28:12,215 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 63/110: 357-梁恒硕 2022-5-12全麻_upper_original
+2025-11-09 00:28:19,722 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 64/110: 357-梁恒硕 2022-5-12全麻_lower_original
+2025-11-09 00:28:29,625 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 65/110: 29-宋奕杉 2021-6-9全麻_upper_original
+2025-11-09 00:28:39,277 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 66/110: 29-宋奕杉 2021-6-9全麻_lower_original
+2025-11-09 00:28:48,700 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 67/110: 364-刘秉华 2024-3-29全麻_upper_original
+2025-11-09 00:28:55,482 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 68/110: 364-刘秉华 2024-3-29全麻_lower_original
+2025-11-09 00:29:02,745 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 69/110: 97-温皓宸 2022-4-12全麻_upper_original
+2025-11-09 00:29:17,433 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 70/110: 97-温皓宸 2022-4-12全麻_lower_original
+2025-11-09 00:29:17,433 - gemini_comprehensive_validation - INFO - Progress: 70/110 samples processed
+2025-11-09 00:29:25,175 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 71/110: 359-梁怿晗 2022-6-10全麻_upper_original
+2025-11-09 00:29:31,512 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 72/110: 359-梁怿晗 2022-6-10全麻_lower_original
+2025-11-09 00:29:41,979 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 73/110: 431-崔一诺-2025-4-8全麻_upper_original
+2025-11-09 00:29:51,394 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 74/110: 431-崔一诺-2025-4-8全麻_lower_original
+2025-11-09 00:29:58,670 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 75/110: 40-孙煊策 2024-1-25全麻_upper_original
+2025-11-09 00:30:11,220 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 76/110: 40-孙煊策 2024-1-25全麻_lower_original
+2025-11-09 00:30:27,040 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 77/110: 330-李佳臻 2021-8-27全麻_upper_original
+2025-11-09 00:30:34,660 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 78/110: 330-李佳臻 2021-8-27全麻_lower_original
+2025-11-09 00:30:43,412 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 79/110: 193-周雯熙 2022-5-16全麻_upper_original
+2025-11-09 00:30:59,474 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 80/110: 193-周雯熙 2022-5-16全麻_lower_original
+2025-11-09 00:30:59,475 - gemini_comprehensive_validation - INFO - Progress: 80/110 samples processed
+2025-11-09 00:31:06,247 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 81/110: 251-董翎烁 2024-12-27全麻（缺2）_upper_original
+2025-11-09 00:31:18,823 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 82/110: 251-董翎烁 2024-12-27全麻（缺2）_lower_original
+2025-11-09 00:31:25,310 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 83/110: 281-郭涵宇 2024-2-1全麻_upper_original
+2025-11-09 00:31:39,752 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 84/110: 281-郭涵宇 2024-2-1全麻_lower_original
+2025-11-09 00:31:51,195 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 85/110: 112-许琳 2021-6-15全麻_upper_original
+2025-11-09 00:31:58,290 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 86/110: 112-许琳 2021-6-15全麻_lower_original
+2025-11-09 00:32:08,199 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 87/110: 103-喜欢 2024-11-14全麻_upper_original
+2025-11-09 00:32:21,816 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 88/110: 103-喜欢 2024-11-14全麻_lower_original
+2025-11-09 00:32:29,680 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 89/110: 76-王一龙 2024-7-19全麻_upper_original
+2025-11-09 00:32:44,681 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 90/110: 76-王一龙 2024-7-19全麻_lower_original
+2025-11-09 00:32:44,682 - gemini_comprehensive_validation - INFO - Progress: 90/110 samples processed
+2025-11-09 00:32:51,364 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 91/110: 409-莫煜桐 2022-2-22全麻_upper_original
+2025-11-09 00:32:57,694 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 92/110: 409-莫煜桐 2022-2-22全麻_lower_original
+2025-11-09 00:33:04,787 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 93/110: 258-杜乐成 2022-9-23全麻_upper_original
+2025-11-09 00:33:16,188 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 94/110: 258-杜乐成 2022-9-23全麻_lower_original
+2025-11-09 00:33:22,017 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 95/110: 101-吴奕儒 2024-2-29全麻_upper_original
+2025-11-09 00:33:28,617 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 96/110: 101-吴奕儒 2024-2-29全麻_lower_original
+2025-11-09 00:33:37,253 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 97/110: 292-何婉然 2024-5-31全麻_upper_original
+2025-11-09 00:33:44,096 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 98/110: 292-何婉然 2024-5-31全麻_lower_original
+2025-11-09 00:33:57,403 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 99/110: 413-聂祺林 2025-2-25全麻_upper_original
+2025-11-09 00:34:10,766 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 100/110: 413-聂祺林 2025-2-25全麻_lower_original
+2025-11-09 00:34:10,766 - gemini_comprehensive_validation - INFO - Progress: 100/110 samples processed
+2025-11-09 00:34:17,515 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 101/110: 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original
+2025-11-09 00:34:26,256 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 102/110: 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original
+2025-11-09 00:34:36,313 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 103/110: 387-龙姝彤 2024-10-29全麻_upper_original
+2025-11-09 00:34:44,410 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 104/110: 387-龙姝彤 2024-10-29全麻_lower_original
+2025-11-09 00:35:11,777 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 105/110: 189-周皓宸 2025-1-21全麻_upper_original
+2025-11-09 00:35:21,913 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 106/110: 189-周皓宸 2025-1-21全麻_lower_original
+2025-11-09 00:35:31,370 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 107/110: 439-李柏真-2025-4-3全麻_upper_original
+2025-11-09 00:35:40,374 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 108/110: 439-李柏真-2025-4-3全麻_lower_original
+2025-11-09 00:35:46,807 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 109/110: 185-赵云开 2022-6-30全麻_upper_original
+2025-11-09 00:35:56,271 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 110/110: 185-赵云开 2022-6-30全麻_lower_original
+2025-11-09 00:35:56,272 - gemini_comprehensive_validation - INFO - Progress: 110/110 samples processed
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - Processed 110 valid samples for val_teeth_only4
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - GEMINI MODELS/GEMINI-2.5-FLASH VAL_TEETH_ONLY4 VALIDATION RESULTS
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - Samples tested: 110
+2025-11-09 00:36:03,677 - gemini_comprehensive_validation - INFO - Overall Precision: 0.9500
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Overall Recall: 0.5911
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Total TP: 532
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Total FP: 28
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Total TN: 172
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Total FN: 368
+2025-11-09 00:36:03,678 - gemini_comprehensive_validation - INFO - Estimated Cost: $0.0032
+2025-11-09 00:36:03,680 - gemini_comprehensive_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/gemini/chatgpt_models-gemini-2.5-flash_val_teeth_only4_20251109_003603.json
+2025-11-09 00:36:03,680 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - ALL GEMINI MODELS VALIDATION COMPLETE
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - models/gemini-2.5-flash_val6_corrected: Precision=0.7481, Recall=0.4289, Cost=$0.0023
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - models/gemini-2.5-flash_val_teeth_only1: Precision=0.8755, Recall=0.5231, Cost=$0.0171
+2025-11-09 00:36:03,683 - gemini_comprehensive_validation - INFO - models/gemini-2.5-flash_val_teeth_only4: Precision=0.9500, Recall=0.5911, Cost=$0.0032
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Starting validation for models/gemini-2.5-flash
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val6_corrected; skipping.
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val_teeth_only1; skipping.
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val_teeth_only4; skipping.
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - ALL GEMINI MODELS VALIDATION COMPLETE
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - ============================================================

@@ -1,0 +1,225 @@
+{
+  "summary": {
+    "model": "models/gemini-3-pro-preview",
+    "dataset": "val_symptom_only1",
+    "data_size": 3,
+    "overall_precision": 0.25,
+    "overall_recall": 0.1111111111111111,
+    "overall_f1": 0.15384615384615383,
+    "overall_tp": 2,
+    "overall_fp": 6,
+    "overall_tn": 6,
+    "overall_fn": 16,
+    "per_symptom_overall_precision": 0.2631578947368421,
+    "per_symptom_overall_recall": 0.2777777777777778,
+    "per_symptom_overall_f1": 0.27027027027027023,
+    "per_symptom_total_tp": 5,
+    "per_symptom_total_fp": 14,
+    "per_symptom_total_tn": 178,
+    "per_symptom_total_fn": 13
+  },
+  "symptom_percentages": {
+    "train": {
+      "根尖周炎": {
+        "count": 1382,
+        "percentage": 10.033396253811528,
+        "total_teeth_with_symptoms": 13774
+      },
+      "": {
+        "count": 862,
+        "percentage": 6.258167562073472,
+        "total_teeth_with_symptoms": 13774
+      },
+      "牙髓炎": {
+        "count": 1248,
+        "percentage": 9.060548860171338,
+        "total_teeth_with_symptoms": 13774
+      },
+      "深龋": {
+        "count": 8198,
+        "percentage": 59.51793233628575,
+        "total_teeth_with_symptoms": 13774
+      },
+      "慢性牙髓炎": {
+        "count": 728,
+        "percentage": 5.28532016843328,
+        "total_teeth_with_symptoms": 13774
+      },
+      "残根": {
+        "count": 804,
+        "percentage": 5.83708436184115,
+        "total_teeth_with_symptoms": 13774
+      },
+      "深窝沟": {
+        "count": 552,
+        "percentage": 4.007550457383476,
+        "total_teeth_with_symptoms": 13774
+      }
+    },
+    "val": {
+      "根尖周炎": {
+        "count": 102,
+        "percentage": 12.592592592592592,
+        "total_teeth_with_symptoms": 810
+      },
+      "": {
+        "count": 43,
+        "percentage": 5.3086419753086425,
+        "total_teeth_with_symptoms": 810
+      },
+      "牙髓炎": {
+        "count": 63,
+        "percentage": 7.777777777777778,
+        "total_teeth_with_symptoms": 810
+      },
+      "深龋": {
+        "count": 463,
+        "percentage": 57.160493827160494,
+        "total_teeth_with_symptoms": 810
+      },
+      "慢性牙髓炎": {
+        "count": 21,
+        "percentage": 2.5925925925925926,
+        "total_teeth_with_symptoms": 810
+      },
+      "残根": {
+        "count": 80,
+        "percentage": 9.876543209876543,
+        "total_teeth_with_symptoms": 810
+      },
+      "深窝沟": {
+        "count": 38,
+        "percentage": 4.691358024691358,
+        "total_teeth_with_symptoms": 810
+      }
+    }
+  },
+  "per_symptom_metrics": {
+    "根尖周炎": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 30,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "": {
+      "TP": 3,
+      "FP": 3,
+      "TN": 22,
+      "FN": 2,
+      "precision": 0.5,
+      "recall": 0.6,
+      "f1": 0.5454545454545454
+    },
+    "牙髓炎": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 27,
+      "FN": 3,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "深龋": {
+      "TP": 2,
+      "FP": 5,
+      "TN": 16,
+      "FN": 7,
+      "precision": 0.2857142857142857,
+      "recall": 0.2222222222222222,
+      "f1": 0.25
+    },
+    "慢性牙髓炎": {
+      "TP": 0,
+      "FP": 1,
+      "TN": 29,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "残根": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 30,
+      "FN": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "深窝沟": {
+      "TP": 0,
+      "FP": 5,
+      "TN": 24,
+      "FN": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "牙髓炎",
+        "teeth_five": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深窝沟",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深窝沟",
+        "teeth_ten": "深窝沟"
+      },
+      "raw_response": "Based on the examination of the provided image showing a child's upper jaw (deciduous dentition), the teeth are evaluated from left to right (patient's right to left) as follows:\n\n1.  **teeth_one (Upper Right Second Molar, 55)**: Appears relatively healthy with no significant deep staining compared to others.\n2.  **teeth_two (Upper Right First Molar, 54)**: There is a distinct dark spot in the central pit, indicative of a deep fissure susceptible to decay. Matches **深窝沟**.\n3.  **teeth_three (Upper Right Canine, 53)**: Appears healthy.\n4.  **teeth_four (Upper Right Lateral Incisor, 52)**: Visible brown decay on the mesial surface. Matches **深龋**.\n5.  **teeth_five (Upper Right Central Incisor, 51)**: Extensive decay visible on mesial and distal surfaces with cavitation. Matches **深龋**.\n6.  **teeth_six (Upper Left Central Incisor, 61)**: Extensive decay visible on mesial and distal surfaces with cavitation. Matches **深龋**.\n7.  **teeth_seven (Upper Left Lateral Incisor, 62)**: Visible decay on the mesial surface. Matches **深龋**.\n8.  **teeth_eight (Upper Left Canine, 63)**: Appears healthy.\n9.  **teeth_nine (Upper Left First Molar, 64)**: Distinct dark pit in the center of the occlusal surface. Matches **深窝沟**.\n10. **teeth_ten (Upper Left Second Molar, 65)**: Dark staining in the fissures/pits. Matches **深窝沟**.\n\n```json\n{\n  \"teeth_two\": \"深窝沟\",\n  \"teeth_four\": \"深龋\",\n  \"teeth_five\": \"深龋\",\n  \"teeth_six\": \"深龋\",\n  \"teeth_seven\": \"深龋\",\n  \"teeth_nine\": \"深窝沟\",\n  \"teeth_ten\": \"深窝沟\"\n}\n```"
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_five": ""
+      },
+      "prediction": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "慢性牙髓炎",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_five": "",
+        "teeth_six": "",
+        "teeth_seven": "",
+        "teeth_eight": "",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深窝沟"
+      },
+      "raw_response": "Based on the examination of the provided dental image of the child's lower jaw, identifying teeth from left to right (patient's right to left):\n\n1.  **teeth_one** (Lower Right 2nd Primary Molar): The occlusal surface exhibits deep, stained fissures which are potential sites for decay or early caries. This corresponds to **深窝沟** (Deep pits/fissures).\n2.  **teeth_two** (Lower Right 1st Primary Molar): This tooth shows a very large, open cavity with significant destruction of the tooth structure and dark/grey discoloration, suggesting pulp involvement and necrosis. This visual presentation is consistent with **慢性牙髓炎** (Chronic pulpitis).\n3.  **teeth_three** through **teeth_eight**: These anterior teeth (canines and incisors) appear visually healthy.\n4.  **teeth_nine** (Lower Left 1st Primary Molar): There is a distinct carious lesion visible on the mesial aspect (side facing the canine) and occlusal surface. The cavity appears deep. This matches **深龋** (Deep caries).\n5.  **teeth_ten** (Lower Left 2nd Primary Molar): The occlusal surface has deep, stained fissures similar to the tooth on the opposite side. This corresponds to **深窝沟** (Deep pits/fissures).\n\n```json\n{\n  \"teeth_one\": \"深窝沟\",\n  \"teeth_two\": \"慢性牙髓炎\",\n  \"teeth_three\": \"\",\n  \"teeth_four\": \"\",\n  \"teeth_five\": \"\",\n  \"teeth_six\": \"\",\n  \"teeth_seven\": \"\",\n  \"teeth_eight\": \"\",\n  \"teeth_nine\": \"深龋\",\n  \"teeth_ten\": \"深窝沟\"\n}\n```"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_nine": "深窝沟",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_five": "深龋",
+        "teeth_six": "深龋"
+      },
+      "raw_response": "Based on the examination of the image provided, the following teeth show signs of disease:\n\n1.  **Teeth Five (Upper Right Central Incisor):** This tooth (located on the left side of the midline in the image) exhibits a significant dark carious lesion on its mesial surface (the side facing the other central incisor). The cavity appears deep and discolored, consistent with deep caries.\n2.  **Teeth Six (Upper Left Central Incisor):** This tooth (located on the right side of the midline in the image) also exhibits a distinct dark carious lesion on its mesial surface, mirroring the adjacent tooth. This is also consistent with deep caries.\n\nThe other teeth (molars, canines, and lateral incisors) generally appear intact without obvious signs of the specific diseases listed.\n\n```json\n{\n  \"teeth_five\": \"深龋\",\n  \"teeth_six\": \"深龋\"\n}\n```"
+    }
+  ]
+}

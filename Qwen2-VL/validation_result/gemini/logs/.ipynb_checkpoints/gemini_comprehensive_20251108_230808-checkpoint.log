@@ -1,0 +1,53 @@
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - Starting validation for models/gemini-2.5-flash
+2025-11-08 23:08:08,459 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Found 67 samples in dataset for models/gemini-2.5-flash
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Progress: 1/67 samples processed
+2025-11-08 23:08:08,532 - gemini_comprehensive_validation - INFO - Detected dataset format: val6_corrected
+2025-11-08 23:08:23,569 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 2/67: 281-郭涵宇 2024-2-1全麻_lower_teeth_single
+2025-11-08 23:08:33,485 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 3/67: 198-朱欣严 2025-3-21全麻_lower_teeth_single
+2025-11-08 23:08:49,172 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 4/67: 435- 邱梓皓-2025-1-17全麻_upper_teeth_single
+2025-11-08 23:09:01,390 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 5/67: 156-张芯语 2022-6-23全麻_lower_teeth_combined
+2025-11-08 23:09:10,552 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 6/67: 218-曹汐睿 2024-11-18全麻_upper_teeth_combined
+2025-11-08 23:09:23,699 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 7/67: 298-胡婉萱 2022-9-2全麻_upper_teeth_single
+2025-11-08 23:09:42,939 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 8/67: 207-白昊鑫-2012-7-6全麻_lower_teeth_combined
+2025-11-08 23:09:53,468 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 9/67: 270-高栩晨 2025-4-11全麻_upper_teeth_single
+2025-11-08 23:10:02,434 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 10/67: 193-周雯熙 2022-5-16全麻_upper_teeth_single
+2025-11-08 23:10:02,435 - gemini_comprehensive_validation - INFO - Progress: 10/67 samples processed
+2025-11-08 23:10:12,961 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 11/67: 394-吕无忧 2022-11-17全麻_lower_teeth_combined
+2025-11-08 23:10:21,886 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 12/67: 221-曹艺源 2024-7-12全麻_lower_teeth_combined
+2025-11-08 23:10:32,460 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 13/67: 270-高栩晨 2025-4-11全麻_lower_teeth_combined
+2025-11-08 23:10:47,665 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 14/67: 425-张羽萱-2019-10-12-全麻_upper_teeth_single
+2025-11-08 23:10:57,485 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 15/67: 48-田文昕 2024-2-27全麻_lower_teeth_combined
+2025-11-08 23:11:10,333 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 16/67: 251-董翎烁 2024-12-27全麻（缺2）_lower_teeth_single
+2025-11-08 23:11:19,777 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 17/67: 109-徐然 2025-1-16全麻_upper_teeth_combined
+2025-11-08 23:11:41,695 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 18/67: 85-王致博 2021-5-21全麻_lower_teeth_single
+2025-11-08 23:11:51,358 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 19/67: 22-沈慕凡 2024-12-26全麻_lower_teeth_single
+2025-11-08 23:12:09,126 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 20/67: 337-李培垚 2021-12-14全麻_lower_teeth_combined
+2025-11-08 23:12:09,126 - gemini_comprehensive_validation - INFO - Progress: 20/67 samples processed
+2025-11-08 23:12:17,915 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 21/67: 243-程彧菲 2020-8-7全麻_lower_teeth_combined
+2025-11-08 23:12:28,889 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 22/67: 178-赵浩然 2021-7-23全麻_lower_teeth_combined
+2025-11-08 23:12:39,373 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 23/67: 323-库扎德 2024-11-5全麻_lower_teeth_combined
+2025-11-08 23:12:52,384 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 24/67: 276-巩军勋 2023-7-25全麻_lower_teeth_combined
+2025-11-08 23:13:02,213 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 25/67: 98-文嘉琪 2020-8-18全麻_upper_teeth_combined
+2025-11-08 23:13:19,568 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 26/67: 96-魏泽睿 2020-8-11全麻_lower_teeth_combined
+2025-11-08 23:13:31,832 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 27/67: 58-王皓宸 2024-11-14全麻_lower_teeth_single
+2025-11-08 23:13:41,826 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 28/67: 299-胡伊静 2024-9-3全麻_lower_teeth_combined
+2025-11-08 23:13:57,399 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 29/67: 173-张紫昂 2022-10-28全麻_upper_teeth_combined
+2025-11-08 23:14:07,325 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 30/67: 331-李嘉祥 2024-1-19全麻（缺2）_upper_teeth_single
+2025-11-08 23:14:07,325 - gemini_comprehensive_validation - INFO - Progress: 30/67 samples processed
+2025-11-08 23:14:22,250 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 31/67: 107-徐景珩 2024-12-27全麻_lower_teeth_single
+2025-11-08 23:14:37,404 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 32/67: 141-余铖洋 2023-12-26全麻_lower_teeth_combined
+2025-11-08 23:15:01,378 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 33/67: 407-孟子诺 2023-3-9全麻_upper_teeth_single
+2025-11-08 23:15:10,183 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 34/67: 385-刘梓谦 2024-11-12全麻_upper_teeth_combined
+2025-11-08 23:15:21,188 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 35/67: 261-段天羽 2022-4-19全麻_lower_teeth_single
+2025-11-08 23:15:27,988 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 36/67: 138-游鑫岳 2022-8-2全麻_upper_teeth_combined
+2025-11-08 23:15:44,399 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 37/67: 373-刘栩琛 2025-1-21全麻_lower_teeth_combined
+2025-11-08 23:16:03,596 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 38/67: 343-李忻晔 2023-2-9全麻_lower_teeth_combined
+2025-11-08 23:16:18,885 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 39/67: 3-皮宸楠 2021-6-29全麻_lower_teeth_combined
+2025-11-08 23:16:28,166 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 40/67: 204-吴沐宸-2019-9-29-全麻（缺1）_upper_teeth_single
+2025-11-08 23:16:28,166 - gemini_comprehensive_validation - INFO - Progress: 40/67 samples processed
+2025-11-08 23:16:42,439 - gemini_comprehensive_validation - INFO - [models/gemini-2.5-flash] Testing sample 41/67: 361-林芮璟 2022-7-5全麻_upper_teeth_single

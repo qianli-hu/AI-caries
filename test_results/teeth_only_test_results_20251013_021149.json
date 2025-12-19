@@ -1,0 +1,884 @@
+{
+  "summary": {
+    "total_samples": 16,
+    "sample_accuracy": 0.125,
+    "count_accuracy": 0.25,
+    "left_accuracy": 0.375,
+    "right_accuracy": 0.3125,
+    "tooth_accuracy": 0.78125,
+    "total_teeth": 160,
+    "correct_teeth": 125
+  },
+  "jaw_variation_metrics": {
+    "upper_original": {
+      "total_samples": 4,
+      "correct_samples": 1,
+      "count_correct": 3,
+      "left_correct": 2,
+      "right_correct": 3,
+      "total_teeth": 40,
+      "correct_teeth": 37,
+      "sample_accuracy": 0.25,
+      "count_accuracy": 0.75,
+      "left_accuracy": 0.5,
+      "right_accuracy": 0.75,
+      "tooth_accuracy": 0.925
+    },
+    "lower_shift": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 20,
+      "correct_teeth": 15,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.75
+    },
+    "upper_shift": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 2,
+      "right_correct": 0,
+      "total_teeth": 20,
+      "correct_teeth": 18,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 1.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.9
+    },
+    "lower_tilt": {
+      "total_samples": 4,
+      "correct_samples": 1,
+      "count_correct": 1,
+      "left_correct": 2,
+      "right_correct": 1,
+      "total_teeth": 40,
+      "correct_teeth": 25,
+      "sample_accuracy": 0.25,
+      "count_accuracy": 0.25,
+      "left_accuracy": 0.5,
+      "right_accuracy": 0.25,
+      "tooth_accuracy": 0.625
+    },
+    "lower_original": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 20,
+      "correct_teeth": 13,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.65
+    },
+    "upper_tilt": {
+      "total_samples": 2,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 1,
+      "total_teeth": 20,
+      "correct_teeth": 17,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.5,
+      "tooth_accuracy": 0.85
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "61-王怀煦 2024-11-5全麻_upper_original",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": false,
+        "right_list_correct": true,
+        "sample_correct": false,
+        "count_error": 0,
+        "left_errors": 1,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "183-赵一朵 2021-11-9全麻_lower_shift",
+      "ground_truth": {
+        "count": 5,
+        "left": [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 3,
+        "left_errors": 1,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 7
+      }
+    },
+    {
+      "id": "345-李苡泽 2024-12-25全麻_upper_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 10, \"left\": [true, true, true, true, true], \"right\": [true, true, true, true, true]}",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": true,
+        "right_list_correct": true,
+        "sample_correct": true,
+        "count_error": 0,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 10
+      }
+    },
+    {
+      "id": "176-赵承赋 2025-4-11全麻_upper_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": true,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 0,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": true,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 0,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "138-游鑫岳 2022-8-2全麻_lower_tilt",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 3,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 4
+      }
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 1,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "375-刘易阳 2024-11-14全麻_lower_original",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 2,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 5
+      }
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_tilt",
+      "ground_truth": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "241-程诺 2024-11-26全麻_lower_tilt",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": true,
+        "right_list_correct": true,
+        "sample_correct": true,
+        "count_error": 0,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 10
+      }
+    },
+    {
+      "id": "382-刘子悦 2021-12-10全麻_lower_tilt",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": true,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 0,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_upper_tilt",
+      "ground_truth": {
+        "count": 9,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 10, \"left\": [true, true, true, true, true], \"right\": [true, true, true, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": true,
+        "sample_correct": false,
+        "count_error": 1,
+        "left_errors": 1,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "113-许晚夏 2024-4-7全麻_lower_original",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, false, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 1,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_upper_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": true,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 0,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    },
+    {
+      "id": "125-杨杨 2024-6-25全麻_upper_tilt",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 10, \"left\": [true, true, true, true, true], \"right\": [true, true, true, true, true]}",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 2,
+        "left_errors": 1,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "437-代靖羽-2024-11-13全麻_upper_original",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "raw_response": "{\"count\": 8, \"left\": [true, true, true, true, true], \"right\": [true, true, false, true, true]}",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": false,
+        "right_list_correct": true,
+        "sample_correct": false,
+        "count_error": 0,
+        "left_errors": 1,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 9
+      }
+    }
+  ]
+}

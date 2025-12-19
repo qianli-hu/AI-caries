@@ -1,0 +1,3180 @@
+{
+  "summary": {
+    "model": "models/gemini-2.5-flash",
+    "dataset": "val_teeth_only4",
+    "data_size": 110,
+    "overall_precision": 0.95,
+    "overall_recall": 0.5911111111111111,
+    "total_tp": 532,
+    "total_fp": 28,
+    "total_tn": 172,
+    "total_fn": 368,
+    "estimated_cost_usd": 0.00315975,
+    "total_input_tokens": 42130,
+    "total_output_tokens": 0
+  },
+  "per_tooth_metrics": {
+    "teeth_one": {
+      "TP": 87,
+      "FP": 1,
+      "TN": 1,
+      "FN": 21,
+      "precision": 0.9886363636363636,
+      "recall": 0.8055555555555556
+    },
+    "teeth_two": {
+      "TP": 86,
+      "FP": 3,
+      "TN": 0,
+      "FN": 21,
+      "precision": 0.9662921348314607,
+      "recall": 0.8037383177570093
+    },
+    "teeth_three": {
+      "TP": 24,
+      "FP": 0,
+      "TN": 35,
+      "FN": 51,
+      "precision": 1.0,
+      "recall": 0.32
+    },
+    "teeth_four": {
+      "TP": 34,
+      "FP": 3,
+      "TN": 30,
+      "FN": 43,
+      "precision": 0.918918918918919,
+      "recall": 0.44155844155844154
+    },
+    "teeth_five": {
+      "TP": 38,
+      "FP": 5,
+      "TN": 25,
+      "FN": 42,
+      "precision": 0.8837209302325582,
+      "recall": 0.475
+    },
+    "teeth_six": {
+      "TP": 40,
+      "FP": 5,
+      "TN": 26,
+      "FN": 39,
+      "precision": 0.8888888888888888,
+      "recall": 0.5063291139240507
+    },
+    "teeth_seven": {
+      "TP": 32,
+      "FP": 3,
+      "TN": 29,
+      "FN": 46,
+      "precision": 0.9142857142857143,
+      "recall": 0.41025641025641024
+    },
+    "teeth_eight": {
+      "TP": 25,
+      "FP": 4,
+      "TN": 25,
+      "FN": 56,
+      "precision": 0.8620689655172413,
+      "recall": 0.30864197530864196
+    },
+    "teeth_nine": {
+      "TP": 78,
+      "FP": 2,
+      "TN": 1,
+      "FN": 29,
+      "precision": 0.975,
+      "recall": 0.7289719626168224
+    },
+    "teeth_ten": {
+      "TP": 88,
+      "FP": 2,
+      "TN": 0,
+      "FN": 20,
+      "precision": 0.9777777777777777,
+      "recall": 0.8148148148148148
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "120-杨千艺 2024-3-1全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "120-杨千艺 2024-3-1全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "18-任梓逸 2024-1-4全麻_upper_original",
+      "ground_truth": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "18-任梓逸 2024-1-4全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "160-张一辰 2023-6-13全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\"]"
+    },
+    {
+      "id": "160-张一辰 2023-6-13全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "52-万梓萌 2024-10-18全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "52-万梓萌 2024-10-18全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "164-张艺凡 2024-11-4全麻（缺2）_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "164-张艺凡 2024-11-4全麻（缺2）_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_eight\"]"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_ten\"]"
+    },
+    {
+      "id": "62-王佳宇 2024-5-30全麻（缺2）_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "62-王佳宇 2024-5-30全麻（缺2）_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "84-王泽一 2024-12-10全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "84-王泽一 2024-12-10全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "132-姚芊彤 2024-11-8全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "132-姚芊彤 2024-11-8全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\"]"
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "322-孔德翌 2024-11-27全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "322-孔德翌 2024-11-27全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "14-任维祯 2024-4-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "14-任维祯 2024-4-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "202-周书安-2019-10-9全麻（缺2）_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_ten\"]"
+    },
+    {
+      "id": "202-周书安-2019-10-9全麻（缺2）_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "60-王婳仪 2021-6-10全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_seven\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "60-王婳仪 2021-6-10全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "386-柳汐晗雪 2024-10-31全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "386-柳汐晗雪 2024-10-31全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_upper_original",
+      "ground_truth": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_ten\"]"
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "248-党奕皓 2021-9-16全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "248-党奕皓 2021-9-16全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "363-林霄 2025-1-22全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "363-林霄 2025-1-22全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "146-张翰枭 2024-11-21全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "146-张翰枭 2024-11-21全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "402-马煜惠 2024-10-22全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "402-马煜惠 2024-10-22全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "31-苏屹辰 2025-2-20全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_seven\"]"
+    },
+    {
+      "id": "31-苏屹辰 2025-2-20全麻_lower_original",
+      "ground_truth": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "266-付文轩 2023-1-31全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "266-付文轩 2023-1-31全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "49-田兆桐 2022-2-15全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "49-田兆桐 2022-2-15全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "357-梁恒硕 2022-5-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "357-梁恒硕 2022-5-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "29-宋奕杉 2021-6-9全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "29-宋奕杉 2021-6-9全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "364-刘秉华 2024-3-29全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "364-刘秉华 2024-3-29全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "97-温皓宸 2022-4-12全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_six\"]"
+    },
+    {
+      "id": "97-温皓宸 2022-4-12全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_four\", \"teeth_five\", \"teeth_seven\"]"
+    },
+    {
+      "id": "359-梁怿晗 2022-6-10全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "359-梁怿晗 2022-6-10全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "431-崔一诺-2025-4-8全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "431-崔一诺-2025-4-8全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "Please note that the provided image is an intraoral photograph, not an X-ray image. As a dentist examining this lower jaw photograph, I will identify the healthy teeth as requested.\n\nHere is the assessment:\n*   **teeth_one:** Shows signs of occlusal decay (dark staining/cavitation).\n*   **teeth_two:** Appears healthy and normal.\n*   **teeth_three:** Appears healthy and normal.\n*   **teeth_four:** Appears healthy and normal.\n*   **teeth_five:** Appears healthy and normal.\n*   **teeth_six:** Appears healthy and normal.\n*   **teeth_seven:** Appears healthy and normal.\n*   **teeth_eight:** Appears healthy and normal.\n*   **teeth_nine:** Shows clear signs of occlusal decay (dark staining/cavitation).\n*   **teeth_ten:** Shows clear signs of occlusal decay (dark staining/cavitation).\n\n[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false,
+        true,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_four\", \"teeth_seven\", \"teeth_ten\"]"
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_ten\"]"
+    },
+    {
+      "id": "330-李佳臻 2021-8-27全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "330-李佳臻 2021-8-27全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "193-周雯熙 2022-5-16全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "193-周雯熙 2022-5-16全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "251-董翎烁 2024-12-27全麻（缺2）_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_ten\"]"
+    },
+    {
+      "id": "251-董翎烁 2024-12-27全麻（缺2）_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "281-郭涵宇 2024-2-1全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "281-郭涵宇 2024-2-1全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_ten\"]"
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]"
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_upper_original",
+      "ground_truth": [
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "409-莫煜桐 2022-2-22全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "409-莫煜桐 2022-2-22全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "258-杜乐成 2022-9-23全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_eight\"]"
+    },
+    {
+      "id": "258-杜乐成 2022-9-23全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[]"
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_eight\"]"
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "413-聂祺林 2025-2-25全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "413-聂祺林 2025-2-25全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\"]"
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "387-龙姝彤 2024-10-29全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        true
+      ],
+      "raw_response": "[\"teeth_two\", \"teeth_three\", \"teeth_eight\", \"teeth_nine\"]"
+    },
+    {
+      "id": "387-龙姝彤 2024-10-29全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "raw_response": "Here is the assessment of the teeth positions from left to right:\n\n1.  **teeth_one**: This is the posterior molar on the patient's right side. It has a large, light-colored restoration (filling) that appears intact and healthy.\n2.  **teeth_two**: This is the molar anterior to teeth_one. It also has a large, light-colored restoration (filling) that appears intact and healthy.\n3.  **teeth_three**: This is the premolar anterior to teeth_two. It appears natural, with no visible decay or large restorations, and looks healthy.\n4.  **teeth_four**: This is the premolar anterior to teeth_three. It appears natural and healthy.\n5.  **teeth_five**: This is the canine (cuspid) on the patient's right side. It appears natural and healthy.\n6.  **teeth_six**: This is the lateral incisor on the patient's right side. It appears natural and healthy.\n7.  **teeth_seven**: This is the central incisor on the patient's right side. It appears natural and healthy.\n8.  **teeth_eight**: This is the central incisor on the patient's left side. It appears natural and healthy.\n9.  **teeth_nine**: This is the lateral incisor on the patient's left side. It appears natural and healthy.\n10. **teeth_ten**: This is the canine on the patient's left side. This tooth shows some dark discoloration and staining on its distal and occlusal surfaces. While this might be suspicious for incipient decay, it is not a clear, definitive cavity from this image. Following the instruction \"When in doubt, label as healthy,\" this tooth will be labeled as healthy. (Note: The molar immediately posterior to this tooth is severely decayed, but it falls outside of the 10 numbered positions requested).\n\nBased on this assessment, all 10 specified teeth positions are considered healthy or are labeled as healthy due to the \"when in doubt\" rule.\n\n```python\n[\"teeth_one\", \"teeth_two\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_nine\", \"teeth_ten\"]\n```"
+    },
+    {
+      "id": "189-周皓宸 2025-1-21全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_five\"]"
+    },
+    {
+      "id": "189-周皓宸 2025-1-21全麻_lower_original",
+      "ground_truth": [
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\"]"
+    },
+    {
+      "id": "439-李柏真-2025-4-3全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "439-李柏真-2025-4-3全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "raw_response": "[\"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\"]"
+    },
+    {
+      "id": "185-赵云开 2022-6-30全麻_upper_original",
+      "ground_truth": [
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_eight\", \"teeth_ten\"]"
+    },
+    {
+      "id": "185-赵云开 2022-6-30全麻_lower_original",
+      "ground_truth": [
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true
+      ],
+      "prediction": [
+        false,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false
+      ],
+      "raw_response": "[\"teeth_one\", \"teeth_three\", \"teeth_four\", \"teeth_five\", \"teeth_six\", \"teeth_seven\", \"teeth_eight\", \"teeth_ten\"]"
+    }
+  ]
+}

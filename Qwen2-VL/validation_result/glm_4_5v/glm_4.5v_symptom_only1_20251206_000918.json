@@ -1,0 +1,1511 @@
+{
+  "summary": {
+    "model": "glm-4.5v",
+    "dataset": "val_symptom_only1",
+    "data_size": 77,
+    "overall_precision": 0.7415730337078652,
+    "overall_recall": 0.11702127659574468,
+    "overall_f1": 0.20214395099540583,
+    "overall_tp": 66,
+    "overall_fp": 23,
+    "overall_tn": 183,
+    "overall_fn": 498,
+    "per_symptom_overall_precision": 0.3793103448275862,
+    "per_symptom_overall_recall": 0.11702127659574468,
+    "per_symptom_overall_f1": 0.17886178861788618,
+    "per_symptom_total_tp": 66,
+    "per_symptom_total_fp": 108,
+    "per_symptom_total_tn": 4718,
+    "per_symptom_total_fn": 498
+  },
+  "symptom_percentages": {
+    "train": {
+      "": {
+        "count": 862,
+        "percentage": 6.258167562073472,
+        "total_teeth_with_symptoms": 13774
+      },
+      "慢性牙髓炎": {
+        "count": 728,
+        "percentage": 5.28532016843328,
+        "total_teeth_with_symptoms": 13774
+      },
+      "根尖周炎": {
+        "count": 1382,
+        "percentage": 10.033396253811528,
+        "total_teeth_with_symptoms": 13774
+      },
+      "残根": {
+        "count": 804,
+        "percentage": 5.83708436184115,
+        "total_teeth_with_symptoms": 13774
+      },
+      "深龋": {
+        "count": 8198,
+        "percentage": 59.51793233628575,
+        "total_teeth_with_symptoms": 13774
+      },
+      "深窝沟": {
+        "count": 552,
+        "percentage": 4.007550457383476,
+        "total_teeth_with_symptoms": 13774
+      },
+      "牙髓炎": {
+        "count": 1248,
+        "percentage": 9.060548860171338,
+        "total_teeth_with_symptoms": 13774
+      }
+    },
+    "val": {
+      "": {
+        "count": 43,
+        "percentage": 5.3086419753086425,
+        "total_teeth_with_symptoms": 810
+      },
+      "慢性牙髓炎": {
+        "count": 21,
+        "percentage": 2.5925925925925926,
+        "total_teeth_with_symptoms": 810
+      },
+      "根尖周炎": {
+        "count": 102,
+        "percentage": 12.592592592592592,
+        "total_teeth_with_symptoms": 810
+      },
+      "残根": {
+        "count": 80,
+        "percentage": 9.876543209876543,
+        "total_teeth_with_symptoms": 810
+      },
+      "深龋": {
+        "count": 463,
+        "percentage": 57.160493827160494,
+        "total_teeth_with_symptoms": 810
+      },
+      "深窝沟": {
+        "count": 38,
+        "percentage": 4.691358024691358,
+        "total_teeth_with_symptoms": 810
+      },
+      "牙髓炎": {
+        "count": 63,
+        "percentage": 7.777777777777778,
+        "total_teeth_with_symptoms": 810
+      }
+    }
+  },
+  "per_symptom_metrics": {
+    "": {
+      "TP": 0,
+      "FP": 9,
+      "TN": 722,
+      "FN": 39,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "慢性牙髓炎": {
+      "TP": 0,
+      "FP": 1,
+      "TN": 757,
+      "FN": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "根尖周炎": {
+      "TP": 0,
+      "FP": 0,
+      "TN": 697,
+      "FN": 73,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "残根": {
+      "TP": 3,
+      "FP": 1,
+      "TN": 711,
+      "FN": 55,
+      "precision": 0.75,
+      "recall": 0.05172413793103448,
+      "f1": 0.0967741935483871
+    },
+    "深龋": {
+      "TP": 63,
+      "FP": 88,
+      "TN": 379,
+      "FN": 240,
+      "precision": 0.41721854304635764,
+      "recall": 0.2079207920792079,
+      "f1": 0.2775330396475771
+    },
+    "深窝沟": {
+      "TP": 0,
+      "FP": 2,
+      "TN": 731,
+      "FN": 37,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "牙髓炎": {
+      "TP": 0,
+      "FP": 7,
+      "TN": 721,
+      "FN": 42,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "432-徐弈博-2024-01-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "牙髓炎",
+        "teeth_five": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_six": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_six\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "432-徐弈博-2024-01-12全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_five": ""
+      },
+      "prediction": {
+        "teeth_one": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_nine": "深窝沟",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "265-冯昱人 2024-11-12全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "深窝沟",
+        "teeth_three": "深窝沟",
+        "teeth_four": "深窝沟",
+        "teeth_five": "深窝沟",
+        "teeth_six": "深窝沟",
+        "teeth_seven": "深窝沟",
+        "teeth_eight": "深窝沟",
+        "teeth_nine": "深窝沟",
+        "teeth_ten": "深窝沟"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "残根",
+        "teeth_two": "残根",
+        "teeth_three": "残根",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "残根",
+        "teeth_nine": "残根",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "牙髓炎",
+        "teeth_six": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"牙髓炎\", \"teeth_six\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "208-白米栖-2024-11-28全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "120-杨千艺 2024-3-1全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "牙髓炎",
+        "teeth_four": "深龋",
+        "teeth_six": "残根",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_six": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_six\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "18-任梓逸 2024-1-4全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "牙髓炎",
+        "teeth_nine": "牙髓炎",
+        "teeth_ten": "牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "52-万梓萌 2024-10-18全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "牙髓炎"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\"}<|end_of_box|>"
+    },
+    {
+      "id": "52-万梓萌 2024-10-18全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "164-张艺凡 2024-11-4全麻（缺2）_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "164-张艺凡 2024-11-4全麻（缺2）_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_seven": "",
+        "teeth_eight": "",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_upper_original",
+      "ground_truth": {
+        "teeth_two": "残根",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "残根"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_four": "牙髓炎"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_four\": \"牙髓炎\"}<|end_of_box|>"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "深龋",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "深龋",
+        "teeth_nine": "残根",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_seven": "残根"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_seven\": \"残根\"}<|end_of_box|>"
+    },
+    {
+      "id": "62-王佳宇 2024-5-30全麻（缺2）_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_seven": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_seven\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "62-王佳宇 2024-5-30全麻（缺2）_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "84-王泽一 2024-12-10全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "慢性牙髓炎",
+        "teeth_two": "慢性牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "慢性牙髓炎",
+        "teeth_ten": "慢性牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "132-姚芊彤 2024-11-8全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_five": "",
+        "teeth_six": "",
+        "teeth_seven": "",
+        "teeth_eight": ""
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_six": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "132-姚芊彤 2024-11-8全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_three": "根尖周炎",
+        "teeth_four": "",
+        "teeth_five": "",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "",
+        "teeth_eight": "",
+        "teeth_nine": "",
+        "teeth_ten": ""
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "根尖周炎",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_five": "根尖周炎",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "322-孔德翌 2024-11-27全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "慢性牙髓炎",
+        "teeth_five": "慢性牙髓炎",
+        "teeth_six": "慢性牙髓炎",
+        "teeth_seven": "慢性牙髓炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "14-任维祯 2024-4-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_four": "牙髓炎",
+        "teeth_five": "牙髓炎",
+        "teeth_six": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "牙髓炎",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "14-任维祯 2024-4-12全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "202-周书安-2019-10-9全麻（缺2）_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "202-周书安-2019-10-9全麻（缺2）_lower_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "深窝沟",
+        "teeth_five": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "60-王婳仪 2021-6-10全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_seven": "牙髓炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "60-王婳仪 2021-6-10全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "牙髓炎",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "66-王静怡 2022-5-24全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_upper_original",
+      "ground_truth": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_eight": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_eight\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "根尖周炎",
+        "teeth_four": "根尖周炎",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "根尖周炎",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "363-林霄 2025-1-22全麻_lower_original",
+      "ground_truth": {
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "171-张子优 2022-5-24全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_six": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_six\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "146-张翰枭 2024-11-21全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "慢性牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "402-马煜惠 2024-10-22全麻_upper_original",
+      "ground_truth": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "402-马煜惠 2024-10-22全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "残根",
+        "teeth_two": "",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_five": "",
+        "teeth_six": "",
+        "teeth_seven": "",
+        "teeth_eight": "",
+        "teeth_nine": "",
+        "teeth_ten": "残根"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "31-苏屹辰 2025-2-20全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "根尖周炎",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_four": "牙髓炎",
+        "teeth_six": "深龋",
+        "teeth_eight": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_four\": \"牙髓炎\", \"teeth_six\": \"深龋\", \"teeth_eight\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "31-苏屹辰 2025-2-20全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "牙髓炎",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "残根"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_four": "牙髓炎",
+        "teeth_seven": "残根"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_four\": \"牙髓炎\", \"teeth_seven\": \"残根\"}<|end_of_box|>"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "残根",
+        "teeth_two": "残根",
+        "teeth_three": "残根",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "残根",
+        "teeth_nine": "残根",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "",
+        "teeth_three": "",
+        "teeth_four": "",
+        "teeth_five": "",
+        "teeth_six": "",
+        "teeth_seven": "",
+        "teeth_eight": "",
+        "teeth_nine": "",
+        "teeth_ten": ""
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"\", \"teeth_three\": \"\", \"teeth_four\": \"\", \"teeth_five\": \"\", \"teeth_six\": \"\", \"teeth_seven\": \"\", \"teeth_eight\": \"\", \"teeth_nine\": \"\", \"teeth_ten\": \"\"}<|end_of_box|>"
+    },
+    {
+      "id": "357-梁恒硕 2022-5-12全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "364-刘秉华 2024-3-29全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "残根",
+        "teeth_three": "残根",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "残根",
+        "teeth_nine": "残根",
+        "teeth_ten": "残根"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "残根"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"残根\"}<|end_of_box|>"
+    },
+    {
+      "id": "359-梁怿晗 2022-6-10全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "根尖周炎",
+        "teeth_four": "根尖周炎",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "根尖周炎",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "359-梁怿晗 2022-6-10全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "深窝沟",
+        "teeth_three": "深窝沟",
+        "teeth_four": "深窝沟",
+        "teeth_five": "深窝沟",
+        "teeth_six": "深窝沟",
+        "teeth_seven": "深窝沟",
+        "teeth_eight": "深窝沟",
+        "teeth_nine": "深窝沟",
+        "teeth_ten": "深窝沟"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "431-崔一诺-2025-4-8全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "残根",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "431-崔一诺-2025-4-8全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "根尖周炎",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "深窝沟",
+        "teeth_three": "深窝沟",
+        "teeth_four": "深窝沟",
+        "teeth_five": "深窝沟",
+        "teeth_six": "深窝沟",
+        "teeth_seven": "深窝沟",
+        "teeth_eight": "深窝沟",
+        "teeth_nine": "深窝沟"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "330-李佳臻 2021-8-27全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_three": "牙髓炎"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\"}<|end_of_box|>"
+    },
+    {
+      "id": "330-李佳臻 2021-8-27全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "251-董翎烁 2024-12-27全麻（缺2）_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "281-郭涵宇 2024-2-1全麻_lower_original",
+      "ground_truth": {
+        "teeth_two": "牙髓炎",
+        "teeth_nine": "牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "牙髓炎",
+        "teeth_six": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "牙髓炎",
+        "teeth_four": "牙髓炎",
+        "teeth_five": "牙髓炎",
+        "teeth_six": "牙髓炎",
+        "teeth_seven": "牙髓炎",
+        "teeth_eight": "牙髓炎",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "残根"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"残根\"}<|end_of_box|>"
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "牙髓炎"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"牙髓炎\"}<|end_of_box|>"
+    },
+    {
+      "id": "103-喜欢 2024-11-14全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "残根",
+        "teeth_four": "残根",
+        "teeth_five": "残根",
+        "teeth_six": "残根",
+        "teeth_seven": "残根",
+        "teeth_eight": "残根",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "残根"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "409-莫煜桐 2022-2-22全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "258-杜乐成 2022-9-23全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_four": "深龋",
+        "teeth_seven": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "258-杜乐成 2022-9-23全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "牙髓炎",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_seven": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_seven\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "292-何婉然 2024-5-31全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深窝沟"
+      },
+      "prediction": {},
+      "raw_response": "\n<|begin_of_box|>{}<|end_of_box|>"
+    },
+    {
+      "id": "413-聂祺林 2025-2-25全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_eight": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_upper_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_three": "深龋",
+        "teeth_four": "根尖周炎",
+        "teeth_five": "深龋",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_four": "慢性牙髓炎"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_four\": \"慢性牙髓炎\"}<|end_of_box|>"
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_three": "根尖周炎",
+        "teeth_four": "根尖周炎",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "根尖周炎",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "根尖周炎",
+        "teeth_nine": "慢性牙髓炎",
+        "teeth_ten": "慢性牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "387-龙姝彤 2024-10-29全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "根尖周炎",
+        "teeth_two": "根尖周炎",
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "深龋",
+        "teeth_six": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "189-周皓宸 2025-1-21全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_ten": "慢性牙髓炎"
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_ten": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_ten\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "439-李柏真-2025-4-3全麻_upper_original",
+      "ground_truth": {
+        "teeth_three": "深龋",
+        "teeth_four": "深龋",
+        "teeth_five": "根尖周炎",
+        "teeth_six": "深龋",
+        "teeth_seven": "根尖周炎",
+        "teeth_eight": "深龋",
+        "teeth_nine": "根尖周炎",
+        "teeth_ten": "根尖周炎"
+      },
+      "prediction": {
+        "teeth_three": "深龋",
+        "teeth_seven": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_three\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "439-李柏真-2025-4-3全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "",
+        "teeth_two": "",
+        "teeth_nine": "",
+        "teeth_ten": ""
+      },
+      "prediction": {
+        "teeth_one": "深龋",
+        "teeth_nine": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_one\": \"深龋\", \"teeth_nine\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "185-赵云开 2022-6-30全麻_upper_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "牙髓炎",
+        "teeth_three": "深龋",
+        "teeth_eight": "深龋",
+        "teeth_nine": "牙髓炎",
+        "teeth_ten": "深窝沟"
+      },
+      "prediction": {
+        "teeth_two": "深龋",
+        "teeth_four": "深龋"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\"}<|end_of_box|>"
+    },
+    {
+      "id": "185-赵云开 2022-6-30全麻_lower_original",
+      "ground_truth": {
+        "teeth_one": "深窝沟",
+        "teeth_two": "深龋",
+        "teeth_nine": "深龋",
+        "teeth_ten": "深窝沟"
+      },
+      "prediction": {
+        "teeth_two": "深窝沟",
+        "teeth_nine": "深窝沟"
+      },
+      "raw_response": "\n<|begin_of_box|>{\"teeth_two\": \"深窝沟\", \"teeth_nine\": \"深窝沟\"}<|end_of_box|>"
+    }
+  ]
+}

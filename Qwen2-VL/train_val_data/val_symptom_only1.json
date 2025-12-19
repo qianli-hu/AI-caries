@@ -1,0 +1,1762 @@
+[
+  {
+    "id": "432-徐弈博-2024-01-12全麻_upper_original",
+    "image": [
+      "600400_version0/432-徐弈博-2024-01-12全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"牙髓炎\", \"teeth_five\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "432-徐弈博-2024-01-12全麻_lower_original",
+    "image": [
+      "600400_version0/432-徐弈博-2024-01-12全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_three\": \"\", \"teeth_four\": \"\", \"teeth_five\": \"\"}"
+      }
+    ]
+  },
+  {
+    "id": "265-冯昱人 2024-11-12全麻_upper_original",
+    "image": [
+      "600400_version0/265-冯昱人 2024-11-12全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_nine\": \"深窝沟\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "265-冯昱人 2024-11-12全麻_lower_original",
+    "image": [
+      "600400_version0/265-冯昱人 2024-11-12全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"深窝沟\", \"teeth_three\": \"深窝沟\", \"teeth_four\": \"深窝沟\", \"teeth_five\": \"深窝沟\", \"teeth_six\": \"深窝沟\", \"teeth_seven\": \"深窝沟\", \"teeth_eight\": \"深窝沟\", \"teeth_nine\": \"深窝沟\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "208-白米栖-2024-11-28全麻_upper_original",
+    "image": [
+      "600400_version0/208-白米栖-2024-11-28全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"残根\", \"teeth_two\": \"残根\", \"teeth_three\": \"残根\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"残根\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "208-白米栖-2024-11-28全麻_lower_original",
+    "image": [
+      "600400_version0/208-白米栖-2024-11-28全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "120-杨千艺 2024-3-1全麻_upper_original",
+    "image": [
+      "600400_version0/120-杨千艺 2024-3-1全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_four\": \"深龋\", \"teeth_six\": \"残根\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "120-杨千艺 2024-3-1全麻_lower_original",
+    "image": [
+      "600400_version0/120-杨千艺 2024-3-1全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"牙髓炎\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "18-任梓逸 2024-1-4全麻_upper_original",
+    "image": [
+      "600400_version0/18-任梓逸 2024-1-4全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "18-任梓逸 2024-1-4全麻_lower_original",
+    "image": [
+      "600400_version0/18-任梓逸 2024-1-4全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"牙髓炎\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "160-张一辰 2023-6-13全麻_upper_original",
+    "image": [
+      "600400_version0/160-张一辰 2023-6-13全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "160-张一辰 2023-6-13全麻_lower_original",
+    "image": [
+      "600400_version0/160-张一辰 2023-6-13全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "52-万梓萌 2024-10-18全麻_upper_original",
+    "image": [
+      "600400_version0/52-万梓萌 2024-10-18全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "52-万梓萌 2024-10-18全麻_lower_original",
+    "image": [
+      "600400_version0/52-万梓萌 2024-10-18全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "164-张艺凡 2024-11-4全麻（缺2）_upper_original",
+    "image": [
+      "600400_version0/164-张艺凡 2024-11-4全麻（缺2）/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "164-张艺凡 2024-11-4全麻（缺2）_lower_original",
+    "image": [
+      "600400_version0/164-张艺凡 2024-11-4全麻（缺2）/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"\", \"teeth_three\": \"\", \"teeth_four\": \"\", \"teeth_seven\": \"\", \"teeth_eight\": \"\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "343-李忻晔 2023-2-9全麻_upper_original",
+    "image": [
+      "600400_version0/343-李忻晔 2023-2-9全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"残根\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"残根\"}"
+      }
+    ]
+  },
+  {
+    "id": "343-李忻晔 2023-2-9全麻_lower_original",
+    "image": [
+      "600400_version0/343-李忻晔 2023-2-9全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "406-孟辛 2024-6-28全麻_upper_original",
+    "image": [
+      "600400_version0/406-孟辛 2024-6-28全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "406-孟辛 2024-6-28全麻_lower_original",
+    "image": [
+      "600400_version0/406-孟辛 2024-6-28全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"残根\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "62-王佳宇 2024-5-30全麻（缺2）_upper_original",
+    "image": [
+      "600400_version0/62-王佳宇 2024-5-30全麻（缺2）/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "62-王佳宇 2024-5-30全麻（缺2）_lower_original",
+    "image": [
+      "600400_version0/62-王佳宇 2024-5-30全麻（缺2）/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "84-王泽一 2024-12-10全麻_upper_original",
+    "image": [
+      "600400_version0/84-王泽一 2024-12-10全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"慢性牙髓炎\", \"teeth_two\": \"慢性牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"慢性牙髓炎\", \"teeth_ten\": \"慢性牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "84-王泽一 2024-12-10全麻_lower_original",
+    "image": [
+      "600400_version0/84-王泽一 2024-12-10全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "132-姚芊彤 2024-11-8全麻_upper_original",
+    "image": [
+      "600400_version0/132-姚芊彤 2024-11-8全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_five\": \"\", \"teeth_six\": \"\", \"teeth_seven\": \"\", \"teeth_eight\": \"\"}"
+      }
+    ]
+  },
+  {
+    "id": "132-姚芊彤 2024-11-8全麻_lower_original",
+    "image": [
+      "600400_version0/132-姚芊彤 2024-11-8全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_three\": \"根尖周炎\", \"teeth_four\": \"\", \"teeth_five\": \"\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"\", \"teeth_eight\": \"\", \"teeth_nine\": \"\", \"teeth_ten\": \"\"}"
+      }
+    ]
+  },
+  {
+    "id": "122-杨翔宇 2024-10-29全麻_upper_original",
+    "image": [
+      "600400_version0/122-杨翔宇 2024-10-29全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "122-杨翔宇 2024-10-29全麻_lower_original",
+    "image": [
+      "600400_version0/122-杨翔宇 2024-10-29全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "322-孔德翌 2024-11-27全麻_upper_original",
+    "image": [
+      "600400_version0/322-孔德翌 2024-11-27全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"慢性牙髓炎\", \"teeth_five\": \"慢性牙髓炎\", \"teeth_six\": \"慢性牙髓炎\", \"teeth_seven\": \"慢性牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "322-孔德翌 2024-11-27全麻_lower_original",
+    "image": [
+      "600400_version0/322-孔德翌 2024-11-27全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "14-任维祯 2024-4-12全麻_upper_original",
+    "image": [
+      "600400_version0/14-任维祯 2024-4-12全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"牙髓炎\", \"teeth_five\": \"牙髓炎\", \"teeth_six\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "14-任维祯 2024-4-12全麻_lower_original",
+    "image": [
+      "600400_version0/14-任维祯 2024-4-12全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "202-周书安-2019-10-9全麻（缺2）_upper_original",
+    "image": [
+      "600400_version0/202-周书安-2019-10-9全麻（缺2）/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "202-周书安-2019-10-9全麻（缺2）_lower_original",
+    "image": [
+      "600400_version0/202-周书安-2019-10-9全麻（缺2）/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"深窝沟\", \"teeth_five\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "60-王婳仪 2021-6-10全麻_upper_original",
+    "image": [
+      "600400_version0/60-王婳仪 2021-6-10全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "60-王婳仪 2021-6-10全麻_lower_original",
+    "image": [
+      "600400_version0/60-王婳仪 2021-6-10全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "66-王静怡 2022-5-24全麻_upper_original",
+    "image": [
+      "600400_version0/66-王静怡 2022-5-24全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "66-王静怡 2022-5-24全麻_lower_original",
+    "image": [
+      "600400_version0/66-王静怡 2022-5-24全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "386-柳汐晗雪 2024-10-31全麻_upper_original",
+    "image": [
+      "600400_version0/386-柳汐晗雪 2024-10-31全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"慢性牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "386-柳汐晗雪 2024-10-31全麻_lower_original",
+    "image": [
+      "600400_version0/386-柳汐晗雪 2024-10-31全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"慢性牙髓炎\", \"teeth_two\": \"慢性牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"慢性牙髓炎\", \"teeth_ten\": \"慢性牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "277-苟翌航 2024-8-6全麻_upper_original",
+    "image": [
+      "600400_version0/277-苟翌航 2024-8-6全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "277-苟翌航 2024-8-6全麻_lower_original",
+    "image": [
+      "600400_version0/277-苟翌航 2024-8-6全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"根尖周炎\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"根尖周炎\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "248-党奕皓 2021-9-16全麻_upper_original",
+    "image": [
+      "600400_version0/248-党奕皓 2021-9-16全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "248-党奕皓 2021-9-16全麻_lower_original",
+    "image": [
+      "600400_version0/248-党奕皓 2021-9-16全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "363-林霄 2025-1-22全麻_upper_original",
+    "image": [
+      "600400_version0/363-林霄 2025-1-22全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "363-林霄 2025-1-22全麻_lower_original",
+    "image": [
+      "600400_version0/363-林霄 2025-1-22全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "171-张子优 2022-5-24全麻_upper_original",
+    "image": [
+      "600400_version0/171-张子优 2022-5-24全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "171-张子优 2022-5-24全麻_lower_original",
+    "image": [
+      "600400_version0/171-张子优 2022-5-24全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "58-王皓宸 2024-11-14全麻_upper_original",
+    "image": [
+      "600400_version0/58-王皓宸 2024-11-14全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "58-王皓宸 2024-11-14全麻_lower_original",
+    "image": [
+      "600400_version0/58-王皓宸 2024-11-14全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "146-张翰枭 2024-11-21全麻_upper_original",
+    "image": [
+      "600400_version0/146-张翰枭 2024-11-21全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"慢性牙髓炎\", \"teeth_six\": \"慢性牙髓炎\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "146-张翰枭 2024-11-21全麻_lower_original",
+    "image": [
+      "600400_version0/146-张翰枭 2024-11-21全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"慢性牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "402-马煜惠 2024-10-22全麻_upper_original",
+    "image": [
+      "600400_version0/402-马煜惠 2024-10-22全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "402-马煜惠 2024-10-22全麻_lower_original",
+    "image": [
+      "600400_version0/402-马煜惠 2024-10-22全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"残根\", \"teeth_two\": \"\", \"teeth_three\": \"\", \"teeth_four\": \"\", \"teeth_five\": \"\", \"teeth_six\": \"\", \"teeth_seven\": \"\", \"teeth_eight\": \"\", \"teeth_nine\": \"\", \"teeth_ten\": \"残根\"}"
+      }
+    ]
+  },
+  {
+    "id": "31-苏屹辰 2025-2-20全麻_upper_original",
+    "image": [
+      "600400_version0/31-苏屹辰 2025-2-20全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "31-苏屹辰 2025-2-20全麻_lower_original",
+    "image": [
+      "600400_version0/31-苏屹辰 2025-2-20全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "299-胡伊静 2024-9-3全麻_upper_original",
+    "image": [
+      "600400_version0/299-胡伊静 2024-9-3全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"牙髓炎\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"残根\"}"
+      }
+    ]
+  },
+  {
+    "id": "299-胡伊静 2024-9-3全麻_lower_original",
+    "image": [
+      "600400_version0/299-胡伊静 2024-9-3全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"残根\", \"teeth_two\": \"残根\", \"teeth_three\": \"残根\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"残根\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "266-付文轩 2023-1-31全麻_upper_original",
+    "image": [
+      "600400_version0/266-付文轩 2023-1-31全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "266-付文轩 2023-1-31全麻_lower_original",
+    "image": [
+      "600400_version0/266-付文轩 2023-1-31全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"残根\", \"teeth_two\": \"残根\", \"teeth_three\": \"残根\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"残根\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "49-田兆桐 2022-2-15全麻_upper_original",
+    "image": [
+      "600400_version0/49-田兆桐 2022-2-15全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"牙髓炎\", \"teeth_four\": \"深龋\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "49-田兆桐 2022-2-15全麻_lower_original",
+    "image": [
+      "600400_version0/49-田兆桐 2022-2-15全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"牙髓炎\", \"teeth_five\": \"牙髓炎\", \"teeth_six\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "357-梁恒硕 2022-5-12全麻_upper_original",
+    "image": [
+      "600400_version0/357-梁恒硕 2022-5-12全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "357-梁恒硕 2022-5-12全麻_lower_original",
+    "image": [
+      "600400_version0/357-梁恒硕 2022-5-12全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "29-宋奕杉 2021-6-9全麻_upper_original",
+    "image": [
+      "600400_version0/29-宋奕杉 2021-6-9全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "29-宋奕杉 2021-6-9全麻_lower_original",
+    "image": [
+      "600400_version0/29-宋奕杉 2021-6-9全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_nine\": \"\", \"teeth_ten\": \"\"}"
+      }
+    ]
+  },
+  {
+    "id": "364-刘秉华 2024-3-29全麻_upper_original",
+    "image": [
+      "600400_version0/364-刘秉华 2024-3-29全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "364-刘秉华 2024-3-29全麻_lower_original",
+    "image": [
+      "600400_version0/364-刘秉华 2024-3-29全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"残根\", \"teeth_three\": \"残根\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"残根\", \"teeth_ten\": \"残根\"}"
+      }
+    ]
+  },
+  {
+    "id": "97-温皓宸 2022-4-12全麻_upper_original",
+    "image": [
+      "600400_version0/97-温皓宸 2022-4-12全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"残根\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "97-温皓宸 2022-4-12全麻_lower_original",
+    "image": [
+      "600400_version0/97-温皓宸 2022-4-12全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "359-梁怿晗 2022-6-10全麻_upper_original",
+    "image": [
+      "600400_version0/359-梁怿晗 2022-6-10全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"根尖周炎\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"根尖周炎\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "359-梁怿晗 2022-6-10全麻_lower_original",
+    "image": [
+      "600400_version0/359-梁怿晗 2022-6-10全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"深窝沟\", \"teeth_three\": \"深窝沟\", \"teeth_four\": \"深窝沟\", \"teeth_five\": \"深窝沟\", \"teeth_six\": \"深窝沟\", \"teeth_seven\": \"深窝沟\", \"teeth_eight\": \"深窝沟\", \"teeth_nine\": \"深窝沟\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "431-崔一诺-2025-4-8全麻_upper_original",
+    "image": [
+      "600400_version0/431-崔一诺-2025-4-8全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"残根\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "431-崔一诺-2025-4-8全麻_lower_original",
+    "image": [
+      "600400_version0/431-崔一诺-2025-4-8全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"根尖周炎\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "40-孙煊策 2024-1-25全麻_upper_original",
+    "image": [
+      "600400_version0/40-孙煊策 2024-1-25全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "40-孙煊策 2024-1-25全麻_lower_original",
+    "image": [
+      "600400_version0/40-孙煊策 2024-1-25全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"深窝沟\", \"teeth_three\": \"深窝沟\", \"teeth_four\": \"深窝沟\", \"teeth_five\": \"深窝沟\", \"teeth_six\": \"深窝沟\", \"teeth_seven\": \"深窝沟\", \"teeth_eight\": \"深窝沟\", \"teeth_nine\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "330-李佳臻 2021-8-27全麻_upper_original",
+    "image": [
+      "600400_version0/330-李佳臻 2021-8-27全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "330-李佳臻 2021-8-27全麻_lower_original",
+    "image": [
+      "600400_version0/330-李佳臻 2021-8-27全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "193-周雯熙 2022-5-16全麻_upper_original",
+    "image": [
+      "600400_version0/193-周雯熙 2022-5-16全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"根尖周炎\", \"teeth_six\": \"残根\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "193-周雯熙 2022-5-16全麻_lower_original",
+    "image": [
+      "600400_version0/193-周雯熙 2022-5-16全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"残根\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "251-董翎烁 2024-12-27全麻（缺2）_upper_original",
+    "image": [
+      "600400_version0/251-董翎烁 2024-12-27全麻（缺2）/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"根尖周炎\", \"teeth_four\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"根尖周炎\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "251-董翎烁 2024-12-27全麻（缺2）_lower_original",
+    "image": [
+      "600400_version0/251-董翎烁 2024-12-27全麻（缺2）/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "281-郭涵宇 2024-2-1全麻_upper_original",
+    "image": [
+      "600400_version0/281-郭涵宇 2024-2-1全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "281-郭涵宇 2024-2-1全麻_lower_original",
+    "image": [
+      "600400_version0/281-郭涵宇 2024-2-1全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"牙髓炎\", \"teeth_nine\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "112-许琳 2021-6-15全麻_upper_original",
+    "image": [
+      "600400_version0/112-许琳 2021-6-15全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"牙髓炎\", \"teeth_six\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "112-许琳 2021-6-15全麻_lower_original",
+    "image": [
+      "600400_version0/112-许琳 2021-6-15全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_four\": \"牙髓炎\", \"teeth_five\": \"牙髓炎\", \"teeth_six\": \"牙髓炎\", \"teeth_seven\": \"牙髓炎\", \"teeth_eight\": \"牙髓炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "103-喜欢 2024-11-14全麻_upper_original",
+    "image": [
+      "600400_version0/103-喜欢 2024-11-14全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "103-喜欢 2024-11-14全麻_lower_original",
+    "image": [
+      "600400_version0/103-喜欢 2024-11-14全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "76-王一龙 2024-7-19全麻_upper_original",
+    "image": [
+      "600400_version0/76-王一龙 2024-7-19全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "76-王一龙 2024-7-19全麻_lower_original",
+    "image": [
+      "600400_version0/76-王一龙 2024-7-19全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"残根\", \"teeth_four\": \"残根\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"残根\", \"teeth_eight\": \"残根\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"残根\"}"
+      }
+    ]
+  },
+  {
+    "id": "409-莫煜桐 2022-2-22全麻_upper_original",
+    "image": [
+      "600400_version0/409-莫煜桐 2022-2-22全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "409-莫煜桐 2022-2-22全麻_lower_original",
+    "image": [
+      "600400_version0/409-莫煜桐 2022-2-22全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "258-杜乐成 2022-9-23全麻_upper_original",
+    "image": [
+      "600400_version0/258-杜乐成 2022-9-23全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "258-杜乐成 2022-9-23全麻_lower_original",
+    "image": [
+      "600400_version0/258-杜乐成 2022-9-23全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "101-吴奕儒 2024-2-29全麻_upper_original",
+    "image": [
+      "600400_version0/101-吴奕儒 2024-2-29全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"牙髓炎\", \"teeth_eight\": \"牙髓炎\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "101-吴奕儒 2024-2-29全麻_lower_original",
+    "image": [
+      "600400_version0/101-吴奕儒 2024-2-29全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"牙髓炎\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "292-何婉然 2024-5-31全麻_upper_original",
+    "image": [
+      "600400_version0/292-何婉然 2024-5-31全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "292-何婉然 2024-5-31全麻_lower_original",
+    "image": [
+      "600400_version0/292-何婉然 2024-5-31全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "413-聂祺林 2025-2-25全麻_upper_original",
+    "image": [
+      "600400_version0/413-聂祺林 2025-2-25全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "413-聂祺林 2025-2-25全麻_lower_original",
+    "image": [
+      "600400_version0/413-聂祺林 2025-2-25全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "326-雷瑞泽 2024-11-15全麻（缺2）_upper_original",
+    "image": [
+      "600400_version0/326-雷瑞泽 2024-11-15全麻（缺2）/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"深龋\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "326-雷瑞泽 2024-11-15全麻（缺2）_lower_original",
+    "image": [
+      "600400_version0/326-雷瑞泽 2024-11-15全麻（缺2）/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_three\": \"根尖周炎\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"根尖周炎\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"根尖周炎\", \"teeth_nine\": \"慢性牙髓炎\", \"teeth_ten\": \"慢性牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "387-龙姝彤 2024-10-29全麻_upper_original",
+    "image": [
+      "600400_version0/387-龙姝彤 2024-10-29全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"根尖周炎\", \"teeth_five\": \"残根\", \"teeth_six\": \"残根\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "387-龙姝彤 2024-10-29全麻_lower_original",
+    "image": [
+      "600400_version0/387-龙姝彤 2024-10-29全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"根尖周炎\", \"teeth_two\": \"根尖周炎\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "189-周皓宸 2025-1-21全麻_upper_original",
+    "image": [
+      "600400_version0/189-周皓宸 2025-1-21全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"慢性牙髓炎\", \"teeth_two\": \"深龋\", \"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"深龋\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"深龋\", \"teeth_eight\": \"慢性牙髓炎\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深龋\"}"
+      }
+    ]
+  },
+  {
+    "id": "189-周皓宸 2025-1-21全麻_lower_original",
+    "image": [
+      "600400_version0/189-周皓宸 2025-1-21全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_ten\": \"慢性牙髓炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "439-李柏真-2025-4-3全麻_upper_original",
+    "image": [
+      "600400_version0/439-李柏真-2025-4-3全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_three\": \"深龋\", \"teeth_four\": \"深龋\", \"teeth_five\": \"根尖周炎\", \"teeth_six\": \"深龋\", \"teeth_seven\": \"根尖周炎\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"根尖周炎\", \"teeth_ten\": \"根尖周炎\"}"
+      }
+    ]
+  },
+  {
+    "id": "439-李柏真-2025-4-3全麻_lower_original",
+    "image": [
+      "600400_version0/439-李柏真-2025-4-3全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"\", \"teeth_two\": \"\", \"teeth_nine\": \"\", \"teeth_ten\": \"\"}"
+      }
+    ]
+  },
+  {
+    "id": "185-赵云开 2022-6-30全麻_upper_original",
+    "image": [
+      "600400_version0/185-赵云开 2022-6-30全麻/术前上颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's upper jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"牙髓炎\", \"teeth_three\": \"深龋\", \"teeth_eight\": \"深龋\", \"teeth_nine\": \"牙髓炎\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  },
+  {
+    "id": "185-赵云开 2022-6-30全麻_lower_original",
+    "image": [
+      "600400_version0/185-赵云开 2022-6-30全麻/术前下颌.jpg"
+    ],
+    "conversations": [
+      {
+        "from": "human",
+        "value": "<image>\nYou are a dentist examining a child's lower jaw image. Review the teeth from left to right and identify every tooth that shows signs of disease.\n\nYou MUST only use symptoms from this exact list:\n- 慢性牙髓炎\n- 根尖周炎\n- 残根\n- 深窝沟\n- 深龋\n- 牙髓炎\n\nFor each affected tooth, assign the symptom from the list above that best matches the condition. If you are not sure about a tooth's condition or if it does not match any symptom in the list, use an empty string \"\" as the value.\n\nRespond ONLY with a JSON object. The keys must be tooth identifiers (teeth_one through teeth_ten) and the values must be symptoms taken verbatim from the list above, or an empty string \"\" if uncertain. If no teeth appear unhealthy, respond with {}.\n\nExample output:\n{\"teeth_one\": \"深龋\", \"teeth_three\": \"牙髓炎\", \"teeth_five\": \"\"}\n"
+      },
+      {
+        "from": "gpt",
+        "value": "{\"teeth_one\": \"深窝沟\", \"teeth_two\": \"深龋\", \"teeth_nine\": \"深龋\", \"teeth_ten\": \"深窝沟\"}"
+      }
+    ]
+  }
+]

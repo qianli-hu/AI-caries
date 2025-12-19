@@ -1,0 +1,1384 @@
+{
+  "summary": {
+    "dataset": "val6_corrected",
+    "data_size": 67,
+    "overall_precision": 0.737037037037037,
+    "overall_recall": 0.42887931034482757,
+    "total_tp": 199,
+    "total_fp": 71,
+    "total_tn": 135,
+    "total_fn": 265
+  },
+  "per_tooth_metrics": {
+    "left_tooth_A": {
+      "TP": 7,
+      "FP": 18,
+      "TN": 13,
+      "FN": 29,
+      "precision": 0.28,
+      "recall": 0.19444444444444445
+    },
+    "left_tooth_B": {
+      "TP": 5,
+      "FP": 19,
+      "TN": 17,
+      "FN": 26,
+      "precision": 0.20833333333333334,
+      "recall": 0.16129032258064516
+    },
+    "left_tooth_C": {
+      "TP": 14,
+      "FP": 10,
+      "TN": 18,
+      "FN": 25,
+      "precision": 0.5833333333333334,
+      "recall": 0.358974358974359
+    },
+    "left_tooth_D": {
+      "TP": 28,
+      "FP": 0,
+      "TN": 1,
+      "FN": 38,
+      "precision": 1.0,
+      "recall": 0.42424242424242425
+    },
+    "left_tooth_E": {
+      "TP": 20,
+      "FP": 4,
+      "TN": 1,
+      "FN": 42,
+      "precision": 0.8333333333333334,
+      "recall": 0.3225806451612903
+    },
+    "right_tooth_A": {
+      "TP": 21,
+      "FP": 2,
+      "TN": 31,
+      "FN": 13,
+      "precision": 0.9130434782608695,
+      "recall": 0.6176470588235294
+    },
+    "right_tooth_B": {
+      "TP": 21,
+      "FP": 6,
+      "TN": 28,
+      "FN": 12,
+      "precision": 0.7777777777777778,
+      "recall": 0.6363636363636364
+    },
+    "right_tooth_C": {
+      "TP": 14,
+      "FP": 10,
+      "TN": 25,
+      "FN": 18,
+      "precision": 0.5833333333333334,
+      "recall": 0.4375
+    },
+    "right_tooth_D": {
+      "TP": 33,
+      "FP": 1,
+      "TN": 0,
+      "FN": 33,
+      "precision": 0.9705882352941176,
+      "recall": 0.5
+    },
+    "right_tooth_E": {
+      "TP": 36,
+      "FP": 1,
+      "TN": 1,
+      "FN": 29,
+      "precision": 0.972972972972973,
+      "recall": 0.5538461538461539
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "175-赵博远 2024-7-8全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "281-郭涵宇 2024-2-1全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "198-朱欣严 2025-3-21全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "435- 邱梓皓-2025-1-17全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "156-张芯语 2022-6-23全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "218-曹汐睿 2024-11-18全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "298-胡婉萱 2022-9-2全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "207-白昊鑫-2012-7-6全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "270-高栩晨 2025-4-11全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\"}"
+    },
+    {
+      "id": "193-周雯熙 2022-5-16全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "394-吕无忧 2022-11-17全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_teeth_D": "present",
+        "lower_right_teeth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_teeth_D\": \"present\", \"lower_right_teeth_E\": \"present\" }"
+    },
+    {
+      "id": "221-曹艺源 2024-7-12全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "270-高栩晨 2025-4-11全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_teeth_D": "present",
+        "lower_right_teeth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_teeth_D\": \"present\", \"lower_right_teeth_E\": \"present\" }"
+    },
+    {
+      "id": "425-张羽萱-2019-10-12-全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "48-田文昕 2024-2-27全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "251-董翎烁 2024-12-27全麻（缺2）_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_left_tooth_6": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_6": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "85-王致博 2021-5-21全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_D": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_E\": \"present\", \"lower_right_tooth_D\": \"present\" }"
+    },
+    {
+      "id": "22-沈慕凡 2024-12-26全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "337-李培垚 2021-12-14全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_D\": \"present\", \"lower_right_tooth_B\": \"present\" }"
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_D\": \"present\", \"lower_right_tooth_B\": \"present\" }"
+    },
+    {
+      "id": "178-赵浩然 2021-7-23全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "323-库扎德 2024-11-5全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "276-巩军勋 2023-7-25全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "98-文嘉琪 2020-8-18全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "96-魏泽睿 2020-8-11全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "58-王皓宸 2024-11-14全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "299-胡伊静 2024-9-3全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "173-张紫昂 2022-10-28全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "331-李嘉祥 2024-1-19全麻（缺2）_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "107-徐景珩 2024-12-27全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "141-余铖洋 2023-12-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "407-孟子诺 2023-3-9全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "385-刘梓谦 2024-11-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "261-段天羽 2022-4-19全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "138-游鑫岳 2022-8-2全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "373-刘栩琛 2025-1-21全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "343-李忻晔 2023-2-9全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_B": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_D\": \"present\", \"lower_right_tooth_B\": \"present\" }"
+    },
+    {
+      "id": "3-皮宸楠 2021-6-29全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "204-吴沐宸-2019-9-29-全麻（缺1）_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "361-林芮璟 2022-7-5全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "441-甘林夕-2021-3-23全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "287-韩李一佳 2024-2-2全麻（缺2）_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "212-白梓恩 2022-9-9全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "349-李雨铭 2025-3-21全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "107-徐景珩 2024-12-27全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "163-张以栀 2022-2-11全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "40-孙煊策 2024-1-25全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "440-王语茗-2024-3-22全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_left_tooth_6": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present",
+        "lower_right_tooth_6": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "170-张赵梓言 2024-9-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "329-李黄子越 2024-12-31全麻（缺2）_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "38-孙婉清 2023-1-12全麻_upper_teeth_combined",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "98-文嘉琪 2020-8-18全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\" }"
+    },
+    {
+      "id": "295-呼子渊 2021-10-15全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "109-徐然 2025-1-16全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_left_tooth_6": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_6": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "312-江芷诺 2020-8-25全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "38-孙婉清 2023-1-12全麻_lower_teeth_single",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "196-周梓芯 2021-11-26全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_teeth_D": "present",
+        "lower_right_teeth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_teeth_D\": \"present\", \"lower_right_teeth_E\": \"present\" }"
+    },
+    {
+      "id": "282-郭舒阳 2022-11-4全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_A": "present",
+        "lower_right_tooth_C": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "189-周皓宸 2025-1-21全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "238-陈泽豪 2024-11-14全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "310-江来仪 2022-2-25全麻_upper_teeth_single",
+      "ground_truth": {
+        "upper_left_tooth_A": "present",
+        "upper_left_tooth_B": "present",
+        "upper_left_tooth_C": "present",
+        "upper_left_tooth_D": "present",
+        "upper_left_tooth_E": "present",
+        "upper_right_tooth_A": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_E": "present"
+      },
+      "prediction": {
+        "upper_right_tooth_E": "present",
+        "upper_right_tooth_D": "present",
+        "upper_right_tooth_C": "present",
+        "upper_right_tooth_B": "present",
+        "upper_right_tooth_A": "present"
+      },
+      "raw_response": "{ \"upper_right_tooth_E\": \"present\", \"upper_right_tooth_D\": \"present\", \"upper_right_tooth_C\": \"present\", \"upper_right_tooth_B\": \"present\", \"upper_right_tooth_A\": \"present\" }"
+    },
+    {
+      "id": "342-李思源 2024-5-24全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_left_tooth_A": "present",
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_left_tooth_A\": \"present\", \"lower_left_tooth_B\": \"present\", \"lower_left_tooth_C\": \"present\", \"lower_left_tooth_D\": \"present\", \"lower_left_tooth_E\": \"present\" }"
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_teeth_combined",
+      "ground_truth": {
+        "lower_left_tooth_B": "present",
+        "lower_left_tooth_C": "present",
+        "lower_left_tooth_D": "present",
+        "lower_left_tooth_E": "present",
+        "lower_right_tooth_B": "present",
+        "lower_right_tooth_C": "present",
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "prediction": {
+        "lower_right_tooth_D": "present",
+        "lower_right_tooth_E": "present"
+      },
+      "raw_response": "{ \"lower_right_tooth_D\": \"present\", \"lower_right_tooth_E\": \"present\" }"
+    }
+  ]
+}

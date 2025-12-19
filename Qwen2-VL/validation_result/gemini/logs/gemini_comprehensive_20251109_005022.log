@@ -1,0 +1,11 @@
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Starting validation for models/gemini-2.5-flash
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - ============================================================
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val6_corrected; skipping.
+2025-11-09 00:50:22,756 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val_teeth_only1; skipping.
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - Result already exists for models/gemini-2.5-flash on val_teeth_only4; skipping.
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - 
+============================================================
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - ALL GEMINI MODELS VALIDATION COMPLETE
+2025-11-09 00:50:22,757 - gemini_comprehensive_validation - INFO - ============================================================

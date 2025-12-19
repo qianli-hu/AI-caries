@@ -1,0 +1,386 @@
+2025-12-05 22:57:46,310 - gemini_validation - INFO - ================================================================================
+2025-12-05 22:57:46,312 - gemini_validation - INFO - Starting validation for Gemini 2.5 Flash
+2025-12-05 22:57:46,312 - gemini_validation - INFO - ================================================================================
+2025-12-05 22:57:46,313 - gemini_validation - INFO - Loading symptom percentages from train/val files...
+2025-12-05 22:57:46,360 - gemini_validation - INFO - Loading validation dataset: /home/qianli/data/code/Qwen2-VL-Finetune/data/val_symptom_only1.json
+2025-12-05 22:57:46,362 - gemini_validation - INFO - Found 110 samples in validation set
+2025-12-05 22:57:46,363 - gemini_validation - INFO - [1/110] Processing sample: 432-徐弈博-2024-01-12全麻_upper_original
+2025-12-05 22:57:46,363 - gemini_validation - INFO - Progress: 1/110 samples processed
+2025-12-05 22:57:46,364 - gemini_validation - INFO - [1/110] Generating prediction for 432-徐弈博-2024-01-12全麻_upper_original...
+2025-12-05 22:57:55,066 - gemini_validation - INFO - [1/110] Prediction generated for 432-徐弈博-2024-01-12全麻_upper_original
+2025-12-05 22:57:55,067 - gemini_validation - INFO - [2/110] Processing sample: 432-徐弈博-2024-01-12全麻_lower_original
+2025-12-05 22:57:55,068 - gemini_validation - INFO - [2/110] Generating prediction for 432-徐弈博-2024-01-12全麻_lower_original...
+2025-12-05 22:58:08,297 - gemini_validation - INFO - [2/110] Prediction generated for 432-徐弈博-2024-01-12全麻_lower_original
+2025-12-05 22:58:08,299 - gemini_validation - INFO - [3/110] Processing sample: 265-冯昱人 2024-11-12全麻_upper_original
+2025-12-05 22:58:08,299 - gemini_validation - INFO - [3/110] Generating prediction for 265-冯昱人 2024-11-12全麻_upper_original...
+2025-12-05 22:58:16,332 - gemini_validation - INFO - [3/110] Prediction generated for 265-冯昱人 2024-11-12全麻_upper_original
+2025-12-05 22:58:16,333 - gemini_validation - INFO - [4/110] Processing sample: 265-冯昱人 2024-11-12全麻_lower_original
+2025-12-05 22:58:16,334 - gemini_validation - INFO - [4/110] Generating prediction for 265-冯昱人 2024-11-12全麻_lower_original...
+2025-12-05 22:58:33,321 - gemini_validation - INFO - [4/110] Prediction generated for 265-冯昱人 2024-11-12全麻_lower_original
+2025-12-05 22:58:33,322 - gemini_validation - INFO - [5/110] Processing sample: 208-白米栖-2024-11-28全麻_upper_original
+2025-12-05 22:58:33,323 - gemini_validation - INFO - [5/110] Generating prediction for 208-白米栖-2024-11-28全麻_upper_original...
+2025-12-05 22:58:42,451 - gemini_validation - INFO - [5/110] Prediction generated for 208-白米栖-2024-11-28全麻_upper_original
+2025-12-05 22:58:42,452 - gemini_validation - INFO - [6/110] Processing sample: 208-白米栖-2024-11-28全麻_lower_original
+2025-12-05 22:58:42,453 - gemini_validation - INFO - [6/110] Generating prediction for 208-白米栖-2024-11-28全麻_lower_original...
+2025-12-05 22:58:52,290 - gemini_validation - INFO - [6/110] Prediction generated for 208-白米栖-2024-11-28全麻_lower_original
+2025-12-05 22:58:52,291 - gemini_validation - INFO - [7/110] Processing sample: 120-杨千艺 2024-3-1全麻_upper_original
+2025-12-05 22:58:52,293 - gemini_validation - INFO - [7/110] Generating prediction for 120-杨千艺 2024-3-1全麻_upper_original...
+2025-12-05 22:59:04,183 - gemini_validation - INFO - [7/110] Prediction generated for 120-杨千艺 2024-3-1全麻_upper_original
+2025-12-05 22:59:04,184 - gemini_validation - INFO - [8/110] Processing sample: 120-杨千艺 2024-3-1全麻_lower_original
+2025-12-05 22:59:04,186 - gemini_validation - INFO - [8/110] Generating prediction for 120-杨千艺 2024-3-1全麻_lower_original...
+2025-12-05 22:59:12,196 - gemini_validation - INFO - [8/110] Prediction generated for 120-杨千艺 2024-3-1全麻_lower_original
+2025-12-05 22:59:12,197 - gemini_validation - INFO - [9/110] Processing sample: 18-任梓逸 2024-1-4全麻_upper_original
+2025-12-05 22:59:12,198 - gemini_validation - INFO - [9/110] Generating prediction for 18-任梓逸 2024-1-4全麻_upper_original...
+2025-12-05 22:59:23,383 - gemini_validation - INFO - [9/110] Prediction generated for 18-任梓逸 2024-1-4全麻_upper_original
+2025-12-05 22:59:23,384 - gemini_validation - INFO - [10/110] Processing sample: 18-任梓逸 2024-1-4全麻_lower_original
+2025-12-05 22:59:23,385 - gemini_validation - INFO - Progress: 10/110 samples processed
+2025-12-05 22:59:23,385 - gemini_validation - INFO - [10/110] Generating prediction for 18-任梓逸 2024-1-4全麻_lower_original...
+2025-12-05 22:59:31,589 - gemini_validation - INFO - [10/110] Prediction generated for 18-任梓逸 2024-1-4全麻_lower_original
+2025-12-05 22:59:31,590 - gemini_validation - INFO - [11/110] Processing sample: 160-张一辰 2023-6-13全麻_upper_original
+2025-12-05 22:59:31,591 - gemini_validation - INFO - [11/110] Generating prediction for 160-张一辰 2023-6-13全麻_upper_original...
+2025-12-05 22:59:57,149 - gemini_validation - INFO - [11/110] Prediction generated for 160-张一辰 2023-6-13全麻_upper_original
+2025-12-05 22:59:57,151 - gemini_validation - INFO - [12/110] Processing sample: 160-张一辰 2023-6-13全麻_lower_original
+2025-12-05 22:59:57,152 - gemini_validation - INFO - [12/110] Generating prediction for 160-张一辰 2023-6-13全麻_lower_original...
+2025-12-05 23:00:08,799 - gemini_validation - INFO - [12/110] Prediction generated for 160-张一辰 2023-6-13全麻_lower_original
+2025-12-05 23:00:08,800 - gemini_validation - INFO - [13/110] Processing sample: 52-万梓萌 2024-10-18全麻_upper_original
+2025-12-05 23:00:08,801 - gemini_validation - INFO - [13/110] Generating prediction for 52-万梓萌 2024-10-18全麻_upper_original...
+2025-12-05 23:00:24,265 - gemini_validation - INFO - [13/110] Prediction generated for 52-万梓萌 2024-10-18全麻_upper_original
+2025-12-05 23:00:24,267 - gemini_validation - INFO - [14/110] Processing sample: 52-万梓萌 2024-10-18全麻_lower_original
+2025-12-05 23:00:24,268 - gemini_validation - INFO - [14/110] Generating prediction for 52-万梓萌 2024-10-18全麻_lower_original...
+2025-12-05 23:00:35,629 - gemini_validation - INFO - [14/110] Prediction generated for 52-万梓萌 2024-10-18全麻_lower_original
+2025-12-05 23:00:35,631 - gemini_validation - INFO - [15/110] Processing sample: 164-张艺凡 2024-11-4全麻（缺2）_upper_original
+2025-12-05 23:00:35,632 - gemini_validation - INFO - [15/110] Generating prediction for 164-张艺凡 2024-11-4全麻（缺2）_upper_original...
+2025-12-05 23:00:47,831 - gemini_validation - INFO - [15/110] Prediction generated for 164-张艺凡 2024-11-4全麻（缺2）_upper_original
+2025-12-05 23:00:47,832 - gemini_validation - INFO - [16/110] Processing sample: 164-张艺凡 2024-11-4全麻（缺2）_lower_original
+2025-12-05 23:00:47,833 - gemini_validation - INFO - [16/110] Generating prediction for 164-张艺凡 2024-11-4全麻（缺2）_lower_original...
+2025-12-05 23:01:09,755 - gemini_validation - INFO - [16/110] Prediction generated for 164-张艺凡 2024-11-4全麻（缺2）_lower_original
+2025-12-05 23:01:09,756 - gemini_validation - INFO - [17/110] Processing sample: 343-李忻晔 2023-2-9全麻_upper_original
+2025-12-05 23:01:09,757 - gemini_validation - INFO - [17/110] Generating prediction for 343-李忻晔 2023-2-9全麻_upper_original...
+2025-12-05 23:01:22,436 - gemini_validation - INFO - [17/110] Prediction generated for 343-李忻晔 2023-2-9全麻_upper_original
+2025-12-05 23:01:22,438 - gemini_validation - INFO - [18/110] Processing sample: 343-李忻晔 2023-2-9全麻_lower_original
+2025-12-05 23:01:22,439 - gemini_validation - INFO - [18/110] Generating prediction for 343-李忻晔 2023-2-9全麻_lower_original...
+2025-12-05 23:01:33,403 - gemini_validation - INFO - [18/110] Prediction generated for 343-李忻晔 2023-2-9全麻_lower_original
+2025-12-05 23:01:33,404 - gemini_validation - INFO - [19/110] Processing sample: 406-孟辛 2024-6-28全麻_upper_original
+2025-12-05 23:01:33,405 - gemini_validation - INFO - [19/110] Generating prediction for 406-孟辛 2024-6-28全麻_upper_original...
+2025-12-05 23:01:47,960 - gemini_validation - INFO - [19/110] Prediction generated for 406-孟辛 2024-6-28全麻_upper_original
+2025-12-05 23:01:47,962 - gemini_validation - INFO - [20/110] Processing sample: 406-孟辛 2024-6-28全麻_lower_original
+2025-12-05 23:01:47,963 - gemini_validation - INFO - Progress: 20/110 samples processed
+2025-12-05 23:01:47,963 - gemini_validation - INFO - [20/110] Generating prediction for 406-孟辛 2024-6-28全麻_lower_original...
+2025-12-05 23:02:04,343 - gemini_validation - INFO - [20/110] Prediction generated for 406-孟辛 2024-6-28全麻_lower_original
+2025-12-05 23:02:04,344 - gemini_validation - INFO - [21/110] Processing sample: 62-王佳宇 2024-5-30全麻（缺2）_upper_original
+2025-12-05 23:02:04,346 - gemini_validation - INFO - [21/110] Generating prediction for 62-王佳宇 2024-5-30全麻（缺2）_upper_original...
+2025-12-05 23:02:15,006 - gemini_validation - INFO - [21/110] Prediction generated for 62-王佳宇 2024-5-30全麻（缺2）_upper_original
+2025-12-05 23:02:15,007 - gemini_validation - INFO - [22/110] Processing sample: 62-王佳宇 2024-5-30全麻（缺2）_lower_original
+2025-12-05 23:02:15,008 - gemini_validation - INFO - [22/110] Generating prediction for 62-王佳宇 2024-5-30全麻（缺2）_lower_original...
+2025-12-05 23:02:28,792 - gemini_validation - INFO - [22/110] Prediction generated for 62-王佳宇 2024-5-30全麻（缺2）_lower_original
+2025-12-05 23:02:28,793 - gemini_validation - INFO - [23/110] Processing sample: 84-王泽一 2024-12-10全麻_upper_original
+2025-12-05 23:02:28,794 - gemini_validation - INFO - [23/110] Generating prediction for 84-王泽一 2024-12-10全麻_upper_original...
+2025-12-05 23:02:38,607 - gemini_validation - INFO - [23/110] Prediction generated for 84-王泽一 2024-12-10全麻_upper_original
+2025-12-05 23:02:38,608 - gemini_validation - INFO - [24/110] Processing sample: 84-王泽一 2024-12-10全麻_lower_original
+2025-12-05 23:02:38,609 - gemini_validation - INFO - [24/110] Generating prediction for 84-王泽一 2024-12-10全麻_lower_original...
+2025-12-05 23:02:52,213 - gemini_validation - INFO - [24/110] Prediction generated for 84-王泽一 2024-12-10全麻_lower_original
+2025-12-05 23:02:52,214 - gemini_validation - INFO - [25/110] Processing sample: 132-姚芊彤 2024-11-8全麻_upper_original
+2025-12-05 23:02:52,216 - gemini_validation - INFO - [25/110] Generating prediction for 132-姚芊彤 2024-11-8全麻_upper_original...
+2025-12-05 23:03:04,389 - gemini_validation - INFO - [25/110] Prediction generated for 132-姚芊彤 2024-11-8全麻_upper_original
+2025-12-05 23:03:04,390 - gemini_validation - INFO - [26/110] Processing sample: 132-姚芊彤 2024-11-8全麻_lower_original
+2025-12-05 23:03:04,392 - gemini_validation - INFO - [26/110] Generating prediction for 132-姚芊彤 2024-11-8全麻_lower_original...
+2025-12-05 23:03:16,168 - gemini_validation - INFO - [26/110] Prediction generated for 132-姚芊彤 2024-11-8全麻_lower_original
+2025-12-05 23:03:16,169 - gemini_validation - INFO - [27/110] Processing sample: 122-杨翔宇 2024-10-29全麻_upper_original
+2025-12-05 23:03:16,170 - gemini_validation - INFO - [27/110] Generating prediction for 122-杨翔宇 2024-10-29全麻_upper_original...
+2025-12-05 23:03:30,349 - gemini_validation - INFO - [27/110] Prediction generated for 122-杨翔宇 2024-10-29全麻_upper_original
+2025-12-05 23:03:30,350 - gemini_validation - INFO - [28/110] Processing sample: 122-杨翔宇 2024-10-29全麻_lower_original
+2025-12-05 23:03:30,351 - gemini_validation - INFO - [28/110] Generating prediction for 122-杨翔宇 2024-10-29全麻_lower_original...
+2025-12-05 23:03:42,450 - gemini_validation - INFO - [28/110] Prediction generated for 122-杨翔宇 2024-10-29全麻_lower_original
+2025-12-05 23:03:42,452 - gemini_validation - INFO - [29/110] Processing sample: 322-孔德翌 2024-11-27全麻_upper_original
+2025-12-05 23:03:42,453 - gemini_validation - INFO - [29/110] Generating prediction for 322-孔德翌 2024-11-27全麻_upper_original...
+2025-12-05 23:03:56,311 - gemini_validation - INFO - [29/110] Prediction generated for 322-孔德翌 2024-11-27全麻_upper_original
+2025-12-05 23:03:56,313 - gemini_validation - INFO - [30/110] Processing sample: 322-孔德翌 2024-11-27全麻_lower_original
+2025-12-05 23:03:56,314 - gemini_validation - INFO - Progress: 30/110 samples processed
+2025-12-05 23:03:56,316 - gemini_validation - INFO - [30/110] Generating prediction for 322-孔德翌 2024-11-27全麻_lower_original...
+2025-12-05 23:04:05,056 - gemini_validation - INFO - [30/110] Prediction generated for 322-孔德翌 2024-11-27全麻_lower_original
+2025-12-05 23:04:05,057 - gemini_validation - INFO - [31/110] Processing sample: 14-任维祯 2024-4-12全麻_upper_original
+2025-12-05 23:04:05,058 - gemini_validation - INFO - [31/110] Generating prediction for 14-任维祯 2024-4-12全麻_upper_original...
+2025-12-05 23:04:15,971 - gemini_validation - INFO - [31/110] Prediction generated for 14-任维祯 2024-4-12全麻_upper_original
+2025-12-05 23:04:15,972 - gemini_validation - INFO - [32/110] Processing sample: 14-任维祯 2024-4-12全麻_lower_original
+2025-12-05 23:04:15,973 - gemini_validation - INFO - [32/110] Generating prediction for 14-任维祯 2024-4-12全麻_lower_original...
+2025-12-05 23:04:29,209 - gemini_validation - INFO - [32/110] Prediction generated for 14-任维祯 2024-4-12全麻_lower_original
+2025-12-05 23:04:29,210 - gemini_validation - INFO - [33/110] Processing sample: 202-周书安-2019-10-9全麻（缺2）_upper_original
+2025-12-05 23:04:29,211 - gemini_validation - INFO - [33/110] Generating prediction for 202-周书安-2019-10-9全麻（缺2）_upper_original...
+2025-12-05 23:04:42,666 - gemini_validation - INFO - [33/110] Prediction generated for 202-周书安-2019-10-9全麻（缺2）_upper_original
+2025-12-05 23:04:42,667 - gemini_validation - INFO - [34/110] Processing sample: 202-周书安-2019-10-9全麻（缺2）_lower_original
+2025-12-05 23:04:42,667 - gemini_validation - INFO - [34/110] Generating prediction for 202-周书安-2019-10-9全麻（缺2）_lower_original...
+2025-12-05 23:04:50,318 - gemini_validation - INFO - [34/110] Prediction generated for 202-周书安-2019-10-9全麻（缺2）_lower_original
+2025-12-05 23:04:50,319 - gemini_validation - INFO - [35/110] Processing sample: 60-王婳仪 2021-6-10全麻_upper_original
+2025-12-05 23:04:50,320 - gemini_validation - INFO - [35/110] Generating prediction for 60-王婳仪 2021-6-10全麻_upper_original...
+2025-12-05 23:05:03,268 - gemini_validation - INFO - [35/110] Prediction generated for 60-王婳仪 2021-6-10全麻_upper_original
+2025-12-05 23:05:03,270 - gemini_validation - INFO - [36/110] Processing sample: 60-王婳仪 2021-6-10全麻_lower_original
+2025-12-05 23:05:03,270 - gemini_validation - INFO - [36/110] Generating prediction for 60-王婳仪 2021-6-10全麻_lower_original...
+2025-12-05 23:05:17,004 - gemini_validation - INFO - [36/110] Prediction generated for 60-王婳仪 2021-6-10全麻_lower_original
+2025-12-05 23:05:17,006 - gemini_validation - INFO - [37/110] Processing sample: 66-王静怡 2022-5-24全麻_upper_original
+2025-12-05 23:05:17,007 - gemini_validation - INFO - [37/110] Generating prediction for 66-王静怡 2022-5-24全麻_upper_original...
+2025-12-05 23:05:23,192 - gemini_validation - INFO - [37/110] Prediction generated for 66-王静怡 2022-5-24全麻_upper_original
+2025-12-05 23:05:23,193 - gemini_validation - INFO - [38/110] Processing sample: 66-王静怡 2022-5-24全麻_lower_original
+2025-12-05 23:05:23,194 - gemini_validation - INFO - [38/110] Generating prediction for 66-王静怡 2022-5-24全麻_lower_original...
+2025-12-05 23:05:35,762 - gemini_validation - INFO - [38/110] Prediction generated for 66-王静怡 2022-5-24全麻_lower_original
+2025-12-05 23:05:35,764 - gemini_validation - INFO - [39/110] Processing sample: 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-12-05 23:05:35,765 - gemini_validation - INFO - [39/110] Generating prediction for 386-柳汐晗雪 2024-10-31全麻_upper_original...
+2025-12-05 23:05:49,006 - gemini_validation - INFO - [39/110] Prediction generated for 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-12-05 23:05:49,007 - gemini_validation - INFO - [40/110] Processing sample: 386-柳汐晗雪 2024-10-31全麻_lower_original
+2025-12-05 23:05:49,008 - gemini_validation - INFO - Progress: 40/110 samples processed
+2025-12-05 23:05:49,009 - gemini_validation - INFO - [40/110] Generating prediction for 386-柳汐晗雪 2024-10-31全麻_lower_original...
+2025-12-05 23:05:55,648 - gemini_validation - INFO - [40/110] Prediction generated for 386-柳汐晗雪 2024-10-31全麻_lower_original
+2025-12-05 23:05:55,649 - gemini_validation - INFO - [41/110] Processing sample: 277-苟翌航 2024-8-6全麻_upper_original
+2025-12-05 23:05:55,652 - gemini_validation - INFO - [41/110] Generating prediction for 277-苟翌航 2024-8-6全麻_upper_original...
+2025-12-05 23:06:08,918 - gemini_validation - INFO - [41/110] Prediction generated for 277-苟翌航 2024-8-6全麻_upper_original
+2025-12-05 23:06:08,919 - gemini_validation - INFO - [42/110] Processing sample: 277-苟翌航 2024-8-6全麻_lower_original
+2025-12-05 23:06:08,921 - gemini_validation - INFO - [42/110] Generating prediction for 277-苟翌航 2024-8-6全麻_lower_original...
+2025-12-05 23:06:16,311 - gemini_validation - INFO - [42/110] Prediction generated for 277-苟翌航 2024-8-6全麻_lower_original
+2025-12-05 23:06:16,313 - gemini_validation - INFO - [43/110] Processing sample: 248-党奕皓 2021-9-16全麻_upper_original
+2025-12-05 23:06:16,313 - gemini_validation - INFO - [43/110] Generating prediction for 248-党奕皓 2021-9-16全麻_upper_original...
+2025-12-05 23:06:33,237 - gemini_validation - INFO - [43/110] Prediction generated for 248-党奕皓 2021-9-16全麻_upper_original
+2025-12-05 23:06:33,238 - gemini_validation - INFO - [44/110] Processing sample: 248-党奕皓 2021-9-16全麻_lower_original
+2025-12-05 23:06:33,240 - gemini_validation - INFO - [44/110] Generating prediction for 248-党奕皓 2021-9-16全麻_lower_original...
+2025-12-05 23:06:40,018 - gemini_validation - INFO - [44/110] Prediction generated for 248-党奕皓 2021-9-16全麻_lower_original
+2025-12-05 23:06:40,019 - gemini_validation - INFO - [45/110] Processing sample: 363-林霄 2025-1-22全麻_upper_original
+2025-12-05 23:06:40,021 - gemini_validation - INFO - [45/110] Generating prediction for 363-林霄 2025-1-22全麻_upper_original...
+2025-12-05 23:06:55,458 - gemini_validation - INFO - [45/110] Prediction generated for 363-林霄 2025-1-22全麻_upper_original
+2025-12-05 23:06:55,460 - gemini_validation - INFO - [46/110] Processing sample: 363-林霄 2025-1-22全麻_lower_original
+2025-12-05 23:06:55,461 - gemini_validation - INFO - [46/110] Generating prediction for 363-林霄 2025-1-22全麻_lower_original...
+2025-12-05 23:07:05,090 - gemini_validation - INFO - [46/110] Prediction generated for 363-林霄 2025-1-22全麻_lower_original
+2025-12-05 23:07:05,092 - gemini_validation - INFO - [47/110] Processing sample: 171-张子优 2022-5-24全麻_upper_original
+2025-12-05 23:07:05,093 - gemini_validation - INFO - [47/110] Generating prediction for 171-张子优 2022-5-24全麻_upper_original...
+2025-12-05 23:07:12,187 - gemini_validation - INFO - [47/110] Prediction generated for 171-张子优 2022-5-24全麻_upper_original
+2025-12-05 23:07:12,188 - gemini_validation - INFO - [48/110] Processing sample: 171-张子优 2022-5-24全麻_lower_original
+2025-12-05 23:07:12,189 - gemini_validation - INFO - [48/110] Generating prediction for 171-张子优 2022-5-24全麻_lower_original...
+2025-12-05 23:07:21,757 - gemini_validation - INFO - [48/110] Prediction generated for 171-张子优 2022-5-24全麻_lower_original
+2025-12-05 23:07:21,758 - gemini_validation - INFO - [49/110] Processing sample: 58-王皓宸 2024-11-14全麻_upper_original
+2025-12-05 23:07:21,759 - gemini_validation - INFO - [49/110] Generating prediction for 58-王皓宸 2024-11-14全麻_upper_original...
+2025-12-05 23:07:36,309 - gemini_validation - INFO - [49/110] Prediction generated for 58-王皓宸 2024-11-14全麻_upper_original
+2025-12-05 23:07:36,310 - gemini_validation - INFO - [50/110] Processing sample: 58-王皓宸 2024-11-14全麻_lower_original
+2025-12-05 23:07:36,311 - gemini_validation - INFO - Progress: 50/110 samples processed
+2025-12-05 23:07:36,312 - gemini_validation - INFO - [50/110] Generating prediction for 58-王皓宸 2024-11-14全麻_lower_original...
+2025-12-05 23:07:44,351 - gemini_validation - INFO - [50/110] Prediction generated for 58-王皓宸 2024-11-14全麻_lower_original
+2025-12-05 23:07:44,353 - gemini_validation - INFO - [51/110] Processing sample: 146-张翰枭 2024-11-21全麻_upper_original
+2025-12-05 23:07:44,354 - gemini_validation - INFO - [51/110] Generating prediction for 146-张翰枭 2024-11-21全麻_upper_original...
+2025-12-05 23:07:57,503 - gemini_validation - INFO - [51/110] Prediction generated for 146-张翰枭 2024-11-21全麻_upper_original
+2025-12-05 23:07:57,504 - gemini_validation - INFO - [52/110] Processing sample: 146-张翰枭 2024-11-21全麻_lower_original
+2025-12-05 23:07:57,505 - gemini_validation - INFO - [52/110] Generating prediction for 146-张翰枭 2024-11-21全麻_lower_original...
+2025-12-05 23:08:04,336 - gemini_validation - INFO - [52/110] Prediction generated for 146-张翰枭 2024-11-21全麻_lower_original
+2025-12-05 23:08:04,337 - gemini_validation - INFO - [53/110] Processing sample: 402-马煜惠 2024-10-22全麻_upper_original
+2025-12-05 23:08:04,338 - gemini_validation - INFO - [53/110] Generating prediction for 402-马煜惠 2024-10-22全麻_upper_original...
+2025-12-05 23:08:17,532 - gemini_validation - INFO - [53/110] Prediction generated for 402-马煜惠 2024-10-22全麻_upper_original
+2025-12-05 23:08:17,533 - gemini_validation - INFO - [54/110] Processing sample: 402-马煜惠 2024-10-22全麻_lower_original
+2025-12-05 23:08:17,534 - gemini_validation - INFO - [54/110] Generating prediction for 402-马煜惠 2024-10-22全麻_lower_original...
+2025-12-05 23:08:26,536 - gemini_validation - INFO - [54/110] Prediction generated for 402-马煜惠 2024-10-22全麻_lower_original
+2025-12-05 23:08:26,538 - gemini_validation - INFO - [55/110] Processing sample: 31-苏屹辰 2025-2-20全麻_upper_original
+2025-12-05 23:08:26,539 - gemini_validation - INFO - [55/110] Generating prediction for 31-苏屹辰 2025-2-20全麻_upper_original...
+2025-12-05 23:08:48,880 - gemini_validation - INFO - [55/110] Prediction generated for 31-苏屹辰 2025-2-20全麻_upper_original
+2025-12-05 23:08:48,881 - gemini_validation - INFO - [56/110] Processing sample: 31-苏屹辰 2025-2-20全麻_lower_original
+2025-12-05 23:08:48,882 - gemini_validation - INFO - [56/110] Generating prediction for 31-苏屹辰 2025-2-20全麻_lower_original...
+2025-12-05 23:09:06,754 - gemini_validation - INFO - [56/110] Prediction generated for 31-苏屹辰 2025-2-20全麻_lower_original
+2025-12-05 23:09:06,755 - gemini_validation - INFO - [57/110] Processing sample: 299-胡伊静 2024-9-3全麻_upper_original
+2025-12-05 23:09:06,756 - gemini_validation - INFO - [57/110] Generating prediction for 299-胡伊静 2024-9-3全麻_upper_original...
+2025-12-05 23:09:20,725 - gemini_validation - INFO - [57/110] Prediction generated for 299-胡伊静 2024-9-3全麻_upper_original
+2025-12-05 23:09:20,726 - gemini_validation - INFO - [58/110] Processing sample: 299-胡伊静 2024-9-3全麻_lower_original
+2025-12-05 23:09:20,727 - gemini_validation - INFO - [58/110] Generating prediction for 299-胡伊静 2024-9-3全麻_lower_original...
+2025-12-05 23:09:27,520 - gemini_validation - INFO - [58/110] Prediction generated for 299-胡伊静 2024-9-3全麻_lower_original
+2025-12-05 23:09:27,521 - gemini_validation - INFO - [59/110] Processing sample: 266-付文轩 2023-1-31全麻_upper_original
+2025-12-05 23:09:27,522 - gemini_validation - INFO - [59/110] Generating prediction for 266-付文轩 2023-1-31全麻_upper_original...
+2025-12-05 23:09:41,585 - gemini_validation - INFO - [59/110] Prediction generated for 266-付文轩 2023-1-31全麻_upper_original
+2025-12-05 23:09:41,586 - gemini_validation - INFO - [60/110] Processing sample: 266-付文轩 2023-1-31全麻_lower_original
+2025-12-05 23:09:41,587 - gemini_validation - INFO - Progress: 60/110 samples processed
+2025-12-05 23:09:41,588 - gemini_validation - INFO - [60/110] Generating prediction for 266-付文轩 2023-1-31全麻_lower_original...
+2025-12-05 23:09:56,031 - gemini_validation - INFO - [60/110] Prediction generated for 266-付文轩 2023-1-31全麻_lower_original
+2025-12-05 23:09:56,032 - gemini_validation - INFO - [61/110] Processing sample: 49-田兆桐 2022-2-15全麻_upper_original
+2025-12-05 23:09:56,033 - gemini_validation - INFO - [61/110] Generating prediction for 49-田兆桐 2022-2-15全麻_upper_original...
+2025-12-05 23:10:16,123 - gemini_validation - INFO - [61/110] Prediction generated for 49-田兆桐 2022-2-15全麻_upper_original
+2025-12-05 23:10:16,124 - gemini_validation - INFO - [62/110] Processing sample: 49-田兆桐 2022-2-15全麻_lower_original
+2025-12-05 23:10:16,125 - gemini_validation - INFO - [62/110] Generating prediction for 49-田兆桐 2022-2-15全麻_lower_original...
+2025-12-05 23:10:23,267 - gemini_validation - INFO - [62/110] Prediction generated for 49-田兆桐 2022-2-15全麻_lower_original
+2025-12-05 23:10:23,268 - gemini_validation - INFO - [63/110] Processing sample: 357-梁恒硕 2022-5-12全麻_upper_original
+2025-12-05 23:10:23,269 - gemini_validation - INFO - [63/110] Generating prediction for 357-梁恒硕 2022-5-12全麻_upper_original...
+2025-12-05 23:10:29,756 - gemini_validation - INFO - [63/110] Prediction generated for 357-梁恒硕 2022-5-12全麻_upper_original
+2025-12-05 23:10:29,757 - gemini_validation - INFO - [64/110] Processing sample: 357-梁恒硕 2022-5-12全麻_lower_original
+2025-12-05 23:10:29,758 - gemini_validation - INFO - [64/110] Generating prediction for 357-梁恒硕 2022-5-12全麻_lower_original...
+2025-12-05 23:10:49,558 - gemini_validation - INFO - [64/110] Prediction generated for 357-梁恒硕 2022-5-12全麻_lower_original
+2025-12-05 23:10:49,559 - gemini_validation - INFO - [65/110] Processing sample: 29-宋奕杉 2021-6-9全麻_upper_original
+2025-12-05 23:10:49,560 - gemini_validation - INFO - [65/110] Generating prediction for 29-宋奕杉 2021-6-9全麻_upper_original...
+2025-12-05 23:10:57,475 - gemini_validation - INFO - [65/110] Prediction generated for 29-宋奕杉 2021-6-9全麻_upper_original
+2025-12-05 23:10:57,476 - gemini_validation - INFO - [66/110] Processing sample: 29-宋奕杉 2021-6-9全麻_lower_original
+2025-12-05 23:10:57,477 - gemini_validation - INFO - [66/110] Generating prediction for 29-宋奕杉 2021-6-9全麻_lower_original...
+2025-12-05 23:11:06,178 - gemini_validation - INFO - [66/110] Prediction generated for 29-宋奕杉 2021-6-9全麻_lower_original
+2025-12-05 23:11:06,180 - gemini_validation - INFO - [67/110] Processing sample: 364-刘秉华 2024-3-29全麻_upper_original
+2025-12-05 23:11:06,180 - gemini_validation - INFO - [67/110] Generating prediction for 364-刘秉华 2024-3-29全麻_upper_original...
+2025-12-05 23:11:16,831 - gemini_validation - INFO - [67/110] Prediction generated for 364-刘秉华 2024-3-29全麻_upper_original
+2025-12-05 23:11:16,832 - gemini_validation - INFO - [68/110] Processing sample: 364-刘秉华 2024-3-29全麻_lower_original
+2025-12-05 23:11:16,833 - gemini_validation - INFO - [68/110] Generating prediction for 364-刘秉华 2024-3-29全麻_lower_original...
+2025-12-05 23:11:31,671 - gemini_validation - INFO - [68/110] Prediction generated for 364-刘秉华 2024-3-29全麻_lower_original
+2025-12-05 23:11:31,672 - gemini_validation - INFO - [69/110] Processing sample: 97-温皓宸 2022-4-12全麻_upper_original
+2025-12-05 23:11:31,673 - gemini_validation - INFO - [69/110] Generating prediction for 97-温皓宸 2022-4-12全麻_upper_original...
+2025-12-05 23:11:46,233 - gemini_validation - INFO - [69/110] Prediction generated for 97-温皓宸 2022-4-12全麻_upper_original
+2025-12-05 23:11:46,234 - gemini_validation - INFO - [70/110] Processing sample: 97-温皓宸 2022-4-12全麻_lower_original
+2025-12-05 23:11:46,235 - gemini_validation - INFO - Progress: 70/110 samples processed
+2025-12-05 23:11:46,236 - gemini_validation - INFO - [70/110] Generating prediction for 97-温皓宸 2022-4-12全麻_lower_original...
+2025-12-05 23:11:57,652 - gemini_validation - INFO - [70/110] Prediction generated for 97-温皓宸 2022-4-12全麻_lower_original
+2025-12-05 23:11:57,653 - gemini_validation - INFO - [71/110] Processing sample: 359-梁怿晗 2022-6-10全麻_upper_original
+2025-12-05 23:11:57,655 - gemini_validation - INFO - [71/110] Generating prediction for 359-梁怿晗 2022-6-10全麻_upper_original...
+2025-12-05 23:12:07,400 - gemini_validation - INFO - [71/110] Prediction generated for 359-梁怿晗 2022-6-10全麻_upper_original
+2025-12-05 23:12:07,401 - gemini_validation - INFO - [72/110] Processing sample: 359-梁怿晗 2022-6-10全麻_lower_original
+2025-12-05 23:12:07,402 - gemini_validation - INFO - [72/110] Generating prediction for 359-梁怿晗 2022-6-10全麻_lower_original...
+2025-12-05 23:12:14,773 - gemini_validation - INFO - [72/110] Prediction generated for 359-梁怿晗 2022-6-10全麻_lower_original
+2025-12-05 23:12:14,774 - gemini_validation - INFO - [73/110] Processing sample: 431-崔一诺-2025-4-8全麻_upper_original
+2025-12-05 23:12:14,775 - gemini_validation - INFO - [73/110] Generating prediction for 431-崔一诺-2025-4-8全麻_upper_original...
+2025-12-05 23:12:22,526 - gemini_validation - INFO - [73/110] Prediction generated for 431-崔一诺-2025-4-8全麻_upper_original
+2025-12-05 23:12:22,527 - gemini_validation - INFO - [74/110] Processing sample: 431-崔一诺-2025-4-8全麻_lower_original
+2025-12-05 23:12:22,529 - gemini_validation - INFO - [74/110] Generating prediction for 431-崔一诺-2025-4-8全麻_lower_original...
+2025-12-05 23:12:30,934 - gemini_validation - INFO - [74/110] Prediction generated for 431-崔一诺-2025-4-8全麻_lower_original
+2025-12-05 23:12:30,936 - gemini_validation - INFO - [75/110] Processing sample: 40-孙煊策 2024-1-25全麻_upper_original
+2025-12-05 23:12:30,937 - gemini_validation - INFO - [75/110] Generating prediction for 40-孙煊策 2024-1-25全麻_upper_original...
+2025-12-05 23:12:43,995 - gemini_validation - INFO - [75/110] Prediction generated for 40-孙煊策 2024-1-25全麻_upper_original
+2025-12-05 23:12:43,996 - gemini_validation - INFO - [76/110] Processing sample: 40-孙煊策 2024-1-25全麻_lower_original
+2025-12-05 23:12:43,998 - gemini_validation - INFO - [76/110] Generating prediction for 40-孙煊策 2024-1-25全麻_lower_original...
+2025-12-05 23:12:53,567 - gemini_validation - INFO - [76/110] Prediction generated for 40-孙煊策 2024-1-25全麻_lower_original
+2025-12-05 23:12:53,569 - gemini_validation - INFO - [77/110] Processing sample: 330-李佳臻 2021-8-27全麻_upper_original
+2025-12-05 23:12:53,569 - gemini_validation - INFO - [77/110] Generating prediction for 330-李佳臻 2021-8-27全麻_upper_original...
+2025-12-05 23:13:03,378 - gemini_validation - INFO - [77/110] Prediction generated for 330-李佳臻 2021-8-27全麻_upper_original
+2025-12-05 23:13:03,379 - gemini_validation - INFO - [78/110] Processing sample: 330-李佳臻 2021-8-27全麻_lower_original
+2025-12-05 23:13:03,380 - gemini_validation - INFO - [78/110] Generating prediction for 330-李佳臻 2021-8-27全麻_lower_original...
+2025-12-05 23:13:11,107 - gemini_validation - INFO - [78/110] Prediction generated for 330-李佳臻 2021-8-27全麻_lower_original
+2025-12-05 23:13:11,108 - gemini_validation - INFO - [79/110] Processing sample: 193-周雯熙 2022-5-16全麻_upper_original
+2025-12-05 23:13:11,109 - gemini_validation - INFO - [79/110] Generating prediction for 193-周雯熙 2022-5-16全麻_upper_original...
+2025-12-05 23:13:24,131 - gemini_validation - INFO - [79/110] Prediction generated for 193-周雯熙 2022-5-16全麻_upper_original
+2025-12-05 23:13:24,132 - gemini_validation - INFO - [80/110] Processing sample: 193-周雯熙 2022-5-16全麻_lower_original
+2025-12-05 23:13:24,134 - gemini_validation - INFO - Progress: 80/110 samples processed
+2025-12-05 23:13:24,135 - gemini_validation - INFO - [80/110] Generating prediction for 193-周雯熙 2022-5-16全麻_lower_original...
+2025-12-05 23:13:34,625 - gemini_validation - INFO - [80/110] Prediction generated for 193-周雯熙 2022-5-16全麻_lower_original
+2025-12-05 23:13:34,627 - gemini_validation - INFO - [81/110] Processing sample: 251-董翎烁 2024-12-27全麻（缺2）_upper_original
+2025-12-05 23:13:34,629 - gemini_validation - INFO - [81/110] Generating prediction for 251-董翎烁 2024-12-27全麻（缺2）_upper_original...
+2025-12-05 23:13:47,529 - gemini_validation - INFO - [81/110] Prediction generated for 251-董翎烁 2024-12-27全麻（缺2）_upper_original
+2025-12-05 23:13:47,530 - gemini_validation - INFO - [82/110] Processing sample: 251-董翎烁 2024-12-27全麻（缺2）_lower_original
+2025-12-05 23:13:47,531 - gemini_validation - INFO - [82/110] Generating prediction for 251-董翎烁 2024-12-27全麻（缺2）_lower_original...
+2025-12-05 23:14:00,206 - gemini_validation - INFO - [82/110] Prediction generated for 251-董翎烁 2024-12-27全麻（缺2）_lower_original
+2025-12-05 23:14:00,207 - gemini_validation - INFO - [83/110] Processing sample: 281-郭涵宇 2024-2-1全麻_upper_original
+2025-12-05 23:14:00,208 - gemini_validation - INFO - [83/110] Generating prediction for 281-郭涵宇 2024-2-1全麻_upper_original...
+2025-12-05 23:14:13,730 - gemini_validation - INFO - [83/110] Prediction generated for 281-郭涵宇 2024-2-1全麻_upper_original
+2025-12-05 23:14:13,731 - gemini_validation - INFO - [84/110] Processing sample: 281-郭涵宇 2024-2-1全麻_lower_original
+2025-12-05 23:14:13,732 - gemini_validation - INFO - [84/110] Generating prediction for 281-郭涵宇 2024-2-1全麻_lower_original...
+2025-12-05 23:14:21,971 - gemini_validation - INFO - [84/110] Prediction generated for 281-郭涵宇 2024-2-1全麻_lower_original
+2025-12-05 23:14:21,973 - gemini_validation - INFO - [85/110] Processing sample: 112-许琳 2021-6-15全麻_upper_original
+2025-12-05 23:14:21,974 - gemini_validation - INFO - [85/110] Generating prediction for 112-许琳 2021-6-15全麻_upper_original...
+2025-12-05 23:14:33,642 - gemini_validation - INFO - [85/110] Prediction generated for 112-许琳 2021-6-15全麻_upper_original
+2025-12-05 23:14:33,643 - gemini_validation - INFO - [86/110] Processing sample: 112-许琳 2021-6-15全麻_lower_original
+2025-12-05 23:14:33,645 - gemini_validation - INFO - [86/110] Generating prediction for 112-许琳 2021-6-15全麻_lower_original...
+2025-12-05 23:14:42,413 - gemini_validation - INFO - [86/110] Prediction generated for 112-许琳 2021-6-15全麻_lower_original
+2025-12-05 23:14:42,414 - gemini_validation - INFO - [87/110] Processing sample: 103-喜欢 2024-11-14全麻_upper_original
+2025-12-05 23:14:42,415 - gemini_validation - INFO - [87/110] Generating prediction for 103-喜欢 2024-11-14全麻_upper_original...
+2025-12-05 23:14:55,070 - gemini_validation - INFO - [87/110] Prediction generated for 103-喜欢 2024-11-14全麻_upper_original
+2025-12-05 23:14:55,071 - gemini_validation - INFO - [88/110] Processing sample: 103-喜欢 2024-11-14全麻_lower_original
+2025-12-05 23:14:55,073 - gemini_validation - INFO - [88/110] Generating prediction for 103-喜欢 2024-11-14全麻_lower_original...
+2025-12-05 23:15:00,956 - gemini_validation - INFO - [88/110] Prediction generated for 103-喜欢 2024-11-14全麻_lower_original
+2025-12-05 23:15:00,957 - gemini_validation - INFO - [89/110] Processing sample: 76-王一龙 2024-7-19全麻_upper_original
+2025-12-05 23:15:00,958 - gemini_validation - INFO - [89/110] Generating prediction for 76-王一龙 2024-7-19全麻_upper_original...
+2025-12-05 23:15:17,772 - gemini_validation - INFO - [89/110] Prediction generated for 76-王一龙 2024-7-19全麻_upper_original
+2025-12-05 23:15:17,773 - gemini_validation - INFO - [90/110] Processing sample: 76-王一龙 2024-7-19全麻_lower_original
+2025-12-05 23:15:17,774 - gemini_validation - INFO - Progress: 90/110 samples processed
+2025-12-05 23:15:17,776 - gemini_validation - INFO - [90/110] Generating prediction for 76-王一龙 2024-7-19全麻_lower_original...
+2025-12-05 23:15:26,979 - gemini_validation - INFO - [90/110] Prediction generated for 76-王一龙 2024-7-19全麻_lower_original
+2025-12-05 23:15:26,980 - gemini_validation - INFO - [91/110] Processing sample: 409-莫煜桐 2022-2-22全麻_upper_original
+2025-12-05 23:15:26,981 - gemini_validation - INFO - [91/110] Generating prediction for 409-莫煜桐 2022-2-22全麻_upper_original...
+2025-12-05 23:15:33,223 - gemini_validation - INFO - [91/110] Prediction generated for 409-莫煜桐 2022-2-22全麻_upper_original
+2025-12-05 23:15:33,224 - gemini_validation - INFO - [92/110] Processing sample: 409-莫煜桐 2022-2-22全麻_lower_original
+2025-12-05 23:15:33,225 - gemini_validation - INFO - [92/110] Generating prediction for 409-莫煜桐 2022-2-22全麻_lower_original...
+2025-12-05 23:15:42,715 - gemini_validation - INFO - [92/110] Prediction generated for 409-莫煜桐 2022-2-22全麻_lower_original
+2025-12-05 23:15:42,716 - gemini_validation - INFO - [93/110] Processing sample: 258-杜乐成 2022-9-23全麻_upper_original
+2025-12-05 23:15:42,717 - gemini_validation - INFO - [93/110] Generating prediction for 258-杜乐成 2022-9-23全麻_upper_original...
+2025-12-05 23:16:01,491 - gemini_validation - INFO - [93/110] Prediction generated for 258-杜乐成 2022-9-23全麻_upper_original
+2025-12-05 23:16:01,492 - gemini_validation - INFO - [94/110] Processing sample: 258-杜乐成 2022-9-23全麻_lower_original
+2025-12-05 23:16:01,494 - gemini_validation - INFO - [94/110] Generating prediction for 258-杜乐成 2022-9-23全麻_lower_original...
+2025-12-05 23:16:12,244 - gemini_validation - INFO - [94/110] Prediction generated for 258-杜乐成 2022-9-23全麻_lower_original
+2025-12-05 23:16:12,246 - gemini_validation - INFO - [95/110] Processing sample: 101-吴奕儒 2024-2-29全麻_upper_original
+2025-12-05 23:16:12,247 - gemini_validation - INFO - [95/110] Generating prediction for 101-吴奕儒 2024-2-29全麻_upper_original...
+2025-12-05 23:16:26,900 - gemini_validation - INFO - [95/110] Prediction generated for 101-吴奕儒 2024-2-29全麻_upper_original
+2025-12-05 23:16:26,901 - gemini_validation - INFO - [96/110] Processing sample: 101-吴奕儒 2024-2-29全麻_lower_original
+2025-12-05 23:16:26,902 - gemini_validation - INFO - [96/110] Generating prediction for 101-吴奕儒 2024-2-29全麻_lower_original...
+2025-12-05 23:16:42,050 - gemini_validation - INFO - [96/110] Prediction generated for 101-吴奕儒 2024-2-29全麻_lower_original
+2025-12-05 23:16:42,051 - gemini_validation - INFO - [97/110] Processing sample: 292-何婉然 2024-5-31全麻_upper_original
+2025-12-05 23:16:42,053 - gemini_validation - INFO - [97/110] Generating prediction for 292-何婉然 2024-5-31全麻_upper_original...
+2025-12-05 23:16:55,369 - gemini_validation - INFO - [97/110] Prediction generated for 292-何婉然 2024-5-31全麻_upper_original
+2025-12-05 23:16:55,370 - gemini_validation - INFO - [98/110] Processing sample: 292-何婉然 2024-5-31全麻_lower_original
+2025-12-05 23:16:55,371 - gemini_validation - INFO - [98/110] Generating prediction for 292-何婉然 2024-5-31全麻_lower_original...
+2025-12-05 23:17:11,234 - gemini_validation - INFO - [98/110] Prediction generated for 292-何婉然 2024-5-31全麻_lower_original
+2025-12-05 23:17:11,235 - gemini_validation - INFO - [99/110] Processing sample: 413-聂祺林 2025-2-25全麻_upper_original
+2025-12-05 23:17:11,236 - gemini_validation - INFO - [99/110] Generating prediction for 413-聂祺林 2025-2-25全麻_upper_original...
+2025-12-05 23:17:19,719 - gemini_validation - INFO - [99/110] Prediction generated for 413-聂祺林 2025-2-25全麻_upper_original
+2025-12-05 23:17:19,720 - gemini_validation - INFO - [100/110] Processing sample: 413-聂祺林 2025-2-25全麻_lower_original
+2025-12-05 23:17:19,722 - gemini_validation - INFO - Progress: 100/110 samples processed
+2025-12-05 23:17:19,723 - gemini_validation - INFO - [100/110] Generating prediction for 413-聂祺林 2025-2-25全麻_lower_original...
+2025-12-05 23:17:25,696 - gemini_validation - INFO - [100/110] Prediction generated for 413-聂祺林 2025-2-25全麻_lower_original
+2025-12-05 23:17:25,697 - gemini_validation - INFO - [101/110] Processing sample: 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original
+2025-12-05 23:17:25,698 - gemini_validation - INFO - [101/110] Generating prediction for 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original...
+2025-12-05 23:17:36,389 - gemini_validation - INFO - [101/110] Prediction generated for 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original
+2025-12-05 23:17:36,390 - gemini_validation - INFO - [102/110] Processing sample: 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original
+2025-12-05 23:17:36,391 - gemini_validation - INFO - [102/110] Generating prediction for 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original...
+2025-12-05 23:17:43,310 - gemini_validation - INFO - [102/110] Prediction generated for 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original
+2025-12-05 23:17:43,312 - gemini_validation - INFO - [103/110] Processing sample: 387-龙姝彤 2024-10-29全麻_upper_original
+2025-12-05 23:17:43,312 - gemini_validation - INFO - [103/110] Generating prediction for 387-龙姝彤 2024-10-29全麻_upper_original...
+2025-12-05 23:17:56,766 - gemini_validation - INFO - [103/110] Prediction generated for 387-龙姝彤 2024-10-29全麻_upper_original
+2025-12-05 23:17:56,768 - gemini_validation - INFO - [104/110] Processing sample: 387-龙姝彤 2024-10-29全麻_lower_original
+2025-12-05 23:17:56,769 - gemini_validation - INFO - [104/110] Generating prediction for 387-龙姝彤 2024-10-29全麻_lower_original...
+2025-12-05 23:18:07,817 - gemini_validation - INFO - [104/110] Prediction generated for 387-龙姝彤 2024-10-29全麻_lower_original
+2025-12-05 23:18:07,818 - gemini_validation - INFO - [105/110] Processing sample: 189-周皓宸 2025-1-21全麻_upper_original
+2025-12-05 23:18:07,819 - gemini_validation - INFO - [105/110] Generating prediction for 189-周皓宸 2025-1-21全麻_upper_original...
+2025-12-05 23:18:15,340 - gemini_validation - INFO - [105/110] Prediction generated for 189-周皓宸 2025-1-21全麻_upper_original
+2025-12-05 23:18:15,341 - gemini_validation - INFO - [106/110] Processing sample: 189-周皓宸 2025-1-21全麻_lower_original
+2025-12-05 23:18:15,342 - gemini_validation - INFO - [106/110] Generating prediction for 189-周皓宸 2025-1-21全麻_lower_original...
+2025-12-05 23:18:27,969 - gemini_validation - INFO - [106/110] Prediction generated for 189-周皓宸 2025-1-21全麻_lower_original
+2025-12-05 23:18:27,970 - gemini_validation - INFO - [107/110] Processing sample: 439-李柏真-2025-4-3全麻_upper_original
+2025-12-05 23:18:27,971 - gemini_validation - INFO - [107/110] Generating prediction for 439-李柏真-2025-4-3全麻_upper_original...
+2025-12-05 23:18:36,370 - gemini_validation - INFO - [107/110] Prediction generated for 439-李柏真-2025-4-3全麻_upper_original
+2025-12-05 23:18:36,371 - gemini_validation - INFO - [108/110] Processing sample: 439-李柏真-2025-4-3全麻_lower_original
+2025-12-05 23:18:36,372 - gemini_validation - INFO - [108/110] Generating prediction for 439-李柏真-2025-4-3全麻_lower_original...
+2025-12-05 23:18:44,611 - gemini_validation - INFO - [108/110] Prediction generated for 439-李柏真-2025-4-3全麻_lower_original
+2025-12-05 23:18:44,612 - gemini_validation - INFO - [109/110] Processing sample: 185-赵云开 2022-6-30全麻_upper_original
+2025-12-05 23:18:44,613 - gemini_validation - INFO - [109/110] Generating prediction for 185-赵云开 2022-6-30全麻_upper_original...
+2025-12-05 23:19:00,169 - gemini_validation - INFO - [109/110] Prediction generated for 185-赵云开 2022-6-30全麻_upper_original
+2025-12-05 23:19:00,170 - gemini_validation - INFO - [110/110] Processing sample: 185-赵云开 2022-6-30全麻_lower_original
+2025-12-05 23:19:00,172 - gemini_validation - INFO - Progress: 110/110 samples processed
+2025-12-05 23:19:00,174 - gemini_validation - INFO - [110/110] Generating prediction for 185-赵云开 2022-6-30全麻_lower_original...
+2025-12-05 23:19:08,685 - gemini_validation - INFO - [110/110] Prediction generated for 185-赵云开 2022-6-30全麻_lower_original
+2025-12-05 23:19:08,686 - gemini_validation - INFO - Processed 110 valid samples
+2025-12-05 23:19:08,688 - gemini_validation - INFO - ================================================================================
+2025-12-05 23:19:08,689 - gemini_validation - INFO - MODELS/GEMINI-2.5-FLASH SYMPTOM-ONLY1 VALIDATION RESULTS
+2025-12-05 23:19:08,690 - gemini_validation - INFO - ================================================================================
+2025-12-05 23:19:08,692 - gemini_validation - INFO - Samples tested: 110
+2025-12-05 23:19:08,693 - gemini_validation - INFO - 
+================================================================================
+2025-12-05 23:19:08,694 - gemini_validation - INFO - OVERALL TOOTH-LEVEL METRICS (Standard TP/FP/TN/FN)
+2025-12-05 23:19:08,694 - gemini_validation - INFO - ================================================================================
+2025-12-05 23:19:08,695 - gemini_validation - INFO - Overall Precision: 0.4840
+2025-12-05 23:19:08,695 - gemini_validation - INFO - Overall Recall: 0.3358
+2025-12-05 23:19:08,696 - gemini_validation - INFO - Overall F1: 0.3965
+2025-12-05 23:19:08,697 - gemini_validation - INFO - TP: 272, FP: 290, TN: 0, FN: 538
+2025-12-05 23:19:08,697 - gemini_validation - INFO - 
+================================================================================
+2025-12-05 23:19:08,698 - gemini_validation - INFO - PER-SYMPTOM METRICS
+2025-12-05 23:19:08,698 - gemini_validation - INFO - ================================================================================
+2025-12-05 23:19:08,699 - gemini_validation - INFO - Per-Symptom Overall Precision: 0.2662
+2025-12-05 23:19:08,699 - gemini_validation - INFO - Per-Symptom Overall Recall: 0.3605
+2025-12-05 23:19:08,700 - gemini_validation - INFO - Per-Symptom Overall F1: 0.3062
+2025-12-05 23:19:08,701 - gemini_validation - INFO - 
+Per-symptom metrics:
+2025-12-05 23:19:08,701 - gemini_validation - INFO - Symptom              Train%   Val%     Precision  Recall     F1         TP     FP     TN     FN    
+2025-12-05 23:19:08,701 - gemini_validation - INFO - ------------------------------------------------------------------------------------------
+2025-12-05 23:19:08,702 - gemini_validation - INFO - 慢性牙髓炎                  5.29%   2.59%    0.0833    0.0952    0.0889     2    22  1057    19
+2025-12-05 23:19:08,702 - gemini_validation - INFO - 根尖周炎                  10.03%  12.59%    0.5000    0.0196    0.0377     2     2   996   100
+2025-12-05 23:19:08,704 - gemini_validation - INFO - 残根                     5.84%   9.88%    0.2877    0.2625    0.2745    21    52   968    59
+2025-12-05 23:19:08,704 - gemini_validation - INFO - 深窝沟                    4.01%   4.69%    0.2414    0.1842    0.2090     7    22  1040    31
+2025-12-05 23:19:08,704 - gemini_validation - INFO - 深龋                    59.52%  57.16%    0.5450    0.5097    0.5268   236   197   440   227
+2025-12-05 23:19:08,705 - gemini_validation - INFO - 牙髓炎                    9.06%   7.78%    0.2222    0.0635    0.0988     4    14  1023    59
+2025-12-05 23:19:08,707 - gemini_validation - INFO - "" (empty/uncertain)   6.26%   5.31%    0.0388    0.4651    0.0716    20   496   561    23
+2025-12-05 23:19:08,713 - gemini_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/gemini/models_gemini_2.5_flash_symptom_only1_20251205_231908.json
+2025-12-05 23:19:08,714 - gemini_validation - INFO - ============================================================
+2025-12-05 23:19:08,715 - gemini_validation - INFO - 
+============================================================
+2025-12-05 23:19:08,715 - gemini_validation - INFO - VALIDATION COMPLETE
+2025-12-05 23:19:08,716 - gemini_validation - INFO - ============================================================
+2025-12-05 23:19:08,717 - gemini_validation - INFO - Overall Precision: 0.4840, Overall Recall: 0.3358, Overall F1: 0.3965

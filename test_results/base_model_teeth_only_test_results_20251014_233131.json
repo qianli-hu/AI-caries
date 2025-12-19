@@ -1,0 +1,1796 @@
+{
+  "summary": {
+    "total_samples": 36,
+    "sample_accuracy": 0.0,
+    "count_accuracy": 0.08333333333333333,
+    "left_accuracy": 0.027777777777777776,
+    "right_accuracy": 0.027777777777777776,
+    "tooth_accuracy": 0.3527777777777778,
+    "total_teeth": 360,
+    "correct_teeth": 127
+  },
+  "jaw_variation_metrics": {
+    "upper_original": {
+      "total_samples": 7,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 70,
+      "correct_teeth": 21,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.3
+    },
+    "lower_shift": {
+      "total_samples": 3,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 1,
+      "right_correct": 1,
+      "total_teeth": 30,
+      "correct_teeth": 15,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.3333333333333333,
+      "right_accuracy": 0.3333333333333333,
+      "tooth_accuracy": 0.5
+    },
+    "upper_shift": {
+      "total_samples": 9,
+      "correct_samples": 0,
+      "count_correct": 3,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 90,
+      "correct_teeth": 45,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.3333333333333333,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.5
+    },
+    "lower_tilt": {
+      "total_samples": 8,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 80,
+      "correct_teeth": 24,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.3
+    },
+    "lower_original": {
+      "total_samples": 5,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 50,
+      "correct_teeth": 19,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.38
+    },
+    "upper_tilt": {
+      "total_samples": 4,
+      "correct_samples": 0,
+      "count_correct": 0,
+      "left_correct": 0,
+      "right_correct": 0,
+      "total_teeth": 40,
+      "correct_teeth": 3,
+      "sample_accuracy": 0.0,
+      "count_accuracy": 0.0,
+      "left_accuracy": 0.0,
+      "right_accuracy": 0.0,
+      "tooth_accuracy": 0.075
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "61-王怀煦 2024-11-5全麻_upper_original",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, true, true, false],\n  \"right\": [true, true, true, true, true, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 5,
+        "left_errors": 1,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "183-赵一朵 2021-11-9全麻_lower_shift",
+      "ground_truth": {
+        "count": 5,
+        "left": [
+          true,
+          false,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing any signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as \"True\" since there are no signs of damage or problems.\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0, which matches the total number of true values across both lists (0).\n\n**Final Output:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```\n\nThis output indicates that there are no teeth showing any signs of dental problems or abnormalities in the provided image.",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 5,
+        "left_errors": 2,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 5
+      }
+    },
+    {
+      "id": "345-李苡泽 2024-12-25全麻_upper_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n     - Tooth F: Not present\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n     - Tooth F: Not present\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Left Side: [True, True, True, True, True, False]\n   - **Right Side:**\n     - Right Side: [True, True, True, True, True, False]\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n     - Tooth F: False\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n     - Tooth F: False\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The total number of true values is 5 (one for each tooth).\n\n6. **Output Format:**\n   {\n     \"count\": 5,\n     \"left\": [True, True, True, True, True, False],\n     \"right\": [True, True, True, True, True, False]\n   }\n\nThis analysis confirms that there are no teeth showing signs of damage or problems in either the left or right side of the image.",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "176-赵承赋 2025-4-11全麻_upper_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, false, false, false, false],\n  \"right\": [true, true, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 3,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 4
+      }
+    },
+    {
+      "id": "112-许琳 2021-6-15全麻_upper_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, false, false, false],\n  \"right\": [true, true, true, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 2,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 6
+      }
+    },
+    {
+      "id": "138-游鑫岳 2022-8-2全麻_lower_tilt",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing any signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as true (damaged).\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0, which matches the total number of true values (5).\n\n6. **Output Format:**\n   {\n     \"count\": 0,\n     \"left\": [true, true, true, true, true],\n     \"right\": [true, true, true, true, true]\n   }\n\n**Final Output:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 6,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "76-王一龙 2024-7-19全麻_lower_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 5,
+        "right_errors": 5,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "375-刘易阳 2024-11-14全麻_lower_original",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 3,
+        "left_errors": 2,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 6
+      }
+    },
+    {
+      "id": "243-程彧菲 2020-8-7全麻_lower_tilt",
+      "ground_truth": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, false, false, false],\n  \"right\": [false, true, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 3,
+        "left_errors": 2,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 7
+      }
+    },
+    {
+      "id": "241-程诺 2024-11-26全麻_lower_tilt",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing any signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as true (damaged).\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0, which matches the total number of true values (5).\n\n**Output Format:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```\n\nThis output indicates that there are no teeth showing any signs of damage or problems in either the left or right side of the image.",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 1,
+        "right_errors": 1,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "382-刘子悦 2021-12-10全麻_lower_tilt",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          true,
+          true,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, false, false],\n  \"right\": [false, true, true, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 2,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 5
+      }
+    },
+    {
+      "id": "277-苟翌航 2024-8-6全麻_upper_tilt",
+      "ground_truth": {
+        "count": 9,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 9,
+        "left_errors": 4,
+        "right_errors": 5,
+        "total_teeth": 10,
+        "correct_teeth": 1
+      }
+    },
+    {
+      "id": "113-许晚夏 2024-4-7全麻_lower_original",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 6,
+        "left_errors": 3,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 4
+      }
+    },
+    {
+      "id": "23-石梦婷 2022-7-12全麻_upper_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 4,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 4,\n  \"left\": [true, true, true, true, true, false],\n  \"right\": [true, true, true, true, true, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 6,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 10
+      }
+    },
+    {
+      "id": "125-杨杨 2024-6-25全麻_upper_tilt",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "437-代靖羽-2024-11-13全麻_upper_original",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "197-朱嘉铭 2025-3-20全麻_lower_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": true,
+        "right_list_correct": true,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 10
+      }
+    },
+    {
+      "id": "426-张云菘-2019-10-22全麻（缺2）_upper_shift",
+      "ground_truth": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 0,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 10
+      }
+    },
+    {
+      "id": "122-杨翔宇 2024-10-29全麻_lower_tilt",
+      "ground_truth": {
+        "count": 9,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step-by-step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as \"True\" since there are no signs of damage or problems.\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of true values is 5 for both the left and right sides.\n\n6. **Output Format:**\n   {\n     \"count\": 5,\n     \"left\": [true, true, true, true, true],\n     \"right\": [true, true, true, true, true]\n   }\n\n**Final Output:**\n\n```json\n{\n  \"count\": 5,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 9,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "375-刘易阳 2024-11-14全麻_upper_original",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "326-雷瑞泽 2024-11-15全麻（缺2）_upper_tilt",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 5,
+        "right_errors": 5,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "395-吕芯语 2021-11-16全麻_lower_tilt",
+      "ground_truth": {
+        "count": 6,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 6,
+        "left_errors": 3,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 4
+      }
+    },
+    {
+      "id": "282-郭舒阳 2022-11-4全麻_upper_shift",
+      "ground_truth": {
+        "count": 7,
+        "left": [
+          true,
+          true,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 4,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 3
+      }
+    },
+    {
+      "id": "309-贾祖研 2025-3-27全麻_lower_tilt",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing any signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as true (damaged).\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0, which matches the total number of true values (5).\n\n6. **Output Format:**\n   {\n     \"count\": 0,\n     \"left\": [true, true, true, true, true],\n     \"right\": [true, true, true, true, true]\n   }\n\n**Final Output:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true],\n  \"right\": [true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "416-潘楷昕 2025-1-10全麻_lower_original",
+      "ground_truth": {
+        "count": 4,
+        "left": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, false, false, false],\n  \"right\": [false, true, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 1,
+        "left_errors": 5,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 3
+      }
+    },
+    {
+      "id": "406-孟辛 2024-6-28全麻_upper_shift",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 3,
+        "left": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 3,\n  \"left\": [true, true, true, false, false, false],\n  \"right\": [true, true, true, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 2,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 6
+      }
+    },
+    {
+      "id": "84-王泽一 2024-12-10全麻_upper_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 5,
+        "right_errors": 5,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "168-张云乔 2025-2-27全麻_upper_original",
+      "ground_truth": {
+        "count": 7,
+        "left": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 7,
+        "left_errors": 4,
+        "right_errors": 3,
+        "total_teeth": 10,
+        "correct_teeth": 3
+      }
+    },
+    {
+      "id": "204-吴沐宸-2019-9-29-全麻（缺1）_upper_shift",
+      "ground_truth": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n     - Tooth F: Not present\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n     - Tooth F: Not present\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Left Side: [True, True, True, True, True, False]\n   - **Right Side:**\n     - Right Side: [True, True, True, True, True, False]\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n     - Tooth F: False\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n     - Tooth F: False\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The total number of true values is 5 (one for each tooth).\n\n**Final Output:**\n\n```json\n{\n  \"count\": 5,\n  \"left\": [True, True, True, True, True, False],\n  \"right\": [True, True, True, True, True, False]\n}\n```\n\nThis output indicates that there are 5 teeth showing signs of damage or problems on both the left and right sides of the image.",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 0,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "155-张睿晗 2022-7-26全麻（缺2）_upper_shift",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          false,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 8,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 8,\n  \"left\": [true, true, true, true, true, false],\n  \"right\": [true, true, true, true, true, false]\n}\n```",
+      "metrics": {
+        "count_correct": true,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 0,
+        "left_errors": 2,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 8
+      }
+    },
+    {
+      "id": "380-刘泽宣 2022-6-21全麻_upper_shift",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "101-吴奕儒 2024-2-29全麻_lower_tilt",
+      "ground_truth": {
+        "count": 4,
+        "left": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step by step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as true (damaged).\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0.\n\n6. **Output Format:**\n   ```json\n   {\n     \"count\": 0,\n     \"left\": [true, true, true, true, true, true],\n     \"right\": [true, true, true, true, true, true]\n   }\n   ```\n\n**Final Output:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true, true],\n  \"right\": [true, true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 4,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "440-王语茗-2024-3-22全麻_upper_shift",
+      "ground_truth": {
+        "count": 8,
+        "left": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 8,
+        "left_errors": 4,
+        "right_errors": 4,
+        "total_teeth": 10,
+        "correct_teeth": 2
+      }
+    },
+    {
+      "id": "5-祁炳辰 2024-11-1全麻_lower_original",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {},
+      "raw_response": "To analyze the given image, I will follow the instructions step-by-step:\n\n1. **Analyze Teeth from Center to Lateral (A to E, or A to F if 6th tooth is present):**\n   - **Left Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n   - **Right Side:**\n     - Tooth A: Healthy\n     - Tooth B: Healthy\n     - Tooth C: Healthy\n     - Tooth D: Healthy\n     - Tooth E: Healthy\n\n2. **Count the Total Number of Affected Teeth:**\n   - There are no teeth showing signs of damage or problems in either the left or right side.\n\n3. **Create Two Lists: \"left\" (left side teeth) and \"right\" (right side teeth) - each containing teeth A-E or A-F for their respective side:**\n   - **Left Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n   - **Right Side:**\n     - Tooth A: True\n     - Tooth B: True\n     - Tooth C: True\n     - Tooth D: True\n     - Tooth E: True\n\n4. **Mark each tooth as true if damaged, false if healthy:**\n   - All teeth are marked as true (damaged).\n\n5. **Ensure the count matches the total number of true values across both lists:**\n   - The count of affected teeth is 0.\n\n6. **Output Format:**\n   {\n     \"count\": 0,\n     \"left\": [true, true, true, true, true, true],\n     \"right\": [true, true, true, true, true, true]\n   }\n\n**Final Output:**\n\n```json\n{\n  \"count\": 0,\n  \"left\": [true, true, true, true, true, true],\n  \"right\": [true, true, true, true, true, true]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 0,
+        "right_errors": 0,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "365-刘柄硕 2024-7-26全麻_upper_tilt",
+      "ground_truth": {
+        "count": 10,
+        "left": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "right": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 10,
+        "left_errors": 5,
+        "right_errors": 5,
+        "total_teeth": 10,
+        "correct_teeth": 0
+      }
+    },
+    {
+      "id": "269-高铭初 2024-4-12全麻_lower_original",
+      "ground_truth": {
+        "count": 4,
+        "left": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          true,
+          true
+        ]
+      },
+      "prediction": {
+        "count": 0,
+        "left": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "right": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+        ]
+      },
+      "raw_response": "```json\n{\n  \"count\": 0,\n  \"left\": [false, false, false, false, false, false],\n  \"right\": [false, false, false, false, false, false]\n}\n```",
+      "metrics": {
+        "count_correct": false,
+        "left_list_correct": false,
+        "right_list_correct": false,
+        "sample_correct": false,
+        "count_error": 4,
+        "left_errors": 2,
+        "right_errors": 2,
+        "total_teeth": 10,
+        "correct_teeth": 6
+      }
+    }
+  ]
+}

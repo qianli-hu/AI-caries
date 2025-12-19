@@ -1,0 +1,143 @@
+{
+  "summary": [
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Overall",
+      "tooth_index": -1
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Left_E",
+      "tooth_index": 0
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Left_D",
+      "tooth_index": 1
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Left_C",
+      "tooth_index": 2
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Left_B",
+      "tooth_index": 3
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Left_A",
+      "tooth_index": 4
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Right_A",
+      "tooth_index": 5
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Right_B",
+      "tooth_index": 6
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Right_C",
+      "tooth_index": 7
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Right_D",
+      "tooth_index": 8
+    },
+    {
+      "TP": 0,
+      "FP": 0,
+      "TN": 0,
+      "FN": 0,
+      "Precision": 0.0,
+      "Recall": 0.0,
+      "F1": 0.0,
+      "tooth_name": "Right_E",
+      "tooth_index": 9
+    }
+  ],
+  "detailed_predictions": [],
+  "metadata": {
+    "total_samples": 0,
+    "checkpoint_path": "/home/qianli/data/code/Qwen2-VL-Finetune/output/3B/testing_lora_teeth_only2/checkpoint-831",
+    "validation_data_path": "/home/qianli/data/code/Qwen2-VL-Finetune/data/val_teeth_only2.json",
+    "tooth_order": [
+      "Left_E",
+      "Left_D",
+      "Left_C",
+      "Left_B",
+      "Left_A",
+      "Right_A",
+      "Right_B",
+      "Right_C",
+      "Right_D",
+      "Right_E"
+    ]
+  }
+}

@@ -1,0 +1,651 @@
+2025-11-20 04:52:17,382 - o4mini_validation - INFO - Starting validation for gpt-4o-mini
+2025-11-20 04:52:17,382 - o4mini_validation - INFO - Loading dataset: /home/qianli/data/code/Qwen2-VL-Finetune/data/val_teeth_only4.json
+2025-11-20 04:52:17,383 - o4mini_validation - INFO - Found 110 samples in dataset
+2025-11-20 04:52:17,383 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 1/110: 432-徐弈博-2024-01-12全麻_upper_original
+2025-11-20 04:52:17,383 - o4mini_validation - INFO - Progress: 1/110 samples processed
+2025-11-20 04:52:18,777 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:18,778 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 2/110: 432-徐弈博-2024-01-12全麻_lower_original
+2025-11-20 04:52:22,015 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:22,016 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 3/110: 265-冯昱人 2024-11-12全麻_upper_original
+2025-11-20 04:52:25,176 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:25,178 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 4/110: 265-冯昱人 2024-11-12全麻_lower_original
+2025-11-20 04:52:27,703 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:27,704 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 5/110: 208-白米栖-2024-11-28全麻_upper_original
+2025-11-20 04:52:31,960 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:31,962 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 6/110: 208-白米栖-2024-11-28全麻_lower_original
+2025-11-20 04:52:33,173 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:33,174 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 7/110: 120-杨千艺 2024-3-1全麻_upper_original
+2025-11-20 04:52:37,447 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:37,448 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 8/110: 120-杨千艺 2024-3-1全麻_lower_original
+2025-11-20 04:52:40,597 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:40,598 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 9/110: 18-任梓逸 2024-1-4全麻_upper_original
+2025-11-20 04:52:42,448 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:42,452 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 10/110: 18-任梓逸 2024-1-4全麻_lower_original
+2025-11-20 04:52:42,452 - o4mini_validation - INFO - Progress: 10/110 samples processed
+2025-11-20 04:52:45,221 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:45,222 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 11/110: 160-张一辰 2023-6-13全麻_upper_original
+2025-11-20 04:52:48,767 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:48,768 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 12/110: 160-张一辰 2023-6-13全麻_lower_original
+2025-11-20 04:52:52,119 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:52,120 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 13/110: 52-万梓萌 2024-10-18全麻_upper_original
+2025-11-20 04:52:54,648 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:54,649 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 14/110: 52-万梓萌 2024-10-18全麻_lower_original
+2025-11-20 04:52:57,711 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:52:57,712 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 15/110: 164-张艺凡 2024-11-4全麻（缺2）_upper_original
+2025-11-20 04:53:00,914 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:00,915 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 16/110: 164-张艺凡 2024-11-4全麻（缺2）_lower_original
+2025-11-20 04:53:04,027 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:04,028 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 17/110: 343-李忻晔 2023-2-9全麻_upper_original
+2025-11-20 04:53:07,725 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:07,726 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 18/110: 343-李忻晔 2023-2-9全麻_lower_original
+2025-11-20 04:53:10,838 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:10,839 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 19/110: 406-孟辛 2024-6-28全麻_upper_original
+2025-11-20 04:53:12,889 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:12,889 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 20/110: 406-孟辛 2024-6-28全麻_lower_original
+2025-11-20 04:53:12,890 - o4mini_validation - INFO - Progress: 20/110 samples processed
+2025-11-20 04:53:15,639 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:15,640 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 21/110: 62-王佳宇 2024-5-30全麻（缺2）_upper_original
+2025-11-20 04:53:18,789 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:18,790 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 22/110: 62-王佳宇 2024-5-30全麻（缺2）_lower_original
+2025-11-20 04:53:22,005 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:22,006 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 23/110: 84-王泽一 2024-12-10全麻_upper_original
+2025-11-20 04:53:25,376 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:25,377 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 24/110: 84-王泽一 2024-12-10全麻_lower_original
+2025-11-20 04:53:27,653 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:27,654 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 25/110: 132-姚芊彤 2024-11-8全麻_upper_original
+2025-11-20 04:53:30,375 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:30,376 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 26/110: 132-姚芊彤 2024-11-8全麻_lower_original
+2025-11-20 04:53:33,094 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:33,098 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 27/110: 122-杨翔宇 2024-10-29全麻_upper_original
+2025-11-20 04:53:36,529 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:36,530 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 28/110: 122-杨翔宇 2024-10-29全麻_lower_original
+2025-11-20 04:53:39,624 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:39,625 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 29/110: 322-孔德翌 2024-11-27全麻_upper_original
+2025-11-20 04:53:42,639 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:42,641 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 30/110: 322-孔德翌 2024-11-27全麻_lower_original
+2025-11-20 04:53:42,642 - o4mini_validation - INFO - Progress: 30/110 samples processed
+2025-11-20 04:53:46,059 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:46,060 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 31/110: 14-任维祯 2024-4-12全麻_upper_original
+2025-11-20 04:53:48,337 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:48,337 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 32/110: 14-任维祯 2024-4-12全麻_lower_original
+2025-11-20 04:53:51,596 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:51,597 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 33/110: 202-周书安-2019-10-9全麻（缺2）_upper_original
+2025-11-20 04:53:54,581 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:54,582 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 34/110: 202-周书安-2019-10-9全麻（缺2）_lower_original
+2025-11-20 04:53:57,611 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:53:57,612 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 35/110: 60-王婳仪 2021-6-10全麻_upper_original
+2025-11-20 04:54:00,658 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:00,659 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 36/110: 60-王婳仪 2021-6-10全麻_lower_original
+2025-11-20 04:54:03,414 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:03,415 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 37/110: 66-王静怡 2022-5-24全麻_upper_original
+2025-11-20 04:54:07,235 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:07,236 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 38/110: 66-王静怡 2022-5-24全麻_lower_original
+2025-11-20 04:54:09,851 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:09,852 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 39/110: 386-柳汐晗雪 2024-10-31全麻_upper_original
+2025-11-20 04:54:13,264 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:13,265 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 40/110: 386-柳汐晗雪 2024-10-31全麻_lower_original
+2025-11-20 04:54:13,266 - o4mini_validation - INFO - Progress: 40/110 samples processed
+2025-11-20 04:54:15,656 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:15,657 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 41/110: 277-苟翌航 2024-8-6全麻_upper_original
+2025-11-20 04:54:18,552 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:18,553 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 42/110: 277-苟翌航 2024-8-6全麻_lower_original
+2025-11-20 04:54:21,946 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:21,947 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 43/110: 248-党奕皓 2021-9-16全麻_upper_original
+2025-11-20 04:54:24,678 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:24,679 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 44/110: 248-党奕皓 2021-9-16全麻_lower_original
+2025-11-20 04:54:28,335 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:28,336 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 45/110: 363-林霄 2025-1-22全麻_upper_original
+2025-11-20 04:54:30,674 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:30,675 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 46/110: 363-林霄 2025-1-22全麻_lower_original
+2025-11-20 04:54:34,247 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:34,251 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 47/110: 171-张子优 2022-5-24全麻_upper_original
+2025-11-20 04:54:35,604 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:35,604 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:35,945 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:35,945 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:36,299 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:36,299 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:54:39,984 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:39,985 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 48/110: 171-张子优 2022-5-24全麻_lower_original
+2025-11-20 04:54:42,896 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:42,897 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 49/110: 58-王皓宸 2024-11-14全麻_upper_original
+2025-11-20 04:54:44,533 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:44,533 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:44,922 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:44,922 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.137000 seconds
+2025-11-20 04:54:46,209 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:46,212 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 50/110: 58-王皓宸 2024-11-14全麻_lower_original
+2025-11-20 04:54:46,213 - o4mini_validation - INFO - Progress: 50/110 samples processed
+2025-11-20 04:54:47,541 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:47,542 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:47,876 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:47,877 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:48,264 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:48,264 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:54:51,975 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:51,976 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 51/110: 146-张翰枭 2024-11-21全麻_upper_original
+2025-11-20 04:54:53,588 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:53,588 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.063000 seconds
+2025-11-20 04:54:54,681 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:54:54,682 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 52/110: 146-张翰枭 2024-11-21全麻_lower_original
+2025-11-20 04:54:56,578 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:56,579 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:56,966 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:56,967 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:54:57,369 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:54:57,369 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:00,828 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:00,829 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 53/110: 402-马煜惠 2024-10-22全麻_upper_original
+2025-11-20 04:55:03,604 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:03,605 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 54/110: 402-马煜惠 2024-10-22全麻_lower_original
+2025-11-20 04:55:05,549 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:05,550 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:05,920 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:05,921 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:06,289 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:06,289 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:09,959 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:09,960 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 55/110: 31-苏屹辰 2025-2-20全麻_upper_original
+2025-11-20 04:55:12,451 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:12,460 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 56/110: 31-苏屹辰 2025-2-20全麻_lower_original
+2025-11-20 04:55:14,611 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:14,612 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:14,947 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:14,947 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.171000 seconds
+2025-11-20 04:55:16,906 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:16,907 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 57/110: 299-胡伊静 2024-9-3全麻_upper_original
+2025-11-20 04:55:17,591 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:17,591 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:17,985 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:17,985 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:18,328 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:18,329 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:21,642 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:21,643 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 58/110: 299-胡伊静 2024-9-3全麻_lower_original
+2025-11-20 04:55:23,553 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:23,553 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.151000 seconds
+2025-11-20 04:55:25,082 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:25,085 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 59/110: 266-付文轩 2023-1-31全麻_upper_original
+2025-11-20 04:55:26,582 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:26,583 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:26,916 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:26,916 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:27,286 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:27,287 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:30,750 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:30,751 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 60/110: 266-付文轩 2023-1-31全麻_lower_original
+2025-11-20 04:55:30,752 - o4mini_validation - INFO - Progress: 60/110 samples processed
+2025-11-20 04:55:33,561 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:33,562 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 61/110: 49-田兆桐 2022-2-15全麻_upper_original
+2025-11-20 04:55:35,598 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:35,598 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:35,980 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:35,981 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:36,352 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:36,353 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:40,020 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:40,021 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 62/110: 49-田兆桐 2022-2-15全麻_lower_original
+2025-11-20 04:55:42,350 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:42,351 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 63/110: 357-梁恒硕 2022-5-12全麻_upper_original
+2025-11-20 04:55:44,624 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:44,625 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:45,023 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:45,023 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.195000 seconds
+2025-11-20 04:55:46,827 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:46,828 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 64/110: 357-梁恒硕 2022-5-12全麻_lower_original
+2025-11-20 04:55:48,536 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:48,537 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 65/110: 29-宋奕杉 2021-6-9全麻_upper_original
+2025-11-20 04:55:50,697 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:50,698 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:51,104 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:51,105 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:51,479 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:51,479 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:55:53,564 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:53,564 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.216000 seconds
+2025-11-20 04:55:56,004 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:56,005 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 66/110: 29-宋奕杉 2021-6-9全麻_lower_original
+2025-11-20 04:55:57,732 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:55:57,733 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 67/110: 364-刘秉华 2024-3-29全麻_upper_original
+2025-11-20 04:55:59,579 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:59,579 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:55:59,977 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:55:59,978 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:00,327 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:00,327 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:03,633 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:03,634 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 68/110: 364-刘秉华 2024-3-29全麻_lower_original
+2025-11-20 04:56:05,576 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:05,577 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:05,961 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:05,961 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:06,331 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:06,331 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:09,658 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:09,659 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 69/110: 97-温皓宸 2022-4-12全麻_upper_original
+2025-11-20 04:56:12,700 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:12,701 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 70/110: 97-温皓宸 2022-4-12全麻_lower_original
+2025-11-20 04:56:12,701 - o4mini_validation - INFO - Progress: 70/110 samples processed
+2025-11-20 04:56:14,598 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:14,598 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:14,952 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:14,952 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:16,377 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:16,377 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 71/110: 359-梁怿晗 2022-6-10全麻_upper_original
+2025-11-20 04:56:17,585 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:17,586 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:17,921 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:17,921 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:18,260 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:18,260 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:21,967 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:21,968 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 72/110: 359-梁怿晗 2022-6-10全麻_lower_original
+2025-11-20 04:56:23,602 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:23,603 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.256000 seconds
+2025-11-20 04:56:25,468 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:25,469 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 73/110: 431-崔一诺-2025-4-8全麻_upper_original
+2025-11-20 04:56:26,670 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:26,670 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:27,044 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:27,044 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:27,402 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:27,402 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:30,419 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:30,420 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 74/110: 431-崔一诺-2025-4-8全麻_lower_original
+2025-11-20 04:56:34,168 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:34,169 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 75/110: 40-孙煊策 2024-1-25全麻_upper_original
+2025-11-20 04:56:35,594 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:35,595 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:35,979 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:35,979 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:36,323 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:36,324 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:39,715 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:39,716 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 76/110: 40-孙煊策 2024-1-25全麻_lower_original
+2025-11-20 04:56:42,652 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:42,653 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 77/110: 330-李佳臻 2021-8-27全麻_upper_original
+2025-11-20 04:56:44,635 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:44,635 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:44,979 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:44,979 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:45,357 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:45,358 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:56:49,331 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:49,332 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 78/110: 330-李佳臻 2021-8-27全麻_lower_original
+2025-11-20 04:56:52,013 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:52,016 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 79/110: 193-周雯熙 2022-5-16全麻_upper_original
+2025-11-20 04:56:53,629 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:53,629 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:54,775 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:56:54,786 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 80/110: 193-周雯熙 2022-5-16全麻_lower_original
+2025-11-20 04:56:54,786 - o4mini_validation - INFO - Progress: 80/110 samples processed
+2025-11-20 04:56:56,614 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:56,615 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:56,981 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:56,982 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:56:57,345 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:56:57,345 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:00,689 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:00,690 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 81/110: 251-董翎烁 2024-12-27全麻（缺2）_upper_original
+2025-11-20 04:57:03,731 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:03,732 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 82/110: 251-董翎烁 2024-12-27全麻（缺2）_lower_original
+2025-11-20 04:57:05,626 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:05,626 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:05,991 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:05,991 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:06,386 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:06,387 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:09,656 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:09,658 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 83/110: 281-郭涵宇 2024-2-1全麻_upper_original
+2025-11-20 04:57:12,297 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:12,299 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 84/110: 281-郭涵宇 2024-2-1全麻_lower_original
+2025-11-20 04:57:14,666 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:14,667 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:15,060 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:15,061 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:15,429 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:15,429 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:18,564 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:18,565 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 85/110: 112-许琳 2021-6-15全麻_upper_original
+2025-11-20 04:57:21,717 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:21,718 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 86/110: 112-许琳 2021-6-15全麻_lower_original
+2025-11-20 04:57:23,663 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:23,663 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:25,644 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:25,644 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 87/110: 103-喜欢 2024-11-14全麻_upper_original
+2025-11-20 04:57:28,158 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:28,159 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 88/110: 103-喜欢 2024-11-14全麻_lower_original
+2025-11-20 04:57:29,646 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:29,646 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:30,011 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:30,012 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:30,353 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:30,354 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:34,096 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:34,097 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 89/110: 76-王一龙 2024-7-19全麻_upper_original
+2025-11-20 04:57:35,694 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:35,694 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:36,050 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:36,051 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:36,391 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:36,391 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:40,338 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:40,339 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 90/110: 76-王一龙 2024-7-19全麻_lower_original
+2025-11-20 04:57:40,340 - o4mini_validation - INFO - Progress: 90/110 samples processed
+2025-11-20 04:57:42,830 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:42,831 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 91/110: 409-莫煜桐 2022-2-22全麻_upper_original
+2025-11-20 04:57:44,614 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:44,614 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:45,005 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:45,005 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:45,341 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:45,341 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:57:48,976 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:48,977 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 92/110: 409-莫煜桐 2022-2-22全麻_lower_original
+2025-11-20 04:57:51,676 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:51,677 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 93/110: 258-杜乐成 2022-9-23全麻_upper_original
+2025-11-20 04:57:53,629 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:53,629 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:54,002 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:54,002 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.129000 seconds
+2025-11-20 04:57:55,548 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:57:55,549 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 94/110: 258-杜乐成 2022-9-23全麻_lower_original
+2025-11-20 04:57:56,902 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:56,903 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:57,323 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:57,323 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:57:57,658 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:57:57,659 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:00,681 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:00,682 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 95/110: 101-吴奕儒 2024-2-29全麻_upper_original
+2025-11-20 04:58:02,713 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:02,713 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.010000 seconds
+2025-11-20 04:58:04,096 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:04,098 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 96/110: 101-吴奕儒 2024-2-29全麻_lower_original
+2025-11-20 04:58:05,633 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:05,634 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:06,103 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:06,104 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:06,528 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:06,528 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:09,562 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:09,563 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 97/110: 292-何婉然 2024-5-31全麻_upper_original
+2025-11-20 04:58:12,909 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:12,910 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 98/110: 292-何婉然 2024-5-31全麻_lower_original
+2025-11-20 04:58:14,678 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:14,678 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:15,022 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:15,022 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:15,362 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:15,363 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:18,894 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:18,894 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 99/110: 413-聂祺林 2025-2-25全麻_upper_original
+2025-11-20 04:58:21,784 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:21,785 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 100/110: 413-聂祺林 2025-2-25全麻_lower_original
+2025-11-20 04:58:21,785 - o4mini_validation - INFO - Progress: 100/110 samples processed
+2025-11-20 04:58:23,639 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:23,640 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:24,049 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:24,050 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.151000 seconds
+2025-11-20 04:58:25,276 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:25,277 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 101/110: 326-雷瑞泽 2024-11-15全麻（缺2）_upper_original
+2025-11-20 04:58:26,729 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:26,729 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:27,116 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:27,116 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:27,453 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:27,454 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:32,068 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:32,069 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 102/110: 326-雷瑞泽 2024-11-15全麻（缺2）_lower_original
+2025-11-20 04:58:32,645 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:32,645 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.130000 seconds
+2025-11-20 04:58:34,080 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:34,081 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 103/110: 387-龙姝彤 2024-10-29全麻_upper_original
+2025-11-20 04:58:35,704 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:35,704 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:36,041 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:36,042 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:36,413 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:36,414 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:39,797 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:39,798 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 104/110: 387-龙姝彤 2024-10-29全麻_lower_original
+2025-11-20 04:58:42,899 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:42,900 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 105/110: 189-周皓宸 2025-1-21全麻_upper_original
+2025-11-20 04:58:44,694 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:44,695 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:45,075 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:45,075 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:45,410 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:45,410 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:58:49,165 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:49,166 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 106/110: 189-周皓宸 2025-1-21全麻_lower_original
+2025-11-20 04:58:51,725 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:51,726 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 107/110: 439-李柏真-2025-4-3全麻_upper_original
+2025-11-20 04:58:53,667 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:53,668 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:54,050 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:54,051 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.222000 seconds
+2025-11-20 04:58:55,801 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:58:55,801 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 108/110: 439-李柏真-2025-4-3全麻_lower_original
+2025-11-20 04:58:56,695 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:56,695 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:57,063 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:57,064 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:58:57,454 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:58:57,455 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:59:00,597 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:59:00,598 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 109/110: 185-赵云开 2022-6-30全麻_upper_original
+2025-11-20 04:59:02,670 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:59:02,670 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.186000 seconds
+2025-11-20 04:59:04,262 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:59:04,263 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 110/110: 185-赵云开 2022-6-30全麻_lower_original
+2025-11-20 04:59:04,263 - o4mini_validation - INFO - Progress: 110/110 samples processed
+2025-11-20 04:59:05,714 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:59:05,714 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:59:06,110 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:59:06,111 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.264000 seconds
+2025-11-20 04:59:06,489 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 04:59:06,490 - o4mini_validation - WARNING - Rate limit hit (attempt 1/6). Sleeping 1.00s
+2025-11-20 04:59:10,282 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 04:59:10,283 - o4mini_validation - INFO - Processed 110 valid samples
+2025-11-20 04:59:10,283 - o4mini_validation - INFO - ============================================================
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - GPT-4O-MINI VALIDATION RESULTS
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - ============================================================
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Samples tested: 110
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Overall Precision: 0.8353
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Overall Recall: 0.4733
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total TP: 426
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total FP: 84
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total TN: 116
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total FN: 474
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total input tokens: 1571735
+2025-11-20 04:59:10,284 - o4mini_validation - INFO - Total output tokens: 3827
+2025-11-20 04:59:10,285 - o4mini_validation - INFO - Estimated cost: $0.2381
+2025-11-20 04:59:10,286 - o4mini_validation - INFO - Results saved to: /home/qianli/data/code/Qwen2-VL-Finetune/output/validation_result/o4mini/gpt-4o-mini_val_teeth_only4_20251120_045910.json
+2025-11-20 04:59:10,287 - o4mini_validation - INFO - ============================================================
+2025-11-20 04:59:10,287 - o4mini_validation - INFO - gpt-4o-mini: Precision=0.8353, Recall=0.4733
+2025-11-20 05:02:38,934 - o4mini_validation - INFO - 
+============================================================
+2025-11-20 05:02:38,934 - o4mini_validation - INFO - Starting validation for gpt-4o-mini
+2025-11-20 05:02:38,934 - o4mini_validation - INFO - ============================================================
+2025-11-20 05:02:38,961 - o4mini_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-20 05:02:38,962 - o4mini_validation - INFO - Found 67 samples in dataset for gpt-4o-mini
+2025-11-20 05:02:38,962 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-20 05:02:38,962 - o4mini_validation - INFO - Progress: 1/67 samples processed
+2025-11-20 05:02:38,962 - o4mini_validation - INFO - Detected dataset format: val6_corrected
+2025-11-20 05:02:40,533 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:40,538 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 2/67: 281-郭涵宇 2024-2-1全麻_lower_teeth_single
+2025-11-20 05:02:42,313 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:42,314 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 3/67: 198-朱欣严 2025-3-21全麻_lower_teeth_single
+2025-11-20 05:02:43,612 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:43,613 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 4/67: 435- 邱梓皓-2025-1-17全麻_upper_teeth_single
+2025-11-20 05:02:45,961 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:45,962 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 5/67: 156-张芯语 2022-6-23全麻_lower_teeth_combined
+2025-11-20 05:02:55,404 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:55,405 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 6/67: 218-曹汐睿 2024-11-18全麻_upper_teeth_combined
+2025-11-20 05:02:57,245 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:57,251 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 7/67: 298-胡婉萱 2022-9-2全麻_upper_teeth_single
+2025-11-20 05:02:59,568 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:02:59,569 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 8/67: 207-白昊鑫-2012-7-6全麻_lower_teeth_combined
+2025-11-20 05:03:02,656 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:03:02,657 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 9/67: 270-高栩晨 2025-4-11全麻_upper_teeth_single
+2025-11-20 05:03:04,169 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:03:04,170 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 10/67: 193-周雯熙 2022-5-16全麻_upper_teeth_single
+2025-11-20 05:03:04,170 - o4mini_validation - INFO - Progress: 10/67 samples processed
+2025-11-20 05:03:04,245 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:04,245 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:03:04,602 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:04,602 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:03:04,977 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:15,427 - o4mini_validation - INFO - 
+============================================================
+2025-11-20 05:03:15,427 - o4mini_validation - INFO - Starting validation for gpt-4o-mini
+2025-11-20 05:03:15,427 - o4mini_validation - INFO - ============================================================
+2025-11-20 05:03:15,453 - o4mini_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-20 05:03:15,454 - o4mini_validation - INFO - Found 67 samples in dataset for gpt-4o-mini
+2025-11-20 05:03:15,454 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-20 05:03:15,454 - o4mini_validation - INFO - Progress: 1/67 samples processed
+2025-11-20 05:03:15,454 - o4mini_validation - INFO - Detected dataset format: val6_corrected
+2025-11-20 05:03:15,736 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:15,736 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:03:16,391 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:16,392 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:03:17,143 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:35,894 - o4mini_validation - INFO - 
+============================================================
+2025-11-20 05:03:35,894 - o4mini_validation - INFO - Starting validation for gpt-4o-mini
+2025-11-20 05:03:35,894 - o4mini_validation - INFO - ============================================================
+2025-11-20 05:03:35,919 - o4mini_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-20 05:03:35,920 - o4mini_validation - INFO - Found 67 samples in dataset for gpt-4o-mini
+2025-11-20 05:03:35,920 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-20 05:03:35,920 - o4mini_validation - INFO - Progress: 1/67 samples processed
+2025-11-20 05:03:35,920 - o4mini_validation - INFO - Detected dataset format: val6_corrected
+2025-11-20 05:03:38,247 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:03:38,249 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 2/67: 281-郭涵宇 2024-2-1全麻_lower_teeth_single
+2025-11-20 05:03:39,611 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:03:39,612 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 3/67: 198-朱欣严 2025-3-21全麻_lower_teeth_single
+2025-11-20 05:03:40,917 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:03:40,918 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 4/67: 435- 邱梓皓-2025-1-17全麻_upper_teeth_single
+2025-11-20 05:03:41,097 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:41,098 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:03:41,525 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:03:41,525 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:03:41,890 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:20:55,475 - o4mini_validation - INFO - 
+============================================================
+2025-11-20 05:20:55,475 - o4mini_validation - INFO - Starting validation for gpt-4o-mini
+2025-11-20 05:20:55,475 - o4mini_validation - INFO - ============================================================
+2025-11-20 05:20:55,500 - o4mini_validation - INFO - Loading /home/qianli/data/code/Qwen2-VL-Finetune/data/val6_corrected.json...
+2025-11-20 05:20:55,500 - o4mini_validation - INFO - Found 67 samples in dataset for gpt-4o-mini
+2025-11-20 05:20:55,500 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 1/67: 175-赵博远 2024-7-8全麻_upper_teeth_combined
+2025-11-20 05:20:55,500 - o4mini_validation - INFO - Progress: 1/67 samples processed
+2025-11-20 05:20:55,501 - o4mini_validation - INFO - Detected dataset format: val6_corrected
+2025-11-20 05:20:58,110 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:20:58,111 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 2/67: 281-郭涵宇 2024-2-1全麻_lower_teeth_single
+2025-11-20 05:21:00,175 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:00,176 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 3/67: 198-朱欣严 2025-3-21全麻_lower_teeth_single
+2025-11-20 05:21:02,300 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:02,301 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 4/67: 435- 邱梓皓-2025-1-17全麻_upper_teeth_single
+2025-11-20 05:21:04,675 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:04,676 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 5/67: 156-张芯语 2022-6-23全麻_lower_teeth_combined
+2025-11-20 05:21:08,683 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:08,684 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 6/67: 218-曹汐睿 2024-11-18全麻_upper_teeth_combined
+2025-11-20 05:21:11,603 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:11,604 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 7/67: 298-胡婉萱 2022-9-2全麻_upper_teeth_single
+2025-11-20 05:21:14,417 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:14,418 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 8/67: 207-白昊鑫-2012-7-6全麻_lower_teeth_combined
+2025-11-20 05:21:19,010 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:19,011 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 9/67: 270-高栩晨 2025-4-11全麻_upper_teeth_single
+2025-11-20 05:21:20,838 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:20,839 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 10/67: 193-周雯熙 2022-5-16全麻_upper_teeth_single
+2025-11-20 05:21:20,839 - o4mini_validation - INFO - Progress: 10/67 samples processed
+2025-11-20 05:21:21,441 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:21,442 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:21,800 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:21,801 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:22,238 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:22,238 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:23,678 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:23,678 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:24,049 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:24,049 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:24,795 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:24,796 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:26,081 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:26,082 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:26,441 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:26,442 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:26,766 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:26,767 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:27,874 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:27,874 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:28,196 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:28,196 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:28,539 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:28,539 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:29,624 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:29,624 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:29,989 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:29,990 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:30,366 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:30,366 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:31,458 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:31,459 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:31,817 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:31,817 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:32,175 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:32,176 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:33,260 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:33,260 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:33,597 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:33,597 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:33,932 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:33,932 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:35,066 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:35,066 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:35,455 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:35,455 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:35,812 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:35,812 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:36,887 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:36,887 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:37,211 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:37,211 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.255000 seconds
+2025-11-20 05:21:39,612 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:39,613 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 11/67: 394-吕无忧 2022-11-17全麻_lower_teeth_combined
+2025-11-20 05:21:40,399 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:40,399 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:41,171 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:41,209 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:41,956 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:41,957 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:43,103 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:43,104 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:43,827 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:43,827 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:44,592 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:44,593 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:45,725 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:45,726 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:46,340 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:46,341 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.010000 seconds
+2025-11-20 05:21:48,959 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:48,960 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 12/67: 221-曹艺源 2024-7-12全麻_lower_teeth_combined
+2025-11-20 05:21:52,004 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 200 OK"
+2025-11-20 05:21:52,005 - o4mini_validation - INFO - [gpt-4o-mini] Testing sample 13/67: 270-高栩晨 2025-4-11全麻_lower_teeth_combined
+2025-11-20 05:21:52,660 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:52,660 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:53,431 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:53,432 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:54,105 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:54,105 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:55,372 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:55,372 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:56,041 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:56,041 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:56,707 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:56,708 - o4mini_validation - WARNING - Rate limit hit for gpt-4o-mini. Sleeping 1.00s then retrying...
+2025-11-20 05:21:57,895 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:57,895 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
+2025-11-20 05:21:58,534 - o4mini_validation - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2025-11-20 05:21:58,534 - o4mini_validation - INFO - Retrying request to /chat/completions in 0.485000 seconds
