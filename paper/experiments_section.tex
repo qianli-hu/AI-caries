@@ -1,0 +1,192 @@
+\section{Experiments}
+
+Our experimental evaluation follows a two-stage approach: (1) dataset generation using our standardized extraction pipeline, and (2) model fine-tuning and comparative evaluation against state-of-the-art baselines.
+
+\subsection{Dataset Generation and Statistics}
+
+\subsubsection{Data Collection and Preprocessing}
+
+Our dataset consists of 443 real-world pediatric dental cases collected from clinical practice. After excluding patients with 6th teeth (molars) and invalid data inputs, we retain 363 valid patients for dataset generation. Each case includes structured medical records (Word documents containing diagnosis sections) and corresponding intra-oral photographs. The dataset is divided into two distinct subsets based on the format of the diagnosis documentation:
+
+\begin{itemize}
+    \item \textbf{Image-based diagnoses}: Cases where diagnosis charts are provided as graphical annotations within the Word documents (processed via Step 2a of our pipeline: \texttt{extract\_first\_type.py}).
+    \item \textbf{Text-only diagnoses}: Cases where diagnosis information is provided solely in textual format without graphical charts (processed via Step 2b of our pipeline: \texttt{extract\_second\_type.py}).
+\end{itemize}
+
+\subsubsection{Standardized Data Extraction Pipeline}
+
+We employ a multi-step pipeline to extract and standardize clinical data (implemented in the \texttt{current/} folder):
+
+\begin{enumerate}
+    \item \textbf{Diagnosis extraction}: Extract diagnosis sections (text and images) from Word documents, separating symptoms from their corresponding tooth charts.
+    \item \textbf{Chart processing}: Split full dental charts into upper and lower jaw regions to reduce spatial recognition errors, then process each region using Gemini AI to extract tooth-level annotations.
+    \item \textbf{Data combination}: Merge processed chart data into a standardized 4-quadrant format (upper-left, upper-right, lower-left, lower-right).
+    \item \textbf{Image preprocessing}: Resize patient photos to 600×400 or 400×600 resolution (maintaining aspect ratio) and apply geometric augmentations (small-angle rotations and lateral shifts).
+    \item \textbf{Dataset generation}: Synthesize structured training samples by pairing preprocessed images with standardized tooth annotations.
+\end{enumerate}
+
+\subsubsection{Generated Training Datasets}
+
+Through our standardized data extraction and annotation pipeline, we generate two complementary training datasets:
+
+\begin{enumerate}
+    \item \textbf{Teeth-only dataset} (\texttt{teeth\_only4}): Focuses on identifying healthy vs. affected teeth from intra-oral photographs. The dataset contains 1,612 training samples and 110 validation samples, generated from 363 valid patients with patient-level train/validation splitting.
+    
+    \item \textbf{Symptom-only dataset} (\texttt{symptom\_only1}): Focuses on identifying specific symptoms for affected teeth. The dataset contains 1,892 training samples and 110 validation samples. Symptoms include: 深龋 (deep caries), 中龋 (moderate caries), 浅龋 (shallow caries), 牙髓炎 (pulpitis), 根尖周炎 (apical periodontitis), 残根 (residual root), 残冠 (residual crown), 深窝沟 (deep pit and fissure), 可复性牙髓炎 (reversible pulpitis), 不可复性牙髓炎 (irreversible pulpitis), 慢性牙髓炎 (chronic pulpitis), 外院治疗术后 (post-treatment), 先天缺牙 (congenital missing tooth), 埋藏多生牙 (impacted supernumerary tooth).
+\end{enumerate}
+
+\subsubsection{Data Augmentation Strategy}
+
+Both datasets employ intelligent augmentation strategies to improve model generalization and address class imbalance. The augmentation is applied during the dataset generation phase (implemented in \texttt{generate\_teeth\_only4.py} and \texttt{generate\_symptom\_only1.py}):
+
+\textbf{Teeth-only augmentation}: Samples are augmented based on tooth health patterns, with multipliers determined by category to ensure balanced representation of different clinical scenarios:
+\begin{itemize}
+    \item \texttt{both\_foremost\_false\_high}: 16× multiplier (both outermost teeth healthy with >5 total healthy teeth)
+    \item \texttt{both\_foremost\_false\_low}: 8× multiplier (both outermost teeth healthy with ≤5 total healthy teeth)
+    \item \texttt{both\_second\_ninth\_healthy}: 16× multiplier (2nd and 9th positions healthy)
+    \item \texttt{one\_foremost\_false}: 3× multiplier (one outermost tooth healthy)
+    \item \texttt{at\_least\_8\_healthy}: 2× multiplier (8+ healthy teeth)
+    \item \texttt{other}: 1× (no augmentation)
+\end{itemize}
+
+\textbf{Symptom-only augmentation}: Samples are augmented based on symptom rarity to address the highly imbalanced symptom distribution, with multipliers: 牙髓炎 (2×), 深窝沟 (2×), 慢性牙髓炎 (2×), 根尖周炎 (1×), 残根 (2×). The multiplier is determined by the maximum multiplier among all symptoms present in a jaw, ensuring rare but clinically important symptoms receive adequate representation.
+
+The augmentation strategy ensures balanced representation of clinically important patterns while maintaining data quality through patient-level separation (no data leakage between train and validation sets). Augmentation is applied only to training samples, with validation samples remaining unaugmented.
+
+\subsection{Model Fine-tuning}
+
+\subsubsection{Training Configuration}
+
+We fine-tune \textit{Qwen2.5-VL-3B-Instruct} as the base model, selected for its favorable balance between computational efficiency and multimodal reasoning capability. Fine-tuning is performed using Low-Rank Adaptation (LoRA) with the following hyperparameters:
+
+\begin{itemize}
+    \item LoRA rank: $r = 64$
+    \item LoRA scaling: $\alpha = 16$ (for teeth-only) / $\alpha = 100$ (for symptom-only)
+    \item Dropout rate: $p = 0.05$
+    \item LoRA bias: \texttt{none}
+    \item Optimizer: AdamW with $\beta_1 = 0.9$, $\beta_2 = 0.999$, $\epsilon = 10^{-8}$
+    \item Learning rate: $1.5 \times 10^{-4}$
+    \item Mixed precision: \texttt{bfloat16}
+    \item Maximum sequence length: 32,768 tokens
+    \item Training infrastructure: DeepSpeed ZeRO-3 with single-GPU constraint
+    \item Batch configuration: Global batch size 16, per-device batch size 1, gradient accumulation 16 steps
+\end{itemize}
+
+During fine-tuning, we freeze the vision encoder (\texttt{freeze\_vision\_tower=True}), language backbone (\texttt{freeze\_llm=True}), and update only the multimodal fusion module (merger) along with LoRA adapter parameters. We enable \texttt{vision\_lora} to allow task-specific visual feature learning for pediatric caries detection. Training scripts are located in \texttt{Qwen2-VL/finetuning-scripts/}.
+
+\subsection{Baseline Models}
+
+We evaluate our fine-tuned model against a comprehensive set of state-of-the-art vision-language models in zero-shot settings. All baseline models are evaluated using their official APIs or standard inference pipelines with identical prompts and preprocessing to ensure fair comparison.
+
+\begin{itemize}
+    \item \textbf{Closed-source models}:
+    \begin{itemize}
+        \item GPT-4o (OpenAI) - Latest multimodal model from OpenAI
+        \item GPT-4o-mini (OpenAI) - Smaller, more efficient variant of GPT-4o
+        \item Gemini 2.5 Flash (Google) - Fast multimodal model from Google
+        \item Gemini 3 Pro Preview (Google) - Advanced preview version of Gemini 3
+    \end{itemize}
+    \item \textbf{Open-source models}:
+    \begin{itemize}
+        \item Qwen2.5-VL-3B-Instruct (Alibaba) - Base model, zero-shot (same architecture as our fine-tuned model)
+        \item Qwen2.5-VL-7B-Instruct (Alibaba) - Larger variant, zero-shot
+        \item Qwen2.5-VL-72B-Instruct (Alibaba) - Largest variant in the Qwen2.5-VL series
+        \item Qwen3-VL-Flash (Alibaba) - Latest generation model
+        \item GLM-4.5V (Zhipu AI) - Vision-language model from Zhipu AI
+    \end{itemize}
+\end{itemize}
+
+These baselines represent the current state-of-the-art in multimodal reasoning and serve to contextualize the performance gains achieved through domain-specific fine-tuning. The comparison includes both closed-source models that require API access and open-source models that can be deployed locally, providing a comprehensive evaluation framework.
+
+\subsection{Evaluation Metrics}
+
+We evaluate model performance using task-specific metric frameworks:
+
+\subsubsection{Teeth Detection Task}
+
+For the teeth-only dataset, we compute per-tooth precision and recall metrics. Each prediction is compared against ground truth annotations to identify true positives (TP), false positives (FP), and false negatives (FN) at the individual tooth level. The metrics are calculated as:
+
+\begin{align}
+\text{Precision} &= \frac{\text{TP}}{\text{TP} + \text{FP}} \\
+\text{Recall} &= \frac{\text{TP}}{\text{TP} + \text{FN}} \\
+\text{F1-Score} &= \frac{2 \times \text{Precision} \times \text{Recall}}{\text{Precision} + \text{Recall}}
+\end{align}
+
+We report overall metrics aggregated across all teeth. Precision reflects the model's prediction accuracy, while recall reflects the model's ability to detect all affected teeth (reducing missed diagnoses).
+
+\subsubsection{Symptom Identification Task}
+
+For the symptom-only dataset, we employ a symptom-level evaluation framework. Each predicted symptom is matched against ground truth symptom labels, and we compute per-symptom precision, recall, and F1-scores, along with overall aggregated metrics.
+
+\subsection{Results}
+
+\subsubsection{Teeth Detection Performance}
+
+Table~\ref{tab:teeth_results} presents the overall precision, recall, and F1-score metrics for teeth detection across all evaluated models on the validation set (n=110). Results are sorted by F1-score to highlight models with the best overall balance between precision and recall.
+
+Our fine-tuned Qwen2.5-VL-3B model achieves the highest F1-score, demonstrating superior balance between precision and recall compared to all baseline models. This balance is critical for clinical applications where both false positives (unnecessary treatment) and false negatives (missed diagnoses) have significant consequences.
+
+Key observations from the results:
+\begin{itemize}
+    \item \textbf{High precision, low recall models}: Several models (e.g., Gemini 2.5 Flash, Gemini 3 Pro Preview) achieve high precision but suffer from low recall, indicating a tendency to miss affected teeth—a critical limitation for clinical applications where missed diagnoses can lead to disease progression.
+    \item \textbf{Zero-shot base models}: The base Qwen2.5-VL models (3B and 7B) in zero-shot settings show high precision but extremely low recall, confirming the necessity of domain-specific fine-tuning for this specialized task.
+    \item \textbf{Closed-source vs. open-source}: While closed-source models like GPT-4o and Gemini show competitive precision, our fine-tuned open-source model achieves better overall performance (F1-score) while offering the advantages of local deployment, data privacy, and cost efficiency.
+\end{itemize}
+
+\begin{table}[h]
+\centering
+\caption{Overall teeth detection performance on validation set (n=110)}
+\label{tab:teeth_results}
+\begin{tabular}{lccc}
+\toprule
+Model & Precision & Recall & F1-Score \\
+\midrule
+% Results to be filled
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Symptom Identification Performance}
+
+Table~\ref{tab:symptom_results} shows the overall performance metrics for the symptom identification task. The symptom identification task is more challenging than teeth detection, as it requires the model to not only identify affected teeth but also classify the specific type of pathology. Our fine-tuned model demonstrates superior performance compared to all baseline models, achieving the highest F1-score.
+
+\begin{table}[h]
+\centering
+\caption{Overall symptom identification performance on validation set (n=110)}
+\label{tab:symptom_results}
+\begin{tabular}{lccc}
+\toprule
+Model & Precision & Recall & F1-Score \\
+\midrule
+% Results to be filled
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Computational Efficiency Analysis}
+
+A key advantage of our approach is computational efficiency. Our 3B parameter fine-tuned model offers a favorable trade-off between performance and resource requirements, making it suitable for deployment in resource-constrained clinical settings. Unlike closed-source baselines that require API calls with associated costs and latency, our model can be deployed locally, ensuring data privacy and reducing operational costs.
+
+Furthermore, the use of LoRA for parameter-efficient fine-tuning means that only a small fraction of model parameters (LoRA adapters) need to be stored and updated, significantly reducing storage and deployment overhead compared to full model fine-tuning. This makes the model particularly suitable for edge deployment scenarios common in clinical environments.
+
+\subsection{Error Analysis}
+
+We perform detailed error analysis to identify common failure modes:
+
+\begin{itemize}
+    \item \textbf{Tooth position errors}: Analysis reveals that certain positions (particularly the outermost teeth, teeth\_one and teeth\_ten) show higher error rates, likely due to partial occlusion or imaging angle variations.
+    \item \textbf{Symptom confusion}: Semantically similar symptoms (e.g., 深龋 vs. 中龋) are occasionally confused, suggesting the need for more discriminative feature learning or additional training data.
+    \item \textbf{Recall vs. precision trade-off}: The symptom identification task shows lower recall, reflecting the challenge of identifying rare symptoms in highly imbalanced datasets. Future work should explore class-balancing techniques specific to symptom identification.
+\end{itemize}
+
+\subsection{Limitations and Future Work}
+
+Several limitations should be acknowledged:
+
+\begin{itemize}
+    \item \textbf{Dataset size}: While our dataset of 363 valid patients is substantial, it may not fully capture the full diversity of pediatric dental conditions. Future work should expand the dataset with additional clinical cases.
+    \item \textbf{Generalization}: The model is trained and evaluated exclusively on pediatric cases. Generalization to adult dentition or different imaging protocols requires further investigation.
+    \item \textbf{Symptom identification}: The symptom identification task shows room for improvement, particularly in recall metrics, likely due to the highly imbalanced nature of the symptom distribution.
+\end{itemize}
+
+Future research directions include: (1) incorporating radiographic data as an additional modality, (2) developing multi-task learning frameworks that jointly optimize teeth detection and symptom identification, (3) exploring advanced class-balancing techniques for rare symptom identification, and (4) conducting real-world clinical validation studies.

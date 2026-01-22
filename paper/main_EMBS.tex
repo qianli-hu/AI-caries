@@ -1,0 +1,329 @@
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+% The preceding line is only needed to identify funding in the first footnote. If that is unneeded, please comment it out.
+\usepackage{cite} 
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{algorithmic}
+\usepackage{graphicx}
+\usepackage{textcomp}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{booktabs}  
+\usepackage{caption}
+\def\BibTeX{{\rm B\kern-.05em{\sc i\kern-.025em b}\kern-.08em
+    T\kern-.1667em\lower.7ex\hbox{E}\kern-.125emX}}
+\begin{document}
+
+\title{Standardized Data Extraction Pipeline and LoRA-based Fine-tuning of Vision-Language Model for Pediatric Dental Caries Detection}
+
+\author{\IEEEauthorblockN{1\textsuperscript{st} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{2\textsuperscript{nd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{3\textsuperscript{rd} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{4\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{5\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+\and
+\IEEEauthorblockN{6\textsuperscript{th} Given Name Surname}
+\IEEEauthorblockA{\textit{dept. name of organization (of Aff.)} \\
+\textit{name of organization (of Aff.)}\\
+City, Country \\
+email address or ORCID}
+}
+
+\maketitle
+
+\begin{abstract}
+Accurate diagnosis of Early Childhood Caries (ECC) is critical but challenging due to pediatric uncooperativeness and unique primary tooth anatomy. While vision-language models (VLMs) show promise, current approaches lack standardized pediatric data. We propose an automatic pipeline to construct a high-quality open-source dataset from 363 clinical cases, enabling the development of PedCaries-VL—a lightweight model for affected teeth detection and symptom identification. Our pipeline uses a dual-jaw splitting strategy and AI-assisted annotation to generate structured supervision. Experimental results show PedCaries-VL outperforms state-of-the-art baselines (GPT-4o, Gemini 2.5 Flash) in both tasks, offering a private, cost-efficient local solution. Error analysis highlights asymmetric patterns and sparse healthy distributions as key challenges.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Dental caries detection, vision-language models, pediatric dentistry, multimodal learning, parameter-efficient fine-tuning, LoRA, automated diagnosis
+\end{IEEEkeywords}
+
+\section{Introduction}
+Dental caries affects over 2 billion children globally, with Early Childhood Caries (ECC) demanding timely diagnosis to prevent systemic complications \cite{1}. However, traditional visual-tactile and radiographic exams are hindered by practitioner subjectivity and the difficulty of examining uncooperative young patients \cite{2,3,cochrane1996visual, dove2001radiographic, mohanraj2016diagnostic}. Furthermore, primary teeth possess unique anatomical features—thinner enamel and larger pulp chambers—that accelerate decay progression, necessitating specialized diagnostic criteria \cite{5,bader2001systematic, biasotto2024dental, arnrup2002attitudes}.
+
+While AI has advanced dental diagnostics, traditional CNNs often suffer from single-modality limitations \cite{6,7,8,11,12,13,14}. The emergence of Multimodal Large Language Models (MLLMs), such as GPT-4o and the Qwen series, has opened new avenues for holistic dental diagnostics. However, despite promising results in general medical imaging \cite{liu2025performance, kim2025diagnostic}, these models face significant challenges in complex visual interpretation: domain-specific expertise is required for specialized use cases \cite{10}. Recent specialized models like OralGPT-Omni \cite{hao2025oralgpt} and DentalGPT \cite{cai2025dentalgpt} demonstrate that domain-specific fine-tuning can significantly outperform general-purpose models, but they require large-scale datasets and extensive computational resources.
+
+A significant bottleneck remains: the scarcity of high-quality, standardized pediatric training data. Existing benchmarks predominantly feature adult dentition \cite{panetta2021tufts, uribe2024publicly}, which differs significantly from primary teeth, and pre-processed datasets \cite{hamamci2023dentex, brahmi2024automatic} fail to reflect the heterogeneous nature of real-world clinical records, where diagnoses are often buried in unstructured text or fragmented charts.
+
+To address these challenges, this study makes three key contributions: (1) An automatic pipeline for dataset construction that processes heterogeneous clinical records into structured training data using a dual-jaw splitting strategy and Gemini AI-assisted chart annotation. (2) We develop PedCaries-VL, a lightweight but SOTA model for pediatric dental caries detection through parameter-efficient fine-tuning of Qwen2.5-VL-3B-Instruct using LoRA. The model achieves superior performance in both affected teeth detection (F1-score: 0.870) and symptom identification (F1-score: 0.549) compared to SOTA baselines. (3) We conduct comprehensive evaluation and error analysis, identifying two primary failure modes (asymmetric dental patterns and sparse healthy tooth distributions), providing insights for future improvements.
+
+
+\section{Methodology}\label{sec:methodology}
+The primary objective of this study is to establish an efficient, end-to-end framework for pediatric dental caries diagnosis using vision-language models (VLMs). Constructing high-quality labeled datasets for specialized domains like pediatric dentistry typically requires extensive manual annotation, which is both time-consuming and costly. To address this challenge without requiring excessive human resources, we propose a standardized automated pipeline for data extraction and annotation. Our methodology follows a two-stage approach: (1) we develop a standardized, cost-efficient automated pipeline for annotation and data preprocessing, and construct a high-quality open-source dataset using the proposed pipeline, and (2) we tune a compact multimodal model using a parameter-efficient fine-tuning method.
+
+\subsection{Standardized Data Extraction and Annotation Pipeline}
+Clinical dental data are inherently heterogeneous, often combining free-text descriptions with graphical tooth charts. To bridge the gap between unstructured clinical records and machine-readable supervision at a manageable cost, we designed a standardized data extraction and annotation pipeline that enforces anatomical consistency and reduces labeling noise.
+
+We first isolated the diagnostic modules from longitudinal clinical records. Using a model-assisted approach, textual symptom descriptions were separated from their corresponding graphical tooth annotations. To ensure quality, the images are split at the vertical midpoint (50\% height) to create the upper and lower regions. This reduces the recognition complexity from 4-quadrant (UL, UR, LL, LR) to 2-quadrant per image, significantly improving spatial recognition accuracy for dense tooth layouts. An auxiliary AI-based vision agent was then applied to identify individual teeth and localize associated caries regions within the dental charts. To further standardize supervision, the clinical annotations were converted from the traditional pediatric A-E notation to a consistent left-to-right numeric index scheme. In addition, we implemented a class-balancing strategy by assigning higher sampling weights to healthy tooth instances. This design encourages the model to maintain high specificity and reduces false positives caused by missing, occluded, or poorly captured teeth.
+
+\subsection{Dataset Construction and Statistics}
+One key objective of our pipeline is to transform heterogeneous clinical records into standardized, machine-readable training datasets. Using the standardized data extraction and annotation pipeline described above, we processed 443 real-world pediatric clinical cases collected from clinical practice. After excluding patients with 6th teeth (molars) and invalid data inputs, we retain 363 valid patients for dataset generation. Each case includes structured medical records (Word documents containing diagnosis sections) and corresponding intra-oral photographs capturing a wide range of dental conditions, from healthy dentition to various stages of caries. This process integrates corrected annotation files (JSON format) with corresponding intra-oral photographs to produce structured training samples. The pipeline handles two types of patient records: Type I (image-based diagnoses with graphical charts) and Type II (text-only diagnoses), both contributing to the final dataset generation.
+
+\subsubsection{Data Collection and Preprocessing}
+The pipeline processes two record types: \textit{Type I (Image-based)}, where diagnosis charts are extracted and processed via chart splitting and Gemini AI recognition (Fig. \ref{fig:diagnosis_rendition}); and \textit{Type II (Text-only)}, where textual labels are directly converted to JSON. For both types, the pipeline generates corrected annotation files that contain structured tooth-level annotations. These annotation files are then combined with corresponding intra-oral photographs to create the final training datasets.
+
+\subsubsection{Training Datasets Generation}
+The corrected annotation files (JSON format) are combined with the corresponding intra-oral photographs to generate two complementary training datasets. Figure~\ref{fig:train_val_data} illustrates the structure of the final training and validation data. Through the execution of our standardized data extraction and annotation pipeline, we generate:
+
+\begin{enumerate}
+    \item \textbf{Teeth-only dataset}: Focuses on identifying healthy vs. affected teeth from intra-oral photographs. The dataset contains 1,612 training samples and 110 validation samples, generated from 363 valid patients with patient-level train/validation splitting.
+    
+    \item \textbf{Symptom-only dataset}: Focuses on identifying specific symptoms for affected teeth. The dataset contains 1,892 training samples and 110 validation samples. Symptoms include: deep caries, apical periodontitis, pulpitis, residual root, chronic pulpitis, and deep pit and fissure.
+\end{enumerate}
+
+\begin{figure}[t!]
+\vspace{-0.1cm}
+\centering
+\includegraphics[width=0.45\textwidth]{photos/diagnosis_rendition1.png}
+\vspace{-0.1cm}
+\caption{Diagnosis chart processing workflow for Type I (image-based) diagnoses. The figure illustrates the pipeline from extracting diagnosis charts from Word documents, splitting into upper and lower regions (2-quadrant format), processing with Gemini AI for tooth recognition, and generating structured JSON annotations.}
+\label{fig:diagnosis_rendition}
+\vspace{-0.1cm}
+\end{figure}
+
+Images are resized to standardized dimensions based on aspect ratio: 600×400 pixels for landscape images or 400×600 pixels for portrait images. Geometric augmentations include lateral shifts (0–5 pixels in both x and y directions) and tilt transformations with angles up to ±5 degrees. These augmentations are applied to upper jaw and lower jaw views.
+
+\begin{figure}[t!]
+\centering
+\includegraphics[width=0.45\textwidth]{photos/train_val_data_final_generation.png}
+\caption{Final training/validation dataset structure for the teeth-only tuning task. Each sample combines an intra-oral photograph (here lower jaw) with structured annotations from the JSON file. The dataset format includes image paths, conversation-style prompts, and expected outputs (healthy teeth lists for teeth-only dataset, or symptom classifications for symptom-only dataset).}
+\label{fig:train_val_data}
+\end{figure}
+
+\subsubsection{Data Augmentation Strategy}
+Both datasets employ intelligent augmentation strategies to improve model generalization and address class imbalance. The augmentation is applied during the pipeline execution phase:
+
+\textbf{Teeth-only augmentation}: Samples are augmented based on tooth health patterns with the following categories and multipliers: \texttt{both\_foremost\_false\_high} (16×) for cases where both outermost teeth are healthy and more than 5 total healthy teeth are present; \texttt{both\_foremost\_false\_low} (8×) for both outermost healthy with 5 or fewer total healthy teeth; \texttt{both\_second\_ninth\_healthy} (16×) for cases where the 2nd and 9th positions (in left-to-right indexing) are both healthy; \texttt{one\_foremost\_false} (3×) for one outermost tooth healthy; \texttt{at\_least\_8\_healthy} (2×) for 8 or more healthy teeth out of 10; and \texttt{other} (1×) for all other cases.
+
+\textbf{Symptom-only augmentation}: Samples are augmented based on symptom rarity with multipliers: pulpitis (2×), deep pit and fissure (2×), chronic pulpitis (2×), apical periodontitis (1×), residual root (2×). The multiplier is determined by the maximum multiplier among all symptoms present in a jaw.
+
+Augmentation is applied only to training samples, with validation samples remaining unaugmented to ensure fair evaluation.
+
+\subsubsection{Quality Assurance and Open-Source Contribution}
+
+To ensure high quality of the automatically generated annotations, we randomly sampled a subset of the annotated data for expert manual review. Dental experts verified the correctness of tooth-level annotations and symptom classifications, confirming the reliability of our pipeline output. All data were carefully de-identified in compliance with privacy regulations and will be released as an open-source resource. This dataset is intended to serve as a reusable benchmark for future research on automated dental diagnosis and to encourage transparency in clinical AI development.
+
+\subsection{Model Architecture and Implementation Details}
+Rather than relying on zero-shot inference from large, closed-source foundation models, we adapt a compact, open-source vision-language model to the pediatric dental domain. We select \textit{Qwen2.5-VL-3B-Instruct} as the base model due to its favorable trade-off between computational efficiency and multimodal reasoning capability. Through parameter-efficient fine-tuning, we develop \textit{PedCaries-VL}, a specialized model for pediatric dental caries detection.
+
+To enable efficient domain adaptation while preserving pretrained knowledge, we employ Low-Rank Adaptation (LoRA) \cite{lora}. Following a parameter-efficient design, the core components of the base architecture remain frozen during training, including the vision encoder (vision tower), the language backbone, and the multimodal fusion (merger) module. Only lightweight LoRA adapter parameters are updated. Crucially, we enable \texttt{vision\_lora} to allow the model to learn task-specific visual features for pediatric caries detection. LoRA approximates the weight update $\Delta W$ using a low-rank decomposition. For a pretrained weight matrix $W_0 \in \mathbb{R}^{d \times k}$, the forward pass is modified as:
+\begin{equation}
+h = W_0 x + \Delta W x = W_0 x + B A x,
+\end{equation}
+where $\Delta W = BA$ with $B \in \mathbb{R}^{d \times r}$ and $A \in \mathbb{R}^{r \times k}$, and $r = 64$ is the rank parameter. This structure allows us to adapt the model with significantly fewer trainable parameters compared to full fine-tuning.
+
+\section{Experiments and Results}
+
+Our experimental evaluation focuses on model fine-tuning and comparative evaluation against state-of-the-art baselines using the datasets constructed in Section~\ref{sec:methodology}.
+
+\subsection{Model Fine-tuning Configuration}
+
+We fine-tune the model following the architecture described in Section~\ref{sec:methodology}. In our configuration, LoRA is applied with rank $r=64$, using a dropout rate of $p=0.05$ and no bias adaptation (\texttt{lora\_bias=none}). Optimization is performed using the AdamW (\texttt{adamw\_torch}) optimizer with hyperparameters $\beta_1=0.9$, $\beta_2=0.999$, and $\epsilon=10^{-8}$. We use a learning rate of $1 \times 10^{-4}$ and global batch size 16. Training is performed with mixed precision using \texttt{bfloat16} and a maximum sequence length of 32,768 tokens to accommodate the long-context capabilities of the Qwen2.5-VL architecture. We additionally utilize Liger Kernels (\texttt{use\_liger}) to improve training throughput and memory efficiency. The training is executed using DeepSpeed ZeRO-3 to support stable optimization under single-GPU constraints.
+
+
+\subsection{Evaluation Setup}
+
+We evaluate our fine-tuned model against state-of-the-art vision-language models (GPT-4o, GPT-4o-mini, Gemini 2.5 Flash, Gemini 3 Pro Preview, Qwen2.5-VL-3B/7B-Instruct, GLM-4.5V) in zero-shot settings using identical prompts and preprocessing for fair comparison. Model performance is evaluated using precision, recall, and F1-score. For the tooth detection task, the metrics are aggregated across all teeth. For symptom identification, we employ a symptom-level evaluation framework computing per-symptom and overall metrics.
+
+\subsection{Results}
+
+\subsubsection{Teeth Detection Performance}
+
+Table~\ref{tab:teeth_results} presents the overall precision, recall and F1-score metrics for tooth detection in all the models evaluated in the validation set (n=110). PedCaries-VL achieves superior balance between precision and recall compared to all baseline models, which is critical for clinical applications where both false positives and false negatives have significant consequences.
+
+Several baseline models, including Gemini 2.5 Flash and Gemini 3 Pro Preview, achieve high precision but suffer from low recall, indicating a tendency to miss affected teeth, which would be a critical limitation for clinical applications. Similarly, base Qwen2.5-VL models in zero-shot settings exhibit high precision but extremely low recall, confirming the necessity of domain-specific fine-tuning. 
+
+Notably, while GPT-4o achieves competitive F1-score (0.789), it fails to provide valid responses in approximately 35.5\% of cases (39 out of 110 samples), explicitly refusing to analyze the images with responses such as "I'm unable to provide assessments" or "I'm unable to analyze images." When the model cannot parse the response, our evaluation pipeline defaults to marking all teeth as healthy (all \texttt{true}), which artificially inflates the reported metrics. This highlights a fundamental limitation of untuned general-purpose models that are not aligned with domain-specific tasks—they may simply refuse to perform the requested analysis. We therefore select Gemini 2.5 Flash as our primary comparison baseline, as it consistently provides valid responses across all samples, ensuring fair and reliable performance evaluation.
+
+In contrast, PedCaries-VL achieves better overall performance (F1-score) while offering advantages of local deployment, data privacy, and cost efficiency.
+
+
+\begin{table}[H]
+\centering
+\caption{Overall teeth detection performance on validation set (n=110)}
+\label{tab:teeth_results}
+\begin{tabular}{lccc}
+\toprule
+Model & Precision & Recall & F1-Score \\
+\midrule
+\textbf{PedCaries-VL} & 0.868 & \textbf{0.873} & \textbf{0.870}\\
+Qwen2.5-VL-3B (Zero-shot) & 0.902 & 0.163 & 0.276\\
+Qwen2.5-VL-7B (Zero-shot) & 0.869 & 0.382 & 0.531\\
+GPT-4o & 0.816 & 0.763 & 0.789 \\
+GPT-4o-mini & 0.830 &  0.474 & 0.603\\
+Gemini 2.5 Flash & 0.950 & 0.591 & 0.729\\
+Gemini 3 Pro Preview & \textbf{0.953} & 0.569 & 0.713 \\
+GLM-4.5V & 0.889 & 0.551 & 0.680\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\subsubsection{Per-Tooth Performance Analysis}
+
+We analyze per-tooth F1-scores across the three top-performing models: PedCaries-VL, GPT-4o, and Gemini 2.5 Flash. Table~\ref{tab:per_tooth_results} presents the F1-scores for each of the 10 tooth positions.
+
+\begin{table}[H]
+\centering
+\caption{Per-tooth F1-scores on validation set (n=110)}
+\label{tab:per_tooth_results}
+\begin{tabular}{lccc}
+\toprule
+Tooth & \textbf{PedCaries-VL} & GPT-4o & Gemini 2.5 Flash \\
+\midrule
+Tooth 1 & \textbf{0.991} & 0.932 & 0.888 \\
+Tooth 2 & \textbf{0.962} & 0.889 & 0.878 \\
+Tooth 3 & 0.737 & \textbf{0.758} & 0.485 \\
+Tooth 4 & \textbf{0.771} & 0.654 & 0.596 \\
+Tooth 5 & \textbf{0.792} & 0.654 & 0.618 \\
+Tooth 6 & \textbf{0.797} & 0.679 & 0.645 \\
+Tooth 7 & \textbf{0.802} & 0.679 & 0.566 \\
+Tooth 8 & 0.733 & \textbf{0.764} & 0.455 \\
+Tooth 9 & \textbf{0.967} & 0.870 & 0.834 \\
+Tooth 10 & \textbf{0.991} & 0.889 & 0.889 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Analysis of per-tooth performance reveals distinct patterns across tooth positions. Easier teeth to predict are the edge positions (Teeth 1, 2, 9, and 10), which achieve consistently high F1-scores across all models. These positions benefit from better visibility and clearer anatomical boundaries in intra-oral photographs. PedCaries-VL achieves near-perfect performance on Teeth 1 and 10 (F1=0.991), demonstrating excellent recall (1.000) while maintaining high precision (0.982).
+
+Harder teeth to predict are the middle positions (Teeth 3-8), which present greater challenges due to overlapping structures, occlusion, and reduced visibility in clinical images. These positions show lower F1-scores across all models, with Tooth 3 and Tooth 8 being particularly challenging. Notably, Gemini 2.5 Flash exhibits severe recall issues on middle teeth (e.g., Tooth 3: recall=0.320, Tooth 8: recall=0.309), resulting in very low F1-scores despite high precision.
+
+\subsubsection{Symptom Identification Performance}
+
+Table~\ref{tab:symptom_results} shows the overall performance metrics for symptom identification. The symptom identification task is more challenging than teeth detection, as it requires the model to not only identify affected teeth but also classify the specific type of pathology. PedCaries-VL demonstrates superior performance compared to all baseline models, achieving the highest F1-score (0.549). Among baseline models, Gemini 2.5 Flash achieves the second-best F1-score (0.397), while Qwen2.5-VL-7B (Zero-shot) shows the highest recall (0.329) among baselines, though still substantially lower than our model's recall of 0.484. Notably, GLM-4.5V achieves the highest precision (0.742) but suffers from extremely low recall (0.117), resulting in poor overall F1-score (0.202).
+
+
+\begin{table}[H]
+\centering
+\caption{Overall symptom identification performance on validation set (n=110)}
+\label{tab:symptom_results}
+\begin{tabular}{lccc}
+\toprule
+Model & Precision & Recall & F1-Score \\
+\midrule
+\textbf{PedCaries-VL} & 0.633 & \textbf{0.484} & \textbf{0.549} \\
+Qwen2.5-VL-3B (Zero-shot) & 0.218 & 0.100 & 0.137 \\
+Qwen2.5-VL-7B (Zero-shot) & 0.380 & 0.329 & 0.353 \\
+GPT-4o & 0.399 & 0.233 & 0.294 \\
+GPT-4o-mini & 0.286 & 0.141 & 0.189 \\
+Gemini 2.5 Flash & 0.484 & 0.336 & 0.397 \\
+Gemini 3 Pro Preview & \textbf{0.634} & 0.276 & 0.385 \\
+GLM-4.5V & 0.742 & 0.117 & 0.202 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsubsection{Computational Efficiency}
+
+Our 3B parameter fine-tuned model offers a favorable trade-off between performance and resource requirements, thus making it suitable for deployment in resource-constrained clinical settings. The use of LoRA for parameter-efficient fine-tuning means that only a small fraction of model parameters (LoRA adapters) need to be stored and updated, which significantly reduces storage and deployment overhead compared to full model fine-tuning. Unlike closed-source baselines that require API calls with associated costs and latency, our local model ensures data privacy and reducing operational costs.
+
+\subsection{Error Analysis and Limitations}
+
+Through detailed error analysis, we identify two primary failure modes that challenge both our fine-tuned model and the baseline models: asymmetric dental patterns and sparse healthy tooth distributions.
+
+\subsubsection{Asymmetric Dental Patterns}
+
+Asymmetric cases present significant challenges because the majority training examples exhibit symmetric patterns in the left and right quadrants. When faced with asymmetric conditions—where one side of the dental arch shows different health patterns than the other—models struggle to maintain accurate predictions. Figure~\ref{fig:asymmetric} illustrates a representative asymmetric case, comparing the predictions of PedCaries-VL against Gemini 2.5 Flash. Both models demonstrate difficulty in correctly identifying healthy teeth when the pattern deviates from the symmetric distribution common in the training data. This suggests that incorporating horizontal flipping (mirroring) as a data augmentation technique could help address this limitation in future iterations by explicitly exposing the model to left-right reversed patterns during training.
+
+
+\begin{figure}[t!]
+\centering
+\begin{minipage}{0.48\columnwidth}
+\centering
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{c|c|c}
+\textbf{Ground Truth} & \textbf{PedCaries-VL} & \textbf{Gemini} \\
+\hline
+1: true & 1: true & 1: true \\
+2: true & 2: true & 2: true \\
+3: false & 3: false & 3: false \\
+4: false & 4: true & 4: false \\
+5: true & 5: true & 5: false \\
+6: true & 6: true & 6: false \\
+7: true & 7: true & 7: false \\
+8: true & 8: false & 8: false \\
+9: true & 9: true & 9: true \\
+10: true & 10: true & 10: true \\
+\end{tabular}
+}
+\end{minipage}%
+\hfill
+\begin{minipage}{0.48\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{photos/type1_photo.png}
+\end{minipage}
+\caption{Comparison of model predictions on an asymmetric dental case. The figure shows ground truth annotations alongside predictions from PedCaries-VL and Gemini 2.5 Flash. Asymmetric patterns, where left and right quadrants exhibit different health distributions, challenge both models due to the predominance of symmetric examples in the training data.}
+\label{fig:asymmetric}
+\end{figure}
+
+\subsubsection{Sparse Healthy Tooth Distributions}
+
+Cases with sparse healthy tooth distributions (where few teeth are healthy, indicated by "false" in the ground truth) represent another critical failure mode. In such scenarios, PedCaries-VL exhibits a tendency to overpredict unhealthy teeth, incorrectly classifying healthy teeth as affected. This bias likely stems from the class imbalance in the training data, where affected teeth are more common than healthy teeth. Figure~\ref{fig:sparse} demonstrates this phenomenon, showing how our model and Gemini 2.5 Flash handle cases with sparse healthy distributions. While both models struggle with these cases, our fine-tuned model shows a more pronounced tendency to overpredict unhealthy classifications.
+
+\begin{figure}[t!]
+\centering
+\begin{minipage}{0.48\columnwidth}
+\centering
+\resizebox{\columnwidth}{!}{
+\begin{tabular}{c|c|c}
+\textbf{Ground Truth} & \textbf{PedCaries-VL} & \textbf{Gemini} \\
+\hline
+1: true & 1: true & 1: false \\
+2: true & 2: true & 2: true \\
+3: true & 3: true & 3: true \\
+4: true & 4: true & 4: true \\
+5: false & 5: true & 5: true \\
+6: true & 6: true & 6: true \\
+7: true & 7: true & 7: true \\
+8: true & 8: true & 8: true \\
+9: true & 9: true & 9: true \\
+10: true & 10: true & 10: false \\
+\end{tabular}
+}
+\end{minipage}%
+\hfill
+\begin{minipage}{0.48\columnwidth}
+\centering
+\includegraphics[width=\columnwidth]{photos/type2_photo.png}
+\end{minipage}
+\caption{Model performance on a sparse healthy tooth distribution case. The figure compares ground truth annotations with predictions from PedCaries-VL and Gemini 2.5 Flash. In cases where healthy teeth (marked as "false" in ground truth) are sparse, PedCaries-VL tends to overpredict unhealthy classifications, likely due to class imbalance in the training data.}
+\label{fig:sparse}
+\end{figure}
+
+\section{Additional Limitations \& Future research} 
+
+Beyond the above failure modes, several additional limitations should be acknowledged. The inner teeth show higher error rates, likely due to partial occlusion or data limitations. The symptom identification task shows lower recall, reflecting the challenge of identifying rare symptoms in highly imbalanced datasets. While our dataset of valid patients is substantial, it does not fully capture the full diversity of pediatric dental conditions. Finally, the model is trained and evaluated exclusively on children cases, and generalization to adult dentition requires further investigation. Therefore, based on those limitations, future research directions include incorporating radiographic data as an additional modality and developing multi-task learning frameworks that jointly optimize teeth detection and symptom identification. Advanced class-balancing techniques for rare symptom identification and sparse healthy distributions should be explored. 
+
+Experimenting with geometric augmentation techniques such as horizontal flipping (mirroring) and other spatial transformations could address asymmetric pattern challenges and improve generalization. While our current augmentation strategy focuses on class-balancing multipliers, geometric augmentations could help expose the model to left-right reversed patterns during training, potentially mitigating the asymmetric failure mode identified in our analysis. 
+
+Real-world clinical validation studies are needed to assess model performance in practical settings. Utilizing tooth surface-level annotations for surface-level prediction would require more sophisticated feature learning and remains a direction for future work once symptom classification performance is further improved. Notably, while our pipeline prepares tooth surface-level annotations, we currently do not utilize this granular information in our experiments, as symptom prediction already presents substantial challenges.
+\bibliographystyle{IEEEtran}
+\bibliography{sample}
+
+\end{document}
